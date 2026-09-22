@@ -29,8 +29,6 @@ Oyunda görevler, mekanikler ve çeşitli sistemler büyük ölçüde metinler �
 
 Hazırsınız, oyunu başlatın ve seçeneklerden dili Türkçe olarak değiştirin. Çeviriyi kaldırmak için kopyalanan üç dosyayı silmeniz yeterlidir.
 
-**[Çeviriyi indir (son sürüm)](../../releases/latest)**
-
 **Resmi dil desteği:** Türkçenin resmi dil olarak eklenmesini destekliyorum; talebimi geliştiricilere hem Discord'dan hem e-postayla ilettim. Destek ekibi konuyu geliştirme ekibine aktaracağını bildirdi. Aynı isteği paylaşıyorsan resmi sunucudaki öneri kanalında Turkish Localization başlıklı gönderiye tepki bırakabilirsin.
 
 ## Emeği Geçenler
