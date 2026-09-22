@@ -1,99 +1,44 @@
-# No More Room in Hell 2 Türkçe Çeviri
+# No More Room in Hell 2 (Türkçe Çeviri)
 
-No More Room in Hell 2 için hayran yapımı Türkçe çeviri. Oyuna **yeni bir dil
-ekler**, hiçbir orijinal oyun dosyasını değiştirmez.
+Merhaba!
 
-| | |
-|---|---|
-| Çeviri sürümü | v1.1 |
-| Oyun sürümü | 1.1.0.0 (CL 496569) |
-| Kapsam | 3768 satır |
-| Hazırlayan | Qude |
+Oyunda görevler, mekanikler ve çeşitli sistemler büyük ölçüde metinler üzerinden anlatılıyor. Hem bunları daha iyi anlayabilmek hem de oyunu ana dilimizde oynamanın keyfini çıkarmak için bu çeviriyi hazırladım.
 
-## İndirme
+Çeviri, oyuna yeni bir dil olarak eklenir ve orijinal dosyalarda herhangi bir değişiklik yapmaz. Hazırlanırken oyunun resmi olarak desteklediği diller temel alınmıştır. Steam sürümü kullanılmıştır.
 
-**[Son sürümü indir](../../releases/latest)**
+Çeviriyi kullanan diğer arkadaşlarımla birlikte çevrim içi birçok maç oynadık, Easy Anti-Cheat kaynaklı bir sorun yaşamadık.
 
-ZIP'in içinde yalnızca şunlar var:
+## Bilinmesi Gerekenler
 
-| Dosya | Ne işe yarar |
-|---|---|
-| `NMRiH2-Windows_P.pak` | Türkçe dil dosyası |
-| `NMRiH2-Windows_P.utoc`, `.ucas` | Oyunun `.pak` dosyasını yükleyebilmesi için yanında durması gereken iki küçük dosya |
+* Ana sayfadaki sol alt panel oyunun dosyalarında değil, geliştiricinin sunucusunda tutuluyor; bu yüzden çeviriyle değiştirilemiyor.
+* Oyun bazı yazıları büyük harfe kendisi çeviriyor ve bunu seçili dilin kurallarına göre yapıyor; bu yüzden İngilizce kalan kelimelerde noktalı İ görebilirsin.
+* Birkaç görev satırının oyunun dil dosyalarında karşılığı yok. Bunlar henüz resmi dillerin hiçbirinde de çevrilmemiş.
 
-ZIP'te **çalıştırılabilir dosya yoktur** (.exe, .dll, .bat vb.). Her sürümün
-SHA256 değeri Releases sayfasında yazar.
+Çeviri sadece dil dosyalarından oluşuyor, oyunun çalışma biçimine dokunan hiçbir şey içermiyor; bu yüzden çökmeye sebep olmaz.
 
-Çeviriyi yalnızca bu sayfadan indir. Başka yerlere yüklenmiş kopyaların
-içeriğini garanti edemem.
+## Ekran Görüntüleri
 
-## Kurulum
+<!-- Ekran goruntulerini gorseller/ klasorune yukleyip buraya ekle:
+![Ana sayfa](gorseller/menu.png)
+![Techizat](gorseller/techizat.png)
+-->
 
-1. Steam → Kütüphane → No More Room in Hell 2 → sağ tık → Yönet →
-   **Yerel dosyalara göz at**
-2. `NMRiH2\Content\Paks` klasörüne gir
-3. ZIP içindeki **üç dosyayı** oraya kopyala:
+## Kurulum / Kaldırma
 
-```
-NMRiH2-Windows_P.pak
-NMRiH2-Windows_P.utoc
-NMRiH2-Windows_P.ucas
-```
+* Çeviriyi aşağıda verilen bağlantıdan indirin ve arşivi çıkarın.
+* Oyunun yerel dosyalarına gidin.
+* Çıkardığınız üç dosyayı `NMRiH2\Content\Paks` klasörüne sürükleyin.
 
-4. Oyunu aç: **Seçenekler → Genel → Dil → Türkçe → Değişiklikleri Uygula**
+Hazırsınız, oyunu başlatın ve seçeneklerden dili Türkçe olarak değiştirin. Çeviriyi kaldırmak için kopyalanan üç dosyayı silmeniz yeterlidir.
 
-> **Üç dosya da gerekli.** Sadece `.pak` dosyasını kopyalarsan oyun çeviriyi
-> hiç yüklemez.
+**[Çeviriyi indir (son sürüm)](../../releases/latest)**
 
-## Kaldırma
+**Resmi dil desteği:** Türkçenin resmi dil olarak eklenmesini destekliyorum; talebimi geliştiricilere hem Discord'dan hem e-postayla ilettim. Destek ekibi konuyu geliştirme ekibine aktaracağını bildirdi. Aynı isteği paylaşıyorsan resmi sunucudaki öneri kanalında Turkish Localization başlıklı gönderiye tepki bırakabilirsin.
 
-Oyun içinden dili tekrar English yap, sonra `Paks` klasöründen o üç dosyayı
-sil. Başka hiçbir şey değişmediği için geriye iz kalmaz.
+## Emeği Geçenler
 
-## Bilinmesi gerekenler
+Tarafımdan yapay zekâ desteğiyle hazırlanmış, oyun içinde kontrol edilmiş bir çeviridir.
 
-* **Oyun güncellemelerinden sonra** çeviriyi tekrar kopyalaman gerekebilir.
-  Güncellemeyle gelen yeni metinler, çeviri güncellenene kadar İngilizce görünür.
+Teşekkürler! :)
 
-* **Easy Anti-Cheat:** Çeviri multiplayer'da test edildi, EAC sorun
-  çıkarmadı. Hiçbir oyun dosyasını değiştirmez ve oyun mantığına dokunmaz,
-  sadece bir dil dosyası ekler. Yapımcının mod politikası bilinmediği
-  için yine de garanti verilemez.
-
-* **İngilizce kalan yerler:**
-  * Ana menüdeki haber paneli (metin oyunda değil, sunucudan geliyor)
-  * Özel isimler: karakter çağrı adları, harita adları (Broadway,
-    Raven Rock), silah modelleri
-  * Oyunun dil dosyalarında karşılığı olmayan iki satır
-    (`Synthesize Sample`, `Needs Heavy Planks`). Bunlar resmi dillerde de
-    İngilizce görünüyor.
-
-## Çeviri çökmeye sebep olur mu?
-
-Hayır. Çeviri yalnızca metin içerir: kod, shader veya grafik verisi yoktur.
-
-Çökme yaşıyorsan `%LOCALAPPDATA%\NMRiH2\Saved\Crashes` altındaki en yeni
-klasörde `CrashContext.runtime-xml` dosyasını aç ve `CrashType` satırına bak.
-**`GPUCrash`** yazıyorsa ekran kartı kaynaklıdır:
-
-1. `%LOCALAPPDATA%\NMRiH2\Saved\NMRiH2_PCD3D_SM6.upipelinecache` dosyasını
-   sil, oyun yenisini oluşturur
-2. Frame Generation (DLSS / FSR / XeSS) açıksa kapat
-3. Ekran kartı sürücünü güncelle
-
-Kendin test etmek için o üç dosyayı `Paks` klasöründen çıkarıp aynı yerde
-tekrar dene. Çökme devam ediyorsa çeviriyle ilgisi yoktur.
-
-## Hata bildirimi
-
-Yanlış ya da eksik bir çeviri gördüysen **[Issues](../../issues)** sayfasından
-bildir. Ekran görüntüsü ve İngilizcesi yeterli.
-
-## Koşullar
-
-Bu bir hayran çalışmasıdır. Torn Banner Studios ile bir bağı, onayı veya
-desteği yoktur. Oyun metinlerinin hakları Torn Banner Studios'a aittir.
-
-Çeviri ücretsizdir, satılamaz ve ticari amaçla kullanılamaz. Paylaşmak
-istersen dosyayı başka yere yüklemek yerine bu sayfanın bağlantısını ver.
-Hak sahibi isterse çeviri yayından kaldırılır.
+*Hayran çalışmasıdır, Torn Banner Studios ile bağı yoktur.*
