@@ -32,7 +32,8 @@ Hazırsınız, oyunu başlatın ve seçeneklerden dili Türkçe olarak değişti
 ## Emeği Geçenler
 
 Tarafımdan yapay zekâ desteğiyle hazırlanmış, oyun içinde kontrol edilmiş bir çeviridir.
-
 Teşekkürler! :)
+
+[Virüs Total](https://www.virustotal.com/gui/file/4b3ae025690e1ba759e3d1544db28175db56f1e916142649818351c4aa317309)
 
 *Hayran çalışmasıdır, Torn Banner Studios ile bağı yoktur.*
