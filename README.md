@@ -16,8 +16,6 @@ Oyunda görevler, mekanikler ve çeşitli sistemler büyük ölçüde metinler �
 
 Çeviri sadece dil dosyalarından oluşuyor, oyunun çalışma biçimine dokunan hiçbir şey içermiyor; bu yüzden çökmeye sebep olmaz.
 
-## Ekran Görüntüleri
-
 <!-- Ekran goruntulerini gorseller/ klasorune yukleyip buraya ekle:
 ![Ana sayfa](gorseller/menu.png)
 ![Techizat](gorseller/techizat.png)
