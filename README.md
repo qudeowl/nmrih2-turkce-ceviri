@@ -6,8 +6,6 @@ Oyunda görevler, mekanikler ve çeşitli sistemler büyük ölçüde metinler �
 
 Çeviri, oyuna yeni bir dil olarak eklenir ve orijinal dosyalarda herhangi bir değişiklik yapmaz. Hazırlanırken oyunun resmi olarak desteklediği diller temel alınmıştır. Steam sürümü kullanılmıştır.
 
-Çeviriyi kullanan diğer arkadaşlarımla birlikte çevrim içi birçok maç oynadık, Easy Anti-Cheat kaynaklı bir sorun yaşamadık.
-
 ## Bilinmesi Gerekenler
 
 * Ana sayfadaki sol alt panel oyunun dosyalarında değil, geliştiricinin sunucusunda tutuluyor; bu yüzden çeviriyle değiştirilemiyor.
