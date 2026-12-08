@@ -12,7 +12,6 @@ Oyunda görevler, mekanikler ve çeşitli sistemler büyük ölçüde metinler �
 
 * Ana sayfadaki sol alt panel oyunun dosyalarında değil, geliştiricinin sunucusunda tutuluyor; bu yüzden çeviriyle değiştirilemiyor.
 * Oyun bazı yazıları büyük harfe kendisi çeviriyor ve bunu seçili dilin kurallarına göre yapıyor; bu yüzden İngilizce kalan kelimelerde noktalı İ görebilirsin.
-* Birkaç görev satırının oyunun dil dosyalarında karşılığı yok. Bunlar henüz resmi dillerin hiçbirinde de çevrilmemiş.
 
 Çeviri sadece dil dosyalarından oluşuyor, oyunun çalışma biçimine dokunan hiçbir şey içermiyor; bu yüzden çökmeye sebep olmaz.
 
@@ -25,7 +24,7 @@ Oyunda görevler, mekanikler ve çeşitli sistemler büyük ölçüde metinler �
 
 * Çeviriyi aşağıda verilen bağlantıdan indirin ve arşivi çıkarın.
 * Oyunun yerel dosyalarına gidin.
-* Çıkardığınız üç dosyayı `NMRiH2\Content\Paks` klasörüne sürükleyin.
+* Çıkardığınız üç dosyayı `NMRiH2\Content\Paks` klasörüne sürükleyin. Eski sürüm kuruluysa dosyaların üzerine yazın.
 
 Hazırsınız, oyunu başlatın ve seçeneklerden dili Türkçe olarak değiştirin. Çeviriyi kaldırmak için kopyalanan üç dosyayı silmeniz yeterlidir.
 
@@ -36,6 +35,6 @@ Hazırsınız, oyunu başlatın ve seçeneklerden dili Türkçe olarak değişti
 Tarafımdan yapay zekâ desteğiyle hazırlanmış, oyun içinde kontrol edilmiş bir çeviridir.
 Teşekkürler! :)
 
-[Virüs Total](https://www.virustotal.com/gui/file/4b3ae025690e1ba759e3d1544db28175db56f1e916142649818351c4aa317309)
+[Virüs Total](https://www.virustotal.com/gui/file/ac7feb8daecc5421d82c68a658269f0ebdfb4894c8ab24886fb48b3d3be5bb11)
 
 *Hayran çalışmasıdır, Torn Banner Studios ile bağı yoktur.*
