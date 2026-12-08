@@ -1,0 +1,632 @@
+# Altyazilar - oyun surumu 1.2.0.0 ile geldi (Narrative_Subtitles; 1.2.0.0: 582, 1.2.5.0: 611 satir).
+#
+# Hitap: saha operatoru (CVO) ekibe "siz", egitim sesi (TVO) acemiye "sen".
+# Telsiz usulu: "Over" -> "Tamam", "Out" -> "Son", "Break break" -> "Dikkat, dikkat",
+#   "CRC Actual" -> "CRC Komuta".
+# Yer ve gorev adlari gorev ekranindaki (HUD) cevirilerle ayni tutuldu:
+#   Patlama Kapisi, Genisleme Tuneli, Merkezi Komuta, Kul Sahasi, Yigici-Alici...
+# Telsiz kesintileri ("---") Almanca resmi ceviri gibi uc noktayla verildi.
+#
+# Kaynak hatalari:
+#   PlayerDeathInfection.V2_2: Ingilizce metnin sonuna baska bir anahtarin adi ve
+#     tirnak yapismis. Almanca ve Fransizca gibi yalnizca cumle cevrildi.
+#   LW_Research_Train_2: basta kapanmayan "(" var, atildi.
+#   Bazi PP satirlarinin altinda baska satirin metni duruyor (or. GasStation_Absent
+#     bari anlatiyor). Oyunda o metin gorundugu icin oldugu gibi cevrildi.
+#
+# Konusmaci adlari (Speaker.*) ve bicim sablonlari (SubtitleFormat.*) bilerek
+# bu dosyada YOK; ozgun hallerinde kalmalari gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_BlastDoorFound	Hay lanet. Patlama kapısı sımsıkı kilitli ve elektrik yok... burayı iyi tasarlamışlar, içeri girmenin başka yolu yok. Kapıya güç vermenin bir yolunu bulun ve açın.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_BlastDoorOpened	Pekâlâ, içeridesiniz. Köşelere dikkat edin... çok gizli bir sığınaktasınız, sizi göremiyoruz ve elimizdeki bilgi kısıtlı,
+Narrative_Subtitles/Subtitle.Play_CVO_BU_BlastDoorOpened_2	ama ölüler dirildiğinde buraya pek çok insanın akın ettiğini biliyoruz... Birbirinizden ayrılmayın, yavaş ilerleyin ve Whitaker'ı bulun...
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Complete	Kurtarma ekibi tamam, herkes güvende. Onları eve getir, Bravo. Biz de Whitaker'a ne olduğunu öğrenmeye çalışacağız.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Failure	Bu şerefsiz treni alıp kaçtı ve ekibimizi ölüme terk etti. Tam bir fiyaskoydu. Kahretsin.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Heli_Arrival	Taaamam, Bravo yerinde, havada sabit, halatlar aşağıda, yukarııı gelin.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Heli_Failure	Bu şerefsiz treni alıp kaçtı ve ekibimizi ölüme terk etti. Tam bir fiyaskoydu. Kahretsin.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Heli_Leaving	Gerçi burada bulunmaya ııı yetkimiz hiç yok ama... artık gerçekten havalanmamız lazım millet.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Heli_Partial	Kısmi tahliye onaylandı. Direktör hâlâ kayıp. Kurtarma ekibi, toparlanıp durumu değerlendireceğiz. Eve sağ salim dönün.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Heli_Partial_2	Şartlar düşünülünce umduğumuzdan iyi. Whitaker'a ne halt oldu?
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Partial	Herkesi çıkaramadık. Umarım hayatlarına değmiştir.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Train_Arrival	Mükemmel, raylar temiz. Trene binin. Hemen. Hazırlık kontrollerini bitirir bitirmez EOC'ye gitmek üzere eyaletten çıkıyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Train_Complete	Onaylandı: Direktör Whitaker trenle tahliye edildi. Kurtarma ekibinin tamamıyla birlikte D.C.'ye doğru yolda.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Train_Complete_2	Bugün ulusal ölçekte bir tehlikeyi azalttınız. Size teşekkür ederim. Bilgilendirmeyi EOC'de yapacağız.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Train_Failure	Ekibimiz sizi trenle çıkardı ama hiçbiri trene binemedi mi??
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Train_Failure_2	CRC, treni daha fazla tutamazdım. Süreklilik her şeyden önce gelir. Bunu biliyorsunuz.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Train_Leaving	CRC. Lütfen. Henüz binmediyseniz hemen binin. Birazdan hareket ediyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Extraction_Train_Partial	Herkes trene yetişemedi. Lanet olsun.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_ExtractionEmergency_Start	Meteoroloji istasyonu çalışıyor. Bravo, o sinyali alıyor musun?
+Narrative_Subtitles/Subtitle.Play_CVO_BU_ExtractionEmergency_Start_2	Anlaşıldı Foster. Bravo geliyor.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_CommandCentreCode	Cevap verin... cevap verin... ben Foster, beni duyan var mı?..
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_CommandCentreCode_2	Bu... etkileyici. Tamam. Güzel. Şey, Genişleme Tüneli'nde bindiğim bu tren ta D.C.'ye kadar gidiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_CommandCentreCode_3	Ben oraya gidiyorum, siz de gelebilirsiniz ama güvenlik karantinası yüzünden tren şu an hareket edemiyor. Karantinayı kaldıracak bir kod da şeyde, ıı, Merkez... Merkezi Komuta'da olmalı.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_CommandCentreCode_4	Kodu almadan önce sunucuları yeniden başlatmanız ve sistem açılabilsin diye biyo tarayıcıları temiz tutmanız gerekecek. Bunu da hallettiniz mi... kurtulduk demektir.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_DyingAlone	Kilit açıldı! Pekâlâ, siz işinizi yaptınız, şimdi ben de kendiminkini yapıyorum... Ya da Whitaker'ınkini. Süreklilik protokolü de "fazladan ceset olmaz" diyor. Haha. Hoşça kalın.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_DyingAlone_2	Bu da ne böyle... Sizi ekiyor... Kurtarma ekibi, o Whitaker değildi... o bir... Bize oyun oynadılar.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_ExplodeThrough	Ah, telsiz... güzel. Hey, siz. Kimsenin bizi burada bulacağını sanmıyordum. Ben, şey, Direktör Whitaker. DTRA. Tam zamanında geldiniz, çünkü Genişleme Tüneli'nde mahsur kaldım.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_ExplodeThrough_2	Buraya tek yol, Yaşam Alanı üzerinden Merkezi Komuta'dan geçiyor ama orası mühürlenmiş. Biraz patlayıcı bulup yolu açmanız gerekecek, yani... ne kadar erken, o kadar iyi. Sizi izliyor olacağım.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_ExplodeThrough_3	...Ciddi bir parazit var, sesimin ulaşıp ulaşmadığından emin değilim. Ekip, Direktör'ü bulmak için tesisin daha derinlerine ilerlemeniz ve şunu denemeniz gerekecek...
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_FixVentilation	Hey. Hey, siz. Beni... beni duyuyor musunuz? Ah... güzel. Neredeyse kemerimi yemeye başlayacaktım. Adım Whitaker, DTRA'danım. Genişleme Tüneli'nde sıkıştım, beni buradan çıkarmanız lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_FixVentilation_2	Bulunduğunuz yerden buraya gelebilirsiniz, şey... havalandırma üzerinden Merkezi Komuta'dan geçmeniz gerekecek ama orası tıkalı. Hadi temizleyin orayı... Sizi izliyor olacağım.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_FixVentilation_3	...Allah kahretsin... şu lanet olası alete inanamıyorum. Neden buralarda hiçbir şey çalışmı... Beni duyuyorsanız daha derine inmeden önce Direktör'ün güvende olduğundan emin olun, bizim de şundan emin...
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_LeavingAlone	İzciler, başardınız! Vergilerimiz boşa gitmiyor! Belki yine de size bir rozet verirler ama bu treni kaçırdınız. Kusura bakmayın! Bir sonrakine binersiniz. Hehe.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_LeavingAlone_2	Bu da ne böyle... Sizi ekiyor... Kurtarma ekibi, o Whitaker değildi... o bir... Bize oyun oynadılar.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_LeavingAlone_3	Kahretsin. Neyse, artık önemi yok. Kurtarma ekibi, gitmeniz lazım. Yeşil ışıkları takip edin. Yüzeydeki bir kapağa çıkan bir kaçış yolu var.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_LeavingAlone_4	Yukarı çıkın. Sizi oradan alabiliriz ama eğitim tesisine çıkmanız gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_WaterPressure	Ah, bu şey açık mı? Sonunda... burayı öylece terk etmeyeceklerini biliyordum. Tamam, güzel. Bakın, ben DTRA direktörüyüm. Malcolm Whitaker. Genişleme Tüneli'ne kilitli kaldım.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_WaterPressure_2	Buraya Merkezi Komuta ve rezervuar üzerinden bir yol var ama... su basıncıyla ilgili bir sorun var, bana ulaşmak için onu düzeltmeniz gerekecek. Çabuk olun. Sizi izliyor olacağım.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_WaterPressure_3	...Sesimin hiç ulaşıp ulaşmadığından emin değilim. Beni duyuyorsanız daha derine inmeden önce VIP'in güvende olduğundan emin olun, şundan emin olmamız lazım...
+Narrative_Subtitles/Subtitle.Play_CVO_BU_MatchStart	Kurtarma ekibi, Raven Rock'a yaklaşıyorsunuz. Yürüttüğüm için kusura bakmayın... yüzey istila edilmiş ama sığınak hemen önünüzde ve Whitaker içeride olmalı... umarım.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_MatchStart_2	Son yardım sinyali Merkezi Komuta'dan geldi. Tünel sistemine girin, hepsi ana patlama kapısında birleşiyor. Gördüğünüzde anlarsınız.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_ArmDetonator	Ateşleyiciye güç geldi. Kurun ve tıkalı kapıyı patlatarak açın. Ateşlerken de geri çekilin.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_ClearDebris	Ah, kapı yıkıldı... ama şimdi de yolumuzda moloz var. Onu temizlemeniz gerekecek. Hasarlı rayda yola çıkmayız.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_CommandCentreCode	CRC Komuta, duyuyor musunuz?.. Ah, gitmiyor...
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_CommandCentreCode_2	Harika iş çıkardınız. Teşekkür ederim. Artık çok yakınsınız, bulunduğunuz yerin hemen ilerisindeyim. Genişleme Tüneli trenindeyim. Tren bizi güvenli bir yere, D.C.'deki Acil Durum Operasyon Merkezi'ne götürebilir.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_CommandCentreCode_3	Bize katılabilirsiniz ama ihlal protokolü kapsamındaki güvenlik alarmı hâlâ etkin olduğu için tren kilitli. Merkezi Komuta binasında alarmı sonlandıracak bir kod olmalı.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_CommandCentreCode_4	Kodu almak için sunucuları yeniden başlatın ve bu sırada biyo tarayıcıları temiz tutun. Sonra buradan çıkıyoruz. Whitaker, son.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_DetonatorPower	Alarm devre dışı. İyi iş, CRC. Yanımda kalın. Birlikte gideceğiz, bu yüzden trenin kalkışa hazır olması gerekiyor ama hattın ilerisindeki kapı sıkışmış.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_DetonatorPower_2	Patlayıcılarla neredeyse açmıştık ama yarıda kaldık. Sizin tek yapmanız gereken ateşleme devresini çalıştırıp tetiklemek.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_ExplodeThrough	Deneme. Merhaba. Ben DTRA'dan Direktör Malcolm H. Whitaker. Yardım çağrımı duymuş olmalısınız? Teşekkür ederim... Dinleyin, Genişleme Tüneli'ndeyim.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_ExplodeThrough_2	Merkezi Komuta'ya Yaşam Alanı üzerinden gelebilirsiniz ama orası mühürlendi. Biraz patlayıcı bulursanız yolu açmak çabuk olur.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_ExplodeThrough_3	Hadi başlayın, ilerleyişinizi buradan takip edeceğim.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_ExplodeThrough_4	...şu lanet olası şeye inanamıyorum, neden artık hiçbir şey çalışmıyor... beni duyuyorsanız daha derine inmeden önce Direktör'ün güvende olduğundan emin olun, şundan emin olmamız lazım...
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_FixVentilation	Ben DTRA'dan Direktör Malcolm H. Whitaker. Demek sinyalim ulaştı, çok şükür. Aşağıda, demiryolu hattının bulunduğu Genişleme Tüneli'ndeyim. Havalandırma üzerinden Merkezi Komuta'ya geçmeniz gerekecek.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_FixVentilation_2	Geçit tıkalı ama temizlerseniz bana ulaşabilirsiniz. İlerleyişinizi buradan takip edeceğim.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_FixVentilation_3	...bir şey sinyali zayıflattı, duyduklarından emin değilim... ekip, Direktör'ü bulmak için tesisin daha derinlerine ilerlemeniz ve şunu denemeniz gerekecek...
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_WaterPressure	Ben DTRA'dan Direktör Malcolm Whitaker. Süreklilik acil durum sisteminin çalıştığını görmek güzel. Ne yazık ki Genişleme Tüneli'nde mahsur kaldım.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_WaterPressure_2	Merkezi Komuta'ya rezervuar üzerinden geçebilirsiniz ama... rezervuarın basınç kilidi sistemi devreye girmiş... Bunu çözerseniz bana ulaşabilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_WaterPressure_3	Geldiğiniz için teşekkür ederim. İlerleyişinizi buradan takip edeceğim.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_VIP_WaterPressure_4	...ve korkarım sinyalimiz beklediğimizden fazla karıştırılıyor... ekip, VIP'i bulmak için tesisin daha derinlerine ilerlemeniz ve şunu denemeniz gerekecek...
+Narrative_Subtitles/Subtitle.Play_CVO_BU_WeatherStation_Start	Kurtarma ekibi, yüzeydesiniz. Bravo'nun iniş bölgesini işaretlemek için meteoroloji istasyonuna en kısa sürede elektriği geri getirin.
+Narrative_Subtitles/Subtitle.Play_CVO_BV_EarlyExtractionReady	Iııı, Bravo burada. Erken tahliye için hazırız, ııı, bir işaret verin yeter.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_1stFileUploaded	Bir planı aldık, şimdi kalanını gönderin.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_2ndFileUploaded_01	İki plan alındı, bir tane daha olmalı.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Courthouse	Malzemeleri güvenceye aldınız, aferin. Dışarı, 75. Sokak'a çıkın. Adliyeyi arıyorsunuz. Planlara göre Broadway'e ulaşmak için içinden geçmeniz gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_DestroyObstacle	Ah, kahretsin... ordu duvarı çoktan bitirmiş. Tamam, etrafından dolaşmanın yolu yok, yani... içinden geçmeniz gerekecek.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_DestroyObstacle_2	Ordunun orada istihkâmcıları vardı. Bir yerde patlayıcı saklamış olmalılar. Onlarla duvarı patlatıp geçin. Gürültülü olacak ama... tek seçeneğiniz bu.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_EvacPlan	Sinyal geri geldi Vic! Onlara yeniden ulaştık! Queens ekibi. Telsiz çalışıyor, demek ki ne yaptıysanız işe yaradı ama şimdi sizi oradan çıkarmamız lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_EvacPlan_2	Görünüşe göre en iyi çıkış yolu... Broadway üzerinden. Dümdüz bir yol olmayacak ama sizi bir CRC güvenli evinden geçirecek bir rota görüyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_EvacPlan_3	Harekete geçin, yakında bir kapı var. Onu bulun, geçin, biz de sizi nasıl çıkaracağımıza bakalım.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_EvacPlan_Generic	Aldık! Tamam... Jackson Heights'tan çıkmak için hâlâ kullanılabilir yollar var. Broadway'e ulaşmanız gerekiyor. Bu... (bıkkın) kolay bir yol değil... ama yolda bir CRC güvenli evi var.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_EvacPlan_Generic_2	Bir kapı arayın. Ondan geçin, sonraki adımlarınızı biz ayarlarız.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Arrival	Cehennemden kalkan tarifeli ekspres seferiniz tam vaktinde ve kalkışa hazır!
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Arrival_Bravo	Ben, şey, pazardaki iniş bölgesine kondum, kara ekibi, hadi, şey, binin bakalım.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Complete	Ekip kurtuldu... hiç değilse o var.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Failure	Ne. Lanet. Bir. Felaket. Her şey... her şey daha da kötüye gidiyor. Şimdi ne halt edeceğiz?
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Leaving	Iıı, burada oturup yem olmayı beklemeyeceğim, yani ya şu saniye binersiniz ya da sizi bırakıp giderim!
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Leaving_Bravo	Hemen toparlanın kara ekibi, binip havalanma vakti.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Partial	Queens ekibinin bir kısmı kurtuldu... umduğumdan fazlası bu.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_PreparePlatform	Hey, n'aber? Yolcularım siz misiniz? Pekâlâ, dinleyin, çünkü kötü haberlerim var. Bu eski havai trenler, üstünde bir sürü bok duran elektriksiz raylarda yürümez.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_PreparePlatform_2	Heh, öyle nazlıdırlar işte. Otomatik sinyal sistemleri mi? Hiç sorma, hepsi tamamen boka sarmış.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_PreparePlatform_3	Ama hattı temizler, cereyanı geri getirir ve bana manuel bir giriş sinyali anahtarı bulursanız, bu lokomotifi dosdoğru size getiririm, hiç sorun değil.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Ready	Gitme vakti, binin!
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Start	İşte bu! Tamam, getiriyorum, hazır olun çünkü burada oyalanmayacağım!
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Extraction_Start_Bravo	Görüyorum, şimdi ateşinize doğru alçalıyorum.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_GetTo_Market	Geçtiler. Queens ekibi, açık hava pazarından tahliye olacaksınız. Bravo yakıt aldı, sizinle orada buluşacak, o yüzden acele edin.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_GetTo_Platform	Geçtiler. Queens ekibi, havai metro peronundan tahliye olacaksınız. Kaçış planlarına göre sizi oradan çıkarabilecek bir MTA makinisti hâlâ var, o yüzden hemen oraya çıkın.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_MatchStart	Başardınız! Bütün VIP'ler bindi. Harika iş, Queens ekibi. Lokantada bekleyin, ordu helikopteri sizi eve götürmek için hemen geri dönüyor.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_MatchStart_Helicopter	Ah, anlaşıldı, anlaşıldı, CRC Komuta, burası Hurricane 3-1, kargo güvende, b... (SİLAH SESLERİ) Siktir, ISIRILMIŞ! BİRİ ISIRILMIŞ! BİZ... AAAHHH! (bağlantı kesilir)
+Narrative_Subtitles/Subtitle.Play_CVO_BW_MovieTheater	Güzel. Bu bize biraz zaman kazandırır. Şimdi dışarı, 75. Sokak'a çıkın. Bir sinema arayın. Planlara göre Broadway'e en iyi geçiş yolu orası.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_PlansFound	Tamam. Planlar sizde. Hemen bize gönderin, kaçış yolunuzu bulmamız lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Prepare_Market	Tamam, pazardasınız. Bravo hazır, yalnız... nereye ineceğini bilmesi gerekecek. Önceki tahliyelerde alınmak için işaret ateşi kullanılıyordu.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Prepare_Market_2	Hâlâ orada olmalı. Yakabiliyor musunuz bir bakın. Evet, heyyy millet, ben buraları ııı pek bilmem, o yüzden şey, ııı, görsel bir işaret çok, ıı, çok makbule geçer.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Prepare_Market_3	Hadi başlayın. Yanabilecek ne bulursanız kapıp üstüne atın.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Prepare_Platform	Tamam Queens ekibi, aferin. Şimdi kaçış planına göre istasyonu MTA makinisti için hazırlamanız gerekecek.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Prepare_Platform_2	Olabildiğince çabuk oraya elektrik verin, sonra sizi alması için ona işaret verin.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Prepare_Station	Tamam Queens ekibi, aferin. Şimdi kaçış planına göre istasyonu MTA makinisti için hazırlamanız gerekecek.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Prepare_Station_2	Olabildiğince çabuk oraya elektrik verin, sonra sizi alması için ona işaret verin.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Safehouse_FireStation	Queens ekibi. Güvenli evimize, yakındaki itfaiyeye yaklaşıyor olmalısınız. Malzemelerimiz orada, o yüzden içeri girin, binayı temizleyin ve güvenceye almak için ne gerekiyorsa yapın.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Safehouse_FireStation_2	Bütün kapıları ve pencereleri kapatacak bir kepenk sistemi var. Elektrik verip çalıştırın. O malzemeleri korumamız şart.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Safehouse_Grocery	Queens ekibi. Güvenli eve yaklaşıyor olmalısınız: yakındaki market. Malzemelerimiz orada, o yüzden içeri girin, binayı temizleyin ve güvenceye almak için ne gerekiyorsa yapın.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Safehouse_Grocery_2	Bütün kapıları ve pencereleri kapatacak bir kepenk sistemi var. Elektrik verip çalıştırın. O malzemeleri korumamız şart.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Safehouse_Medical	Ekip. Güvenli eve yaklaştığınızı görüyoruz. Orası klinik. İçerideki malzemeleri korumanız gerekiyor. İçeri girin ve orayı temizleyin. Sonra bütün girişleri kapatmaya çalışın.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Safehouse_Medical_2	Güvenli eve elektrik verirseniz açabileceğiniz basit bir kepenk sistemi var. Bu, ölüleri bir süre dışarıda tutar.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_StockUp	... Bu... ne halt oldu şimdi?
+Narrative_Subtitles/Subtitle.Play_CVO_BW_StockUp_2	Düştüler. He... helikopter az önce düştü.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_StockUp_3	Hassiktir. Biz... o... içerideki bütün o insanlar!
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Subway	Güvenli evde iyi iş çıkardınız. Şimdi dışarı, 75. Sokak'a çıkın ve metro girişini bulun. Planlara göre metro tünelinden kestirme yapıp Broadway'e ulaşabilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_Subway_2	Ve çok dikkatli olun. Dışarısı kalabalık görünüyor.
+Narrative_Subtitles/Subtitle.Play_CVO_BW_SubwayTraversal	Queens ekibi. Tünel boyunca kuzeybatıya ilerlemeniz gerekiyor...
+Narrative_Subtitles/Subtitle.Play_CVO_BW_SubwayTraversal_2	planlarda sizi Broadway'e çıkaracak bir yol var, yeter ki aşağıdaki güvenlik kapısına güç veren şeyi devre dışı bırakın. Ve dikkatli olun.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Complete	Herkes çıktı. Memnun musunuz, doktor?
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Complete_2	Ben... (uzun bir sessizlik)... tatmin oldum.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Failure	Siz işinizi hallettiniz doktor, ama ben benimkini halledemedim. Ekibim kurtulamadı.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Failure_2	(neredeyse sinirli) (yapmacık bir anlayışla) Başınız sağ olsun ama bu fedakârlık çok daha fazla kişiyi kurtaracak.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Ground_Arrival	Ah, eski dostumuz... MEDEVAC avluda hazır, kara ekibi. Gelin bakalım.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Ground_Leaving	Birazdan... avludan havalanıyorum. Geliyorsanız... şimdi gelseniz iyi olur.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Ground_Start	CRC Komuta. Doktorlar, tahliye için hazır mıyız?
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Ground_Start_2	Sentez... yeterli. Hazırız.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Ground_Start_3	Pervaneler çoktaaan dönüyor şef, rotorlar havada ve, şey, çatıya geliyorum. Birazdan yukarıda görüşürüz.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Partial	Herkesi çıkaramadık. Umarım hayatlarına değmiştir, doktor.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Partial_2	(neredeyse şaşırmış) Kesinlikle değdi, hatta fazlasıyla.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Roof_Arrival	Burası Bravo. Yeriiimde... iniş bölgesindeyim. Çatıda görüşürüz.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Roof_Leaving	Havada... daha fazla duramam ekip. Hadi, şey, elinizi çabuk tutun.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Roof_Start	Olağanüstü! Ekibimizin üzerinde çalışacağı pek çok şey var. Sabırsızlıkla bekli...
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Roof_Start_2	Doktor, her şey buysa hemen çıkıyoruz. Bravo?
+Narrative_Subtitles/Subtitle.Play_CVO_HP_Extraction_Roof_Start_3	Pervaneler çoktaaan dönüyor şef, rotorlar havada ve, şey, çatıya geliyorum. Birazdan yukarıda görüşürüz.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GetFilters	Ahhh, kahretsin. Hava brifingde söylenenden kötü olmalı. Kamyonun filtreleri bitmiş. Görünüşe göre yedek filtreler, burası henüz düzgünken... [klavye sesi]... ikinci kattaki güvenli depoya konmuş.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GetFilters_2	Yukarıda yeni filtreler olmalı ama... karantina çöktüğünde içeriye kontaminasyon sızmış. Lanet olsun.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GetSamples	Hasta dosyaları geliyor. Bekleyin... hm, hastane sistemleri az önce devre dışı kaldı. Bütün binalardaki güvenlik kapılarının kilidi açılıyor.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GetSamples_2	Pekâlâ ekip, Doktor Thompson ve Doktor Vanderhoff sonraki adımlar için İzlanda'dan görüşmeye katılıyor. Sizi bağlıyorum.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GetSamples_3	(öhöm) Iı, merhaba. Selam, evet, ben Thompson, teşekkürler, bu... bu... harika.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GetSamples_4	Çok iyi, Bayan Pierce. Evet, hasta kayıtları modelimizle uyuşuyor gibi görünüyor ama doğrulanması gerekiyor. Bölgedeki bazı kadavralara ait bir dizi hedef kan grubu belirledik.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GetSamples_5	Bunlar bizim için özellikle önemli, bu yüzden kan grubu eşleşen kadavralardan doku numunesi almanız gerekecek. Hazır olduğunuzda.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GoSamplesFinale	Karantina binası temizlendi. Artık içeri girebilirsiniz. Doktorlar, içeri girip işlemlerini yürütmek için laboratuvara gitmenizi istiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GoSamplesFinale_2	Evet. Laboratuvarda, doku numunelerini yerleştirdikten sonra sentez sürecini başlatmanızı sağlayacak bir makine bulacaksınız. Bizim ihtiyacımız olan, makinenin çıktısı.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GoSamplesFinale_3	Anlaşıldı. Hazır olduğunuzda girin ekip.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GoTruck	Doktorlar, bu kadar numune işlem için yeterli mi?
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GoTruck_2	Ha?.. Ah! Iı... evet, sanırım muhtemelen, ıı...
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GoTruck_3	(sözünü keserek) Yeterli olacak, Bayan Pierce. Devam edin.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_GoTruck_4	Tamam. Ekip, karantinaya alınmış kanada girip o numuneleri işlemeniz gerekiyor ama içerideki hava ölümcül. Avluda bir dekontaminasyon kamyonu var. Girmeden önce havayı temizlemesi için onu çalıştırın.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_HalfSamples	Vay... o hasta yakın bir kadavroid dönüşümün bütün belirtilerini gösteriyormuş... ama dönüşmeden önce ölmüş. Acaba...
+Narrative_Subtitles/Subtitle.Play_CVO_HP_HalfSamples_2	Iı, ekip, görünüşe göre bu, ihtiyacınız olan numunelerin yarısı kadar ediyor.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_HalfSamples_3	Devam edin.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_MatchStart	Başardınız. Sizi Manhattan'ın bu kadar içlerine gönderdiğim için tekrar özür dilerim. NIDC ve DSÖ burayı işaretledi. Hastaneyi. Fırsatını bulunca içeri girin. Her kanadın bir kayıt ofisi var. Toplam 3 tane.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_MatchStart_2	İçeri girip her birinden hasta dosyalarını almanız gerekiyor. Hazır olduklarında bilim ekiplerini telsize bağlayacağız. Daha fazlasını onlar anlatacak.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_SamplesFinaleInteractSpeedUp	(heyecanla) Tamam, tamam, çalışıyor! (sakinleşerek, biraz ciddi) Iı, temel süre biraz uzun... sentezlemek biraz zaman alabilir, yani, ıı... dikkatli olun.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_SamplesFinaleInteractSpeedUp_2	O verileri almadan ölmeyin. (cılız bir sesle) Ya da hiç ölmeyin! Sadece, y... yaşamaya devam edin!
+Narrative_Subtitles/Subtitle.Play_CVO_HP_SamplesFinaleInteractSpeedUp_3	(sabırsızca) Ne kadar süreden bahsediyoruz?
+Narrative_Subtitles/Subtitle.Play_CVO_HP_SamplesFinaleInteractSpeedUp_4	Iı, hayır. Bütün süreç boyunca boş boş beklememeliler. Ekibiniz katta ve soğutucularda kadavra arayabilir. Yalnızca doğru kan grupları.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_SamplesFinaleInteractSpeedUp_5	Daha fazla numuneyle veri setine ek karşılaştırma noktaları eklemiş olurlar. Daha iyi bir model, daha hızlı bir sentez demek.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_SamplesFinaleSpeedUpSuccess	İşe yaradı! Bu biraz zaman kazandıracak... ve sentezin doğruluğunu artıracak!
+Narrative_Subtitles/Subtitle.Play_CVO_HP_SF_QuarantineVented	Pekâlâ, kamyon işini yaptı. Karantina binası temiz olmalı. Şimdi doktorların çalışması için laboratuvara girmemiz lazım ama orası hâlâ karantinada.
+Narrative_Subtitles/Subtitle.Play_CVO_HP_SF_QuarantineVented_2	Bunu güvenlik odalarından kapatmanız gerekiyor: Biri kuzey kanadında, biri güneyde. İkinci kat.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ExtractionArrival	Tamam, işte bu! Herkes binsin!
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ExtractionComplete	Bu tam bir delilikti. Ben... siktir, ben bu işe sadece o lanet vergi indirimleri için girmiştim! Ben... yetkin değilim! Hem şimdi kime istifa edeceğim ki?!
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ExtractionComplete_2	Hey, sakin ol Waldo, herkesi sağ salim çıkardın! Telsiz konuşmalarının biraz cilaya ihtiyacı var, orası kesin ama... alabileceğimiz her yardıma ihtiyacımız var.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ExtractionFailure	Bu tam bir delilikti. Ben... siktir, ben bu işe sadece o lanet vergi indirimleri için girmiştim! Ben... yetkin değilim! Hem şimdi kime istifa edeceğim ki?!
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ExtractionFailure_2	Hayatta olmaz, öyle bırakıp gidemezsin. Seni cepheden uzak tutacağız, orası kesin ama önce yüz yüze konuşacağız: koca bir ekibin ölümüne nasıl sebep olduğunu.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ExtractionLeaving	Iıııh, millet, gerçekten gitmemiz lazım!
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ExtractionPartial	Bu tam bir delilikti. Ben... siktir, ben bu işe sadece o lanet vergi indirimleri için girmiştim! Ben... yetkin değilim! Hem şimdi kime istifa edeceğim ki?!
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ExtractionPartial_2	Sana yalan söylemeyeceğim, bu mükemmel olmaktan çok uzaktı. Az önce iyi insanlar kaybettik. Ama hemen havlu atma, sana hâlâ ihtiyacımız var. Pennsylvania'ya gelince konuşuruz.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleEnd_Boat	Ah, helal olsun be millet! Tamam, bakın, son bir şey, tekneyi yeniden çalıştırmanız lazım. Ha-ha-hareket edemiyorsa, bilirsiniz, tekne dediğin, pek yaşamak istemeyeceğin bir yerdeki tuhaf bir evden ibarettir,
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleEnd_Boat_2	ve... (kendini toparlayarak) öhöm, yani... tekneyi çalıştırmanız lazım. Ama biraz sürüyor ve epey gürültülü. B-başarırsınız millet.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleEnd_Boat_3	Daha iyi.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleEnd_Train	Ah, helal olsun be millet! Tamam, bakın, son bir şey, trenin motorunu hazırlamanız lazım. Ha-ha-hareket edemiyorsa, bilirsiniz, hepimiz içinde mahsur kalıp bekleriz,
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleEnd_Train_2	sanki yine işe gidip geliyormuşuz gibi, ve ıı... öhöm, yani... motoru hazırlamanız lazım. Ama biraz sürüyor ve biraz gürültülü... ama b-başarabilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleEnd_Train_3	Güzel.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Boat	V-Vic?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Boat_2	Ben Pierce. Dinliyorum.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Boat_3	Iıı, sanırım adamların şu an marinada. Şimdi uygun bir zaman mı?..
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Boat_4	Bence öyle olsa iyi olur.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Boat_5	Tamam, tamam, tamam (derin bir nefes alıp kendini gaza getirir)... y-yani, tekneyi çalıştırmak için su pompasını tamir etmeniz, kayıkhaneye elektrik vermeniz ve
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Boat_6	... ıı, ah! Benzin! Çalıştırmadan önce tekneye benzin koymanız lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Train	V-ıı-Victoria?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Train_2	Dinliyorum.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Train_3	Senin, ıı, ekibin şu an tren deposunda, ben...?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Train_4	Evet. Evet. Tabii ki.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Train_5	Tamam, tamam, tamam (derin bir nefes alıp kendini gaza getirir)... y-yani, treni hareket ettirmek için bozuk rayı tamir etmeniz,
+Narrative_Subtitles/Subtitle.Play_CVO_LW_FinaleStart_Train_6	tren deposunun kapılarını açmanız ve, ve, ııı elektrik! Elektriği geri getirmeniz lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GasStationFuel	Ahhh, ah. Doğru. Doğru ya...
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GasStationFuel_2	Ahhh, ah. Doğru. Doğru ya...
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GasStationFuel_3	Waldo, umarım önemli bir şeydir.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GasStationFuel_4	Heh, evet, ıı, aslında biraz komik ama şimdi baktım da... güleceksiniz: Yakıtımız bitmiş!
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GasStationFuel_5	Eee, buraya gelirken benzin istasyonuna uğrayıp, şey, yakıt hatlarını açabilir misiniz?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GasStationFuel_6	(sabrı tükenmiş) Benzin istasyonu. Tabii. Oradayken başka bir şey ister misin? Sakız? Biraz cips belki? Nasılsa kimse hayatını falan riske atmıyor.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GasStationFuel_7	Hehhheh... ee... h-hayır, sadece yakıt yeter.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GoToFinale_Boat	Kritik malzemelerin alındığı onaylandı. Saha ekibi, tahliyeye yardım etmek için marinaya ilerleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GoToFinale_Boat_2	Aman Tanrım, lütfen.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GoToFinale_Train	Kritik malzemelerin alındığı onaylandı. Saha ekibi, tahliyeye yardım etmek için tren deposuna ilerleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_GoToFinale_Train_2	Hele şükür be!
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Boat	Pennsylvania saha ekibi Lewiston'a varıyor, Valdez... Valdez? Sen... yerinde misin?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Boat_2	(mikrofonla boğuşarak) Ah... ah, ben... Victoria, evet, seni duyuyorum. Dinle, çok şükür geldiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Boat_3	İlacımız bitti, tahliye aracımız hurdaya döndü, neredeyse hiç müdahalecimiz kalmadı, kalanlar da dört bir yana dağıldı ve ben ne yapacağımı bile bilmiyo...
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Boat_4	(sözünü keserek) Valdez. Dinle. Odaklan. İlaç lazım. Tahliyenin sorunu ne?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Boat_5	E-evet, tamam, evet, yani, tekne çalışmıyor, pompa gibi bir şeyde sorun var, bilmiyorum, onu tamir etmek için de doğru parçalar lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Boat_6	Tamam. Saha ekibi, ilaçları ve onarım parçalarını güvenceye alın. Valdez, telsiz konuşmalarını kısa tut. Kafa karışıklığını kaldıramayız. Anlaşıldı mı?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Boat_7	Ben... a-anlaşıldı, evet, a-anladım... Evet...
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Train	Pennsylvania saha ekibi Lewiston'a varıyor, Valdez... Valdez? Sen... yerinde misin?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Train_2	(mikrofonla boğuşarak) Ah... ah, ben... Victoria, evet, seni duyuyorum. Dinle, çok şükür geldiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Train_3	İlacımız bitti, tahliye aracımız hurdaya döndü, neredeyse hiç müdahalecimiz kalmadı, kalanlar da dört bir yana dağıldı ve ben ne yapacağımı bile bilmiyo...
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Train_4	(sözünü keserek) Valdez. Dinle. Odaklan. İlaç lazım. Tahliyenin sorunu ne?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Train_5	Tamam, yani, tren hiçbir yere gidemiyor çünkü raylarda falan bir sorun var, onu tamir etmek için de doğru parçalar lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Train_6	Tamam. Saha ekibi, ilaçları ve onarım parçalarını güvenceye alın. Valdez, telsiz konuşmalarını kısa tut. Kafa karışıklığını kaldıramayız. Anlaşıldı mı?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_MatchStart_Train_7	Ben... a-anlaşıldı, evet, a-anladım... Evet...
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ParkPower	Iııh, sadece... sadece bir şey daha, heh, söylemeyi unuttum ama, ııı, biz, şey, daha fazla cereyana ihtiyacımız olacak?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ParkPower_2	Yani parka gidip... buraya biraz elektrik yönlendirebilirseniz harika olur.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_ParkPower_3	Harika mı olur?? Seçeneğimiz mi var? (kendi kendine) Tanrım, bana sabır ver... (yeniden mikrofona) Tamam
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Boat	(telsizle boğuşarak) S-sen... dur, aldılar mı?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Boat_2	Evet, aldılar. Şu an sana doğru yoldalar.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Boat_3	Tamam, tamam, güzel, bu iyi ama, ahhh, kahretsin, söylemeyi unuttum, şey... orada... bak, işleri batırdım.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Boat_4	Söylesene adamım.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Boat_5	Siiiz marinaya giremezsiniz. Şey, kumandalı anahtar olmadan. Ah, bir de, ıı, kasabada NIDC'den adamlar vardı...
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Boat_6	bu cesetler üzerinde, şey, kan tahlili gibi şeyler üzerinde araştırma yapıyorlardı, ıı, ben de onlara yardım edecektim.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Boat_7	Ama onlar, ıı, şu an pek ölü sayılırlar ve çalışmaları olmadan gidersek başımız gerçekten belaya girecek.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Train	(telsizle boğuşarak) S-sen... dur, aldılar mı?
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Train_2	Evet, aldılar. Şu an sana doğru yoldalar.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Train_3	Tamam, tamam, güzel, bu iyi ama, ahhh, kahretsin, söylemeyi unuttum, şey... orada... bak, işleri batırdım.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Train_4	Söylesene adamım.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Train_5	Siiiz tren deposuna giremezsiniz. Şey, kumandalı anahtar olmadan. Ah, bir de, ıı, kasabada NIDC'den adamlar vardı...
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Train_6	bu cesetler üzerinde, şey, kan tahlili gibi şeyler üzerinde araştırma yapıyorlardı, ıı, ben de onlara yardım edecektim.
+Narrative_Subtitles/Subtitle.Play_CVO_LW_Research_Train_7	Ama onlar, ıı, şu an pek ölü sayılırlar ve çalışmaları olmadan gidersek başımız gerçekten belaya girecek.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_1Left	Bir tane kaldı.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_2Left	İki tane daha.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_BrightsPark	Brights Parkı'na elektrik geldi.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_BV_ExtractionArrival	Burası Bravo, çatıda yerimdeyim ve heeemen kalkmaya hazırım.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_BV_ExtractionLeaving	Buraaası Bravo, şey, havalanma vakti geldi. Herkes en kısa sürede binsin lütfen, sağ olun 2. Ekip.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_BV_ExtractionStart	Anlaaaşıldı dostum, sana doğru geliyorum, yukarıda görüşürüz.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_BV_GymHoldoutEnd	Burası Bravo, yolcuların bindiğini ve güvende olduğunu onaylıyorum. Şimdi, şey, havalanıyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_BV_GymHoldoutStart	Seni duyuyorum 2. Ekip, biz... o insanları almak için hemen yola çıkıyoruz, sadece, şey, sakıncası yoksa birkaç dakika dayanın.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_CCPowerOn	H-... hey! Bu açık mı? Iı, beni duyabiliyor musunuz?
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_CCPowerOn_2	Hey, aşağıdakiler. Işıkları açtığınız için teşekkürler.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_CCPowerOn_3	Yukarıda mahsur kaldık. Lütfen, onları bizden uzaklaştırmanız lazım...
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_CCPowerOn_4	Sanırım nasıl yapılacağını da biliyorum: spor salonundaki ses sistemi. Sesini sonuna kadar açın, bütün mahalle duyar.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_CCPowerOn_5	Ah, ah, spor salonunda bir telsiz de var! Siz... siz, şey, arkadaşlarınızdan gelip bizi almalarını isteyebilir misiniz?
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_GymDistract	Lanet olsun! Siktir! Yukarıda kapıya vuruyorlar! Spor salonunda biraz gürültü yapın!
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_GymDistractBad	Neredeyse içeri girdiler! Lütfen! Dikkatlerini dağıtmanız lazım!!
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_GymDistractPower	Lanet olsun! Siktir! Spo... spor salonundaki müzik kesildi! Elektrik gitti! Geri getirin!
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_GymDistractPower_02	Siktir! Siktir! Elektrik gitti! Müziği yeniden açın! Lütfen!
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_GymDistractSuccess	S... sanırım işe yaradı!
+Narrative_Subtitles/Subtitle.Play_CVO_PO_CollectData	2. Ekip, bir sorun var. Pottsville'de konuşlanan NIDC araştırmasını bitirememiş. Çalışmalarını şehir merkezinin dört bir yanından toplamanız gerekecek.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_DataSent	Veriler alındı. Mükemmel iş, 2. Ekip. Bunları hemen analize göndereceğiz. Tahliye için hazır olduğunuzda Bravo'yu çağırın.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_ExtractionComplete	Herkes tamam. Onları eve getir.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_ExtractionPartial	Hayatta kalanları da verileri de aldık. Keşke bütün ekibi de çıkarabilseydik.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GauntletGate	O kapı şehir merkezine çıkıyor. Geçmek için onu etkinleştirmeniz gerekecek.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GauntletStart	Tamam, hayatta kalanlar güvende ama görünüşe göre umduğumuz herkesi çıkaramadık. NIDC'nin virüsle bir şekilde bağlantılı önemli bir araştırma yürüttüğünü biliyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GauntletStart_2	Her neyse, onu kendimiz almamız gerekecek. Kolay olmayacak ama... şehir merkezine gitmeniz lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GauntletStart_3	Pekâlâ, hayatta kalanlar çıktı... ama aralarında NIDC'den kimse yok. Bir tür NPV araştırması üzerinde çalıştıklarını biliyoruz, o yüzden şimdi onu kendimiz almamız gerekecek.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GauntletStart_4	Kolay olmayacak ama... şehir merkezine gitmeniz lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GauntletStart_5	2. Ekip, Pottsville şehir merkezinde çok sayıda ölü tespit ediyoruz, o yüzden hazır olun.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GauntletStart_6	Güzel, su verilerinin hepsi bu.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GotDecryptionKey	Şifre çözme anahtarı güvence altında.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GotHardDrives50	Sabit disklerin yarısını aldınız. Devam edin, hepsine ihtiyacımız var.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GotHardDrivesAll	Bütün sabit diskleri aldık.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GotWaterSamples	Oraya giden yolunuzda bir sürü dükkân ve iş yeri var. Yol boyunca donanmak için onlardan yararlanın.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_GreenGrove	Green Grove'a elektrik geri geldi.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_MatchStart	Gizli yaklaşma başarılı... 2. müdahale ekibi Pottsville'in dış mahallelerine varıyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_MatchStart_2	Pekâlâ 2. Ekip. Toplum Merkezi'ne girmeniz lazım. Orada mahsur kalanlar hâlâ hayatta ve NIDC'den olabilirler,
+Narrative_Subtitles/Subtitle.Play_CVO_PO_MatchStart_3	ama yakındaki trafoları tamir etmeden içeri giremezsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_MatchStart_4	1. Ekip bunun üzerinde çalışıyordu ama... kurtulamadılar. Cesetlere bakın. CRC'den olanlara. İhtiyacınız olan aletler onlarda olacak.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_ShadyPines	Shady Pines mahallesine elektrik geri geldi.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_TransformersOn	Hepsi bu. Artık Toplum Merkezi'ne girebilirsiniz. Çabuk olun, o insanları oradan çıkarmamız lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_TransmitData	Bütün araştırma verileri toplandı. 2. Ekip, bize iletmek için çıkmanız gereken bir çatı var. Antenli bir bina arayın.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_UploadData	Bütün veriler sizde. Şimdi tek yapmanız gereken göndermek. NIDC araştırma alanında bir bilgisayar arayın. Verileri bize ulaştırmak için onu kullanmanız gerekecek.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_VP_2Things	Araştırmanın iki ana bileşeni var:
+Narrative_Subtitles/Subtitle.Play_CVO_PO_VP_3Things	Araştırmanın üç ana bileşeni var:
+Narrative_Subtitles/Subtitle.Play_CVO_PO_VP_DecryptionKey	Ayrıca baş bilim insanının, verilerin şifre çözme anahtarıyla birlikte bir dükkâna sığındığı söylendi. O anahtar olmadan verilerin geri kalanı işe yaramaz. Bol şans.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_VP_HardDrives	Bilim ekibinin çoğu çalışmalarını yanlarında taşıdıkları kişisel sabit disklerde tutuyordu. Şehir merkezinin her yerinde gözünüzü dört açın, çünkü o diskler her yerde olabilir.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_VP_WaterSamples	Yeraltı suyu numunelerine de ihtiyacımız var. NIDC römorklarını bulun ve onlara bağlı cihazları etkinleştirin.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_BV_ExtractionArrival	Ahhhh, Bravo mahallenin dışındaki alım noktasında, halat aşağıda, 3. Ekip, takılın veeee yukarı gelin.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_BV_ExtractionLeaving	Halata soooon çağrı, 3. Ekip, Bravo, ıı, birazdan kalkıyor.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_Extraction_Complete	Pottsville temiz ve herkes çıktı. Bu işi hakkıyla yaptınız. Eve dönün.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_Extraction_Failure	Varyantı durdurdular ama yerden hiç kalkamadılar... Üzgünüm.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_Extraction_Partial	HERA'nın işini onlar için yaptılar ama herkesi çıkaramadılar. (iç çeker) Getirin onları eve.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_Extraction_Start	Tamam, güzel. Cesetlerin hepsi bu. Orada işiniz bitti. Şimdi size Bravo'yu gönderiyoruz. Alınmak için şehir dışına gidin.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_GatesOpen	Güzel, iletişim güçlendiricisi yeniden çalışıyor.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_GatesOpen_2	3. Ekip, içinden geçin ve ceset yığınlarına göz kulak olun. HERA onları toplayıp işaretlemiş ama erken çekilmek zorunda kalmış.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_GoCC	Tamam, Midtown'da işiniz tamam. Güneye gidin. Son durak Toplum Merkezi. Varyantın merkezi orası, o yüzden bu noktada en iyi seçeneğimiz binanın tamamını çökertmek.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_GoCC_2	Aldığınız anahtar hemen dışarıdaki bir patlayıcı sandığını açmalı. Açın, patlayıcıları binanın her yerine yerleştirin ve... bilirsiniz, o şeylerle dikkatli olun.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_MatchStart_01	Operasyon, durum?
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_MatchStart_01_2	Bravo indirmenin tamamlandığını onaylıyor. 3. Ekip şehir merkezindeki çatıda yerinde.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_MatchStart_01_3	Tamam 3. Ekip. 2. Ekibin bulguları bir Pottsville varyantını doğruluyor ve bunun daha fazla yayılmasına izin vermeyeceğiz.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_MatchStart_01_4	Temizlik için buradasınız ama işe bankadan başlayın. Geniş bölgeyle bağlantıyı sürdürmek için çatısındaki iletişim güçlendiricisinin çalışması gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_MatchStart_02	Yerimizde miyiz?
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_MatchStart_02_2	Onaylandı. 3. Ekip, 2. Ekibin verilerine göre yerel su kaynağındaki baryum kirliliği yeni bir varyanta yol açmış.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_MatchStart_02_3	Pottsville varyantı. Bütün gerçekleri bilmiyoruz ama bu şeyin yayılmasına izin veremeyeceğimizi biliyoruz... önce belediye binasına gidin. Çatısında bir iletişim güçlendiricisi var. Onu çalıştırın.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_MatchStart_02_4	Schuylkill İlçesi'ndeki ekiplerimizle bağlantıda kalmak için ona ihtiyacımız var.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_MidTownBodiesHalf	Tamam, görünüşe göre Midtown'da yaklaşık yarısı kadar ceset yığını daha var.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_NeighborBodiesHalf	Cesetlerin yaklaşık yarısı bu. Devam edin.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_Neighborhood	Pekâlâ, banliyölere ulaştılar... güzel.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_Neighborhood_2	3. Ekip. Ölülerin... ölmüş olanları... yediği bilindiğinden ve HERA o mahallelerin her yanında çok sayıda ceset bıraktığından
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_Neighborhood_3	... olabildiğince çoğunu yok etmeniz gerekecek. Onları yakın. Yoksa Pottsville varyantını bastırma şansımız yok.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_AccessSecuritySystem	Müdahaleciler, güvenlik karantinası kodlarını ele geçirdiniz. Şimdi onları bir güvenlik erişim noktasına götürün ve emir bekleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Extraction_Arrival	Müdahaleciler. Tahliyeniz geliyor. Binin ve hemen üsse dönün.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Extraction_Complete	Tam tahliye! Operasyon tamamlandı! Bravo, üsse dön. Müdahalecilerimize bizzat teşekkür etmem lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Extraction_Failure	Bravo kara ekibinden kimse olmadan gitmek zorunda kaldı. Bunun bir daha olmasına izin veremeyiz. İnsanlarımızı eve getirmek zorundayız.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Extraction_Leaving	Tahliye REDCON-1. Müdahaleciler. Derhâl binin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Extraction_Partial	Bravo, bazı müdahaleciler kayıpken gitmek zorunda kaldı... Buna asla alışmak istemem.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Extraction_Start	Bravo yolda. Müdahaleciler, tahliye bölgesine gidin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_FiltrationEntrance_Intro	Müdahaleciler santralin doğu girişine ulaştı. Atık su arıtma tesisinden geçmeden önce güvenli bir yerde toplanmanız tavsiye edilir.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_FiltrationEntrance_Intro_Absent	Santralin doğu tarafında müdahalecilerimiz var!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_FiltrationEntrance_Threat	CRC Komuta. Santralin doğu girişine ölüler geliyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Gen_MissionFail	Lanet olsun! Sanırım bütün ekibi kaybettik!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Gen_Pacekeeping	Birbirinizden ayrı düşerseniz yön bulmak için pusulanıza bakabilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Gen_PlayerLost	Birbirinizden ayrı düşerseniz yön bulmak için pusulanıza bakabilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Gen_SF_DialogueBridge	Bir saniye bekleyin, yeni bilgi geldi.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Gen_Threat	Hey, size doğru daha fazla ölü geliyor. Kendinize dikkat edin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Gen_VP_DialogueBridge	Bekleyin. Yeni bir güncelleme var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_GetLockdownCode	Dikkat, güvenlik sistemi santralin içlerine giden yolu kapatıyor. Müdahaleciler, Güvenlik Şefi'ni bulun ve onun erişim kodlarıyla bir güvenlik panelinden karantinayı sonlandırın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Alternative_Update	Dikkat, güvenlik sistemi santralin içlerine giden yolu kapatıyor. Müdahaleciler, Güvenlik Şefi'ni bulun ve onun erişim kodlarıyla bir güvenlik panelinden karantinayı sonlandırın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Complete	CYGNUS santralinde siyah başlatmanın başarıyla gerçekleştirildiği onaylandı. Güç değerleri normale dönüyor. Bekleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_ControlCenter_Intro	Pekâlâ, Kontrol Merkezi'nde ortalarda bir yerdeki ana konsolu arayın. Sistemleri dengede tutmak için dikkatli olmanız gerekecek...
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_ControlCenter_Intro_2	her şeyi doğru seviyede tutmak için birlikte çalışın, bu yeniden başlatma sürecini hızlandırır. Bol şans.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_ControlCenter_Threat	Dikkat, dikkat. Kontrol Merkezi'ne gelen ölüler tespit ediyoruz. Sistemin yeniden başlatılmasını kesintiye uğratmalarına izin veremezsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_EndScenario3_2026_Intro	CRC Komuta güncellemesi
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Enter	CRC Komuta güncellemesi. Müdahaleciler santrale girdi. Kalan müdahaleciler, öncelik 1: Tesise derhâl erişim sağlayın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Enter_Absent	CRC Komuta güncellemesi. Müdahaleciler santrale girdi. Kalan müdahaleciler, öncelik 1: Tesise derhâl erişim sağlayın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Gen_Threat	Dikkat, dikkat. Santralde artan ölü hareketliliği görüyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Threat_A	Dikkat, dikkat. Soğutma kulesinin yakınına çok sayıda ölü geliyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Threat_B	Dikkat, dikkat. Kül sahasının yakınında çok sayıda ölü var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Threat_C	Dikkat, dikkat. Yığıcı-alıcının yakınına çok sayıda ölü geliyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Update_A	Santralin soğutma kulesinde hasar görüyoruz. Oraya gidin ve onarın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Update_B	Santralin kül sahasında hasar görüyoruz. Oraya gidin ve onarıma başlayın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Update_C	Santralin yığıcı-alıcısında hasar görüyoruz. Yaklaşın ve derhâl onarıma başlayın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MainObjective_Update_D	Onarımlar tamamlandı. Kontrol Merkezi'ne artık erişilebilir. Bütün müdahaleciler, siyah başlatmayı gerçekleştirmek için kontrol odasına ilerleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MatchStart	CRC Komuta'dan müdahaleci açık frekansına. Elektrik santralinde acil durum var. Tekrar ediyorum.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MatchStart_2	Elektrik santralinde acil durum. Voltaj düşmeleri hızla artıyor. Düşman unsurlar görüldü.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MatchStart_3	Herkesin santrale girip içerideki sorunu en kısa sürede çözmesi gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MatchStart_4	Burada bölge çapında tam bir çöküşle karşı karşıyayız. Bunu kontrol altına alamazsanız binlerce can kaybedilecek.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MatchStart_5 	Ama oraya hazırlıksız girmediğinizden emin olmalısınız. Santralin çevresindeki birkaç noktada silah ve teçhizat olduğuna dair bilgimiz var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_MatchStart_6 	Biri yaklaştığında daha fazla bilgi vereceğiz. Lütfen, acele edin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Override_Complete	Santralin güvenlik kilitleri devre dışı bırakıldı. Müdahaleciler, santral girişine gidin ve kapıyı açın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Override_EastGateOpen	Dikkat, santralin Doğu kapısı artık açık. Müdahaleciler, içeri girin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Override_Enabled	Biri geçersiz kılma düzeneklerinden birini çalıştırdı. Bir tane daha ve santrale girebileceksiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Override_GateOpen	Dikkat, santralin kapısı artık açık. Müdahaleciler içeride dikkatli ilerlemeli.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Override_NorthGateOpen	Santrale artık Kuzey kapısından girilebilir. Dikkatli ilerleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Override_Update	Müdahaleciler, manuel geçersiz kılma düzeneklerinden biri o bölgedeki teçhizat zulasında. Bulun ve etkinleştirin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Override_WestGateOpen	Batı kapısını açtınız. İçeride dikkatli olun.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Bar	Barda müdahalecilerimiz var! Dinleyin. İçeride teçhizat var ama çok dikkatli olun.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Bar_2	Yerliler orada derme çatma bir sığınak kurmuştu ve onlardan haber alamıyoruz, yani ne bekleyeceğimizi bilmiyoruz. Tetikte olun ve hızlı hareket edin!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Bar_Absent	Barın yakınında müdahaleciler görüyorum!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_CheckPoint	Kontrol noktasında karantina uygulanıyor ve son envantere göre cephanelikte silah ve teçhizat var! O karantinayı kaldırın, zulaya ulaşabilirsiniz!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Church	Kilisede biri var! Dinleyin, içerisi zorlu olacak ama çatı katına çıkabilirseniz, santral için ihtiyacınız olacak teçhizat hakkında sağlam bilgimiz var! İçeri girin ve alabildiğinizi güvenceye alın!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Church_Absent	Dikkat, kilisenin yanında aktif müdahaleciler görüyoruz!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Farmhouse	CRC Komuta'dan müdahaleci açık kanalına. İstihbarata göre çiftlik evinde muhtemelen hayatta kalma teçhizatı var. İncelenmesi ve alınması önerilir.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Farmhouse_Absent	Çiftlik evinin yakınında müdahalecilerimiz var!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_FirewatchTower	Gözetleme kulesinin yakınında müdahaleciler var! Gözcüler orada hareket görmüş. Yakındaki biri çıkıp korucuyu görebilirse eminim biraz teçhizat verir.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_FirewatchTower_Absent	Dikkat! Gözetleme kulesinde müdahalecilerimiz var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_GasStation	Benzin istasyonunun yakınındakiler! Pompalar sigortaları attırıyor. Onları tamir edin ve içerideki teçhizata ulaşabilmek için oraya yeniden elektrik verin. Ona ihtiyacınız olacak, o yüzden çabuk olun!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_GasStation_Absent	Benzin istasyonunda müdahaleciler görüyoruz!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Hospital	CRC müdahalecileri, HERA Sahra Hastanesi'nde numune verilerini almak ve teçhizat zulasına erişmek için müdahale talep ediyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Hospital_Absent	CRC Komuta güncellemesi: Müdahaleciler HERA Sahra Hastanesi'nden verileri yükledi.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_RadioStation	CRC Komuta'dan radyo istasyonundaki müdahalecilere. Yayın işlevini geri getirmek için tesise girmenizi istiyoruz. İstihbarata göre içeride bir teçhizat zulası var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_RadioStation_Absent	Dikkat, radyo istasyonunun yakınında müdahaleciler var!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_RangerStation	Korucu istasyonu aceleyle barikatla kapatılmak zorunda kalmış. İçeri girip iletişimlerini yeniden sağlayabilirseniz teçhizatlarına da ulaşabilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_RangerStation_Absent	Korucu istasyonunda müdahalecilerimiz var!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Sawmill	CRC Komuta güncellemesi. Müdahaleciler, kereste fabrikasında bir teçhizat zulası olduğuna dair bilgimiz var. Mümkünse almaya çalışın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Sawmill_Absent	Dikkat! Kereste fabrikasında müdahaleciler görüyoruz!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Sluice	CRC müdahalecileri, savak kapağını yeniden açmak ve sel riskini azaltmak için müdahale talep ediyoruz. İstihbarata göre başarılı olursanız bir teçhizat zulasına ulaşabilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_Sluice_Absent	Müdahaleciler savak kapağını açtı!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_TrainDerailment	CRC Komuta'dan tren istasyonundaki müdahalecilere: Yük manifestosunda bölgedeki kirleticileri etkisiz hâle getirebilecek içeriğe sahip bir vagon görünüyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_TrainDerailment_2	Kimyasalları temizleyebilirseniz alt kattaki depodaki teçhizat zulasına erişebilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Enter_TrainDerailment_Absent	Ekip! Tren istasyonunun yakınında başka müdahaleciler var!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Override_Intro	Korkarım daha kötü haberler var. Güvenlik geçersiz kılma düzeneklerini etkinleştirmeden santrale giremeyeceksiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_POI_Override_Intro_2	Etrafta bir yerlerde 2 tane olmalı. Birine yaklaştığınızda size haber vereceğiz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_RespawnArriving	Takviye yerinde. İlerleyebilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_RespawnAvailable	Takviyeye ihtiyacınız var. Size ulaşabilmeleri için konumunuzu bir takviye bağlantısıyla işaretleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_RespawnIncoming	Konum onaylandı. Dayanın. Takviye sizi bulacak.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario2_MainObj_AshfarmComplete	Kül sahasının onarımı tamamlandı.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario2_MainObj_CoolingTowerComplete	Soğutma kulesinin onarımı tamamlandı.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario2_MainObj_StackerReclaimerComplete	Yığıcı-alıcının onarımı tamamlandı.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario2_MainObjective_Complete	Santralin güç çıkışı dengeleniyor... burada işiniz bitti müdahaleciler. Hazır olduğunuzda kontrol odasına gidin ve alınmak için çağrı yapın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario2_MainObjective_Intro	CYGNUS santralindeki müdahalecilere: Kül sahasında, soğutma kulesinde ve yığıcı-alıcıda büyük ekipman arızaları var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario2_MainObjective_Intro_2	Onları çalıştırdıktan sonra kontrol odasından tahliye çağırın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObj_CondensersComplete	Bütün kondansatörler çalışıyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObj_VentilatorsComplete	Bütün havalandırmalar yeniden çalışıyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObj_WaterPumpsComplete	Konum onaylandı. Dayanın. Takviye sizi bulacak.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObjective_Complete	Bu, içerideki her şeyin onarıldığı anlamına geliyor. Aferin, elektrik olmadan insanları tahliye etmek çok daha zor olurdu. Bekleyin, çıkışınız üzerinde çalışıyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObjective_Condensers_Start	Pekâlâ, dış onarımlarda iyi iş çıkardınız ama santrali kabul edilebilir çalışma seviyelerine döndürmek için içerideki makinelerin de çalışması gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObjective_Condensers_Start_2	İçeri girip kondansatörleri nasıl onaracağınızı bulmanız gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObjective_Intro	Pekâlâ, dış onarımlarda iyi iş çıkardınız ama buradan çıkmadan önce kontrol binasının içinde onarılacak daha çok şey var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObjective_Intro_2	İçeri girip kondansatörleri, havalandırmaları ve su pompalarını onarmanız gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObjective_Ventilators_Start	Pekâlâ, dış onarımlarda iyi iş çıkardınız ama santrali kabul edilebilir çalışma seviyelerine döndürmek için içerideki makinelerin de çalışması gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObjective_Ventilators_Start_2	İçeri girip havalandırmaları nasıl onaracağınızı bulmanız gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObjective_WaterPumps_Start	Pekâlâ, dış onarımlarda iyi iş çıkardınız ama santrali kabul edilebilir çalışma seviyelerine döndürmek için içerideki makinelerin de çalışması gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Scenario3_MainObjective_WaterPumps_Start_2	İçeri girip su pompalarını nasıl onaracağınızı bulmanız gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_LiftLockdown	Santral erişim kartı ele geçirildi. Müdahaleciler, o kartı kullanarak bir yan girişten santrale girin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_LiftLockdown_2Radios	CYGNUS erişim kartı ele geçirildi. Kara ekibi, içeri girmek için kartı santralin yan girişlerinden birinde kullanın.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_LockdownLifted	Konum onaylandı. Dayanın. Takviye sizi bulacak.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_LockdownLifted_2Radios	Santralin yan girişleri açık olmalı. İçeri girin. Bu şeyi onarmamız lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_Radio1	Anlaşıldı. Bir telsiz etkinleştirildi. İki tane daha lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_Radio1_2Radios	Sinyalinizi alıyoruz. İki telsiz oldu. Bir tane daha lazım.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_Radio2	İki yayından sizi alıyoruz. Bir tane kaldı.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_Radio2_2Radios	Hey, sizi duyuyoruz. Şimdi ekibin izini sürerken bekleyin... işte oradalar. Konumlarını paylaşıyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_Radio3	Konum onaylandı. Dayanın. Takviye sizi bulacak.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_Start	Santralin yakınında kim varsa, yardımınıza ihtiyacımız var. Bütün bölgede elektrik kesik ve ilk ekibimizle bağlantıyı kaybettik.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_Start_2	Santrale girmenin bir yolunu bulduklarını düşünüyoruz, o yüzden işe onları bulmakla başlayın. Üç telsizi doğru frekansa ayarlayabilirseniz konumlarını tespit edebiliriz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_Start_2Radios	Santralin yakınında kim varsa, yardımınıza ihtiyacımız var. Bütün bölgede elektrik kesik ve ilk ekibimizle bağlantıyı kaybettik.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStart2_Start_2Radios_2	Santrale girmenin bir yolunu bulduklarını düşünüyoruz, o yüzden işe onları bulmakla başlayın. İki telsizi doğru frekansa ayarlayabilirseniz konumlarını tespit edebiliriz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStartGas_GasLeak_01	Gaz sızıntılarından birini durdurdular. İyi iş ekip, şimdi diğerine gidin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStartGas_GasLeak_02	Pekâlâ, sızıntıları durdurdunuz. Şimdi güvenlik römorkuna gidin ve içeri girmenin bir yolunu bulun. Santralin erişim sistemlerini geçersiz kılacak kontroller o römorkun içinde.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStartGas_LockdownEnd	Santral karantinası tamamen devre dışı. Bütün girişler artık açık. İçeri girin müdahaleciler. Santral sistemlerinin onarımı en büyük önceliğiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStartGas_SecurityTrailer	Müdahaleciler iki gaz sızıntısını da kontrol altına aldı. Ekip. Şimdi santral güvenliğini geçersiz kılmanız gerekecek. Güvenlik römorkunu bulun ve içine girin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStartGas_SecurityTrailer_2	İçeride santralin erişim sistemlerini geçersiz kılacak kontrolleri bulacaksınız.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStartGas_Start	Santralin yakınında kim varsa. Bütün bölgede elektrik kesik ve yardımınıza ihtiyacımız var. İçeri girip tekrar çalıştırmanız gerekiyor ama önce halletmeniz gereken gaz sızıntıları var...
+Narrative_Subtitles/Subtitle.Play_CVO_PP_ScenarioStartGas_Start_2	sızıntılar giderilene kadar santralin güvenlik sistemi kilitli kalacak. Sızıntıları durdurmak için sahada ekipman var, yani bunu duyuyorsanız... lütfen acele edin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_Bar	Bara yeniden elektrik verildi! Umarım bu, içerisinin çok kötü olmadığı anlamına geliyordur... her neyse, aferin. İhtiyacınızı alın ve devam edin!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_Checkpoint_Absent	Güzel bir haber: Müdahaleciler kontrol noktasındaki karantinayı kaldırdı!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_Church_Absent	Müdahalecilerin kilisenin çatı katına girdiği onaylandı!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_Farmhouse	Çiftlik evine elektriği geri getirmekle iyi iş çıkardınız! İlçe çapında tahliye emri vardı ama ne kadar uğraşırsanız uğraşın, bazı insanlar yerinden kıpırdamaz...
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_Farmhouse_2	Şimdi ihtiyacınızı alın ve oradan çıkın!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_FirewatchTower	Müdahaleciler gözetleme kulesine girdi! Korucudan bir süredir haber alamıyorduk. Verebildiği ne varsa alın ve ilerlemeye devam edin!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_GasStation	Benzin istasyonuna elektrik verildi! İçerideki teçhizatı alın ve yola çıkın. Şunu da bilin ki yakıt yeniden aktığı için yerel halka yeniden bir yakıt kaynağı sağlamış oldunuz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_Hospital	HERA Sahra Hastanesi'nden gelen veriler ulaştı. Aferin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_Hospital_2	Neyle karşı karşıya olduğumuzu anlamamız lazım, o yüzden ekibe bunu hemen analiz ettireceğiz. Şimdi ihtiyacınızı alın ve harekete geçin!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_RadioStation	Radyo istasyonu! Sinyaliniz net ve güçlü geliyor. Harika iş. İletişim altyapısını çalışır durumda tutmak buradaki çabalarımız için hayati önemde. Oradaki teçhizatı alın ve yola çıkın!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_RangerStation_Absent	Müdahaleciler korucu istasyonunda iletişimi yeniden sağladı!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_Sawmill	Kereste fabrikasında mevzinizi korumakla iyi iş çıkardınız! Orada olanlar korkunç... ama hiç değilse geride kalan teçhizata ulaşabilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_Sluice_Absent	Müdahaleciler savak kapağını açtı!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_TrainDerailment_Absent	Mükemmel. Tren istasyonunun yakınındaki müdahaleciler kimyasal sızıntıyı temizledi!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_Shortcuts_Open	Santraldeki karantina sona erdi. Artık girişlerin herhangi birini kullanabilirsiniz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SubstationEntrance_Intro	Santralin batı girişine ulaşıldı. Müdahalecilerin trafo merkezine ilerlemeden önce güvenli bir yerde toplanmaları tavsiye edilir.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SubstationEntrance_Intro_Absent	Santralin batı tarafındaki girişin yakınında müdahaleciler var!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SubstationEntrance_Threat	Dikkat, dikkat. Santralin batı girişinin yakınında çok sayıda ölü var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_TrainyardEntrance_Intro	Santralin kuzey girişine ulaşıldı. Müdahaleciler, ilerlemeden önce toplanmak için güvenli bir yer bulun. Tren deposunun içinde ne olduğuna dair bilgimiz kısıtlı.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_TrainyardEntrance_Intro_Absent	Müdahaleciler kuzey girişinden santrale giriyor!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_TrainyardEntrance_Threat	Burası CRC Komuta. Dikkat. Santralin kuzey girişinin yakınında ölü hareketliliği artıyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Bar_Absent	CRC Komuta güncellemesi. Müdahaleciler bara elektriği geri getirdi.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Bar_Threat	Burası CRC Komuta. Barın yakınında çok sayıda ölü tespit ediyoruz.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_CheckPoint	Burası CRC Komuta. Kontrol noktasındaki karantina kaldırıldı. Müdahaleciler artık cephaneliğe erişebilir.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Checkpoint_Threat	Dikkat, dikkat. Kontrol noktasının yakınında çok sayıda düşman unsur var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Church	CRC Komuta güncellemesi: Kilisenin çatı katına girildi. Müdahaleciler, sahadaki teçhizatı alın ve ilerleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Church_Threat	Burası CRC Komuta. Kilisenin yakınında ölü hareketliliği artıyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Farmhouse_Absent	Burası CRC Komuta. Çiftlik evine elektrik geri getirildi.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Farmhouse_Threat	Müdahaleciler, dikkat. Çiftlik evinin yakınında çok sayıda düşman unsur var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_FirewatchTower_Absent	Burası CRC Komuta, müdahalecilerin gözetleme kulesine girdiği onaylandı.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_FirewatchTower_Threat	CRC Komuta. Gözetleme kulesinin yakınında toplanan ölüler gördük.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_GasStation_Absent	CRC Komuta güncellemesi. Müdahaleciler benzin istasyonuna elektrik verdi.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_GasStation_Threat	Burası CRC Komuta. Benzin istasyonunun yakınında çok sayıda ölü görüldü.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Hospital_Absent	CRC Komuta güncellemesi: Müdahaleciler HERA Sahra Hastanesi'nden verileri yükledi.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Hospital_Threat	Burası CRC Komuta. Sahra hastanesinin yakınında çok sayıda düşman unsur var.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_RadioStation_Absent	CRC Komuta güncellemesi: Müdahaleciler radyo istasyonunu yeniden çalışır hâle getirdi.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_RadioStation_Threat	Radyo istasyonunun yakınında daha fazla ölü görüyoruz. Dikkatli olun.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_RangerStation	Burası CRC Komuta. Korucu istasyonunun iletişiminin yeniden sağlandığı onaylandı. Malzemeleri alın ve devam edin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_RangerStation_Threat	Müdahaleciler korucu istasyonunda iletişimi yeniden sağladı!
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Sawmill_Absent	CRC Komuta güncellemesi: Müdahaleciler kereste fabrikasındaki malzeme zulasına erişti.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Sawmill_Threat	Kereste fabrikasına ölüler geliyor. Müdahaleciler, hazırlıklı olun.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Sluice	CRC Komuta, müdahalecilerin savak kapağını yeniden açtığını onaylıyor. Bölgedeki sel riski azaldı. Yakındaki müdahaleciler malzeme alıp ilerlemeli.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_Sluice_Threat	Müdahaleciler. Savak kapağına doğru toplanan ölüler gördük.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_VP_POI_TrainDerailment	Burası CRC Komuta. Tren istasyonu artık zehirli kirleticilerden arındı. Müdahaleciler, gerekli her şeyi güvenceye alın ve ilerleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_WaitForLockdown	Karantina kodları güvenlik sisteminde. Kapıların mührü birazdan açılacak, bekleyin.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_Bra_ExtractionArrival	Ben, ahhhh, şimdi iniyorum.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_Bra_ExtractionLeaving	Benim, ıııı, havalanma vaktim geldi millet. Atlasanız iyi olur.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_ExtractionComplete	Herkes güvende. İşte böyle yapılır!
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_ExtractionFail_Start_01	Kahretsin. Batırdık... Üzgünüm. Hiç değilse sizi hâlâ çıkarabiliriz. Hareket edin. Bravo sizi almaya hemen geliyor.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_ExtractionFailure	Hayır... bütün ekibi kaybettik.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_ExtractionPartial	Bütün insanlarımızı eve getiremedik. Lanet olsun.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_ExtractionSuccess_Start	Sağ ol, CASTLE. İşte bu! Herkesi çıkardınız. Harika iş, Shepherd ekibi. Şimdi sizi almaya Bravo'yu gönderiyorum. İniş bölgesine gidin.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_FinalWavePrepareZoneA	Son grup yolda. Dikkat dağıtmanızı Alpha Bölgesi'nde istiyoruz, tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_FinalWavePrepareZoneB	Son grup biniyor, CRC. Düşmanı Bravo Bölgesi'ne çekin. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_FinalWavePrepareZoneC	Son tahliye grubu yaklaşıyor. Dikkat dağıtmayı Charlie Bölgesi'nde yapın. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_FinalWaveStart	Dikkat, temas, çok sayıda düşman unsur hattınıza yaklaşıyor: doğu, batı, kuzey... g... Her yerdeler. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_FinalWaveSuccess	CRC. Burası CASTLE-5. Tahliye tamamlandı. Bütün hayatta kalanlar çıkarıldı. İyi iş. Son.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_FirstWavePrepZoneA	CRC, burası CASTLE-5. Dikkat: İlk tahliye grubu biniyor. Dikkat dağıtma talep ediyoruz. Alpha Bölgesi'ne ilerleyin. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_FirstWavePrepZoneB	CRC. Birinci tahliye grubu şimdi biniyor. Bravo Bölgesi'nde dikkat dağıtma lazım. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_FirstWavePrepZoneC	CRC, birinci tahliye grubunun binişinin sürdüğünü onaylıyorum. Charlie Bölgesi'ne ilerleyin ve dikkat dağıtın. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_MatchStart	Shepherd ekibi, Ulusal Muhafızlar hayatta kalanları çıkarılmaya hazır hâle getirdi ama bulundukları yer çok tehlikeli.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_MatchStart_2	Bir sürü gürültü yapmanız... ve sürüyü kendinize çekecek kadar uzun süre buna devam etmeniz gerekecek.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_MatchStart_3	Burası CASTLE-5, Ulusal Muhafızlar, onaylıyorum. Tahliye üç grup hâlinde yapılacak.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_MatchStart_4	Bulabildiğinizle idare etmeniz gerekecek ama havadan teçhizat atılmasına ihtiyacınız olursa haber verin. Tahliyenin gidişatı için telsizi bekleyin. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_SpeakersAttacked	Dikkat: Bölge saldırı altında. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_SpeakersDamaged25	Bölge hasar alıyor. Tehdidi temizleyin. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_SpeakersDamaged50	Bölge ateş altında, yarı yarıya hasarlı. Geri alın, tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_SpeakersDamaged75	Dikkat, dikkat, bölge ağır hasar alıyor. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_SupplyDropArrived	İkmal yerde. Hemen alın. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_SupplyDropConfirmed	İkmal geliyor.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_WaveFail	Dikkat dağıtma başarısız! Tahliye noktası istila edildi. Görev iptal, bütün birlikler geri çekilin!
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_WaveFailContinue	Ah... bekleyin Shepherd, dikkat dağıtma başarısız! Tahliye grubu geri çekildi. Kendinize gelin, çünkü taşımamız gereken bir grup daha var. Yeniden hazırlanın ve yeni bölge için bekleyin. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_WavePrepareZoneA	Tahliye grubu şimdi biniyor. Alpha Bölgesi'nde dikkat dağıtmanız lazım. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_WavePrepareZoneB	CRC, sıradaki tahliye grubu biniyor. Bravo Bölgesi'nde dikkat dağıtma talep ediyoruz. Tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_WavePrepareZoneC	Sıradaki tahliye grubu için onay geldi. Hemen Charlie Bölgesi'nde dikkat dağıtma lazım, tamam.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_WaveStart	Konumunuzda düşman unsurlar var. Çatışmaya hazır olun.
+Narrative_Subtitles/Subtitle.Play_CVO_Sur_WaveSuccess	Grup tahliyesi başarılı. İyi iş. Sıradaki grubu harekete hazırlıyoruz. Bekleyin.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ComeBack	Peki. Nerede kalmıştık?
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Finale	Vay beee, kötü, çok kötü iş... kötü iş... (boğazını temizler)
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Finale_2	Sana öğretebileceğim başka bir şey kalmadı acemi. Sen ümitsiz vakasın.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Finale_3	O kadar kötü iş çıkardın ki eğitim programını gözden geçirmek için biraz yalnız kalmam lazım.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Finale_4	Iı, muhtemelen hepsini çöpe atarım. (boğazını temizler)
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_HeavyAttack	Peeekâlâ... Bu, aramızdaki nohut beyinliler için bile yeterince basit: ağır saldırı. Kocamaaan, sert bir savuruş. Kolunu olabildiğince geri çekiyorsun, sonra da bütün gücünle indiriyorsun.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_HeavyAttack_2	Yavaştır ama ciddi hasar verir, sersemletir de. O yüzden açılış için harikadır. Savuruşunu istediğin kadar geride tut, sonra bırak.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_HeavyAttack_3	Anladın mı? Yazıp vermeme gerek yok, değil mi? O zaman başla.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_HeavyAttack_Fail	Iı, hayır, berbat ettin. O ağır saldırı değildi... çok şükür.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_HeavyAttack_Reminder	Ağır saldırılarla ilgili söylediklerimi senin için yazacağım derken ş-şaka yapıyordum. Yazmayacağım. Yani... onu bekliyorsan, bilirsin... beklemeyi bırakabilirsin.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_HeavyAttack_Success	Bwaaaa... kötü... kötü iş. Kötü iş.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Holler	Hey! Buraya.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ImDone	Ahhhh!!
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_IntroShove	İşte buradasın! Selam, ben Doug. Bir üstümün de karıştığı ufak bir ateşli silah kazasından beri, siz acemilerin kendinizi fiziksel olarak savunabildiğinizden emin olmak benim işim. Buraya gel. Atış poligonundan çok uzağa.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_IntroShove_2	Bak, bütün dünya kişisel alan diye bir kavram olduğunu unuttu. Herkes acıkıp ısırmaya başladı. Belki görmüşsündür. Haberlerde çıkmıştı?
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_IntroShove_3	Dışarıda yemek vakti geldiğinde onları kendinden nasıl uzak tutacağını bilmek isteyeceksin. Şimdi bir ayarlı anahtar al ve beni it. Bakalım o çelimsiz kolların beni itebiliyor mu.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_IntroShove_4	Bir zombi sana saldırmaya çalışıyorsa itmek onu durdurur ve sersemletir.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_IntroShove_5	Bir ayarlı anahtar al, beni it.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_IntroShove_Cancel	Taaamam, doğrudan itmeye geçtik. Peki. İtmek, zombiyi yaptığı şeyden alıkoyar. Aynı bana yaptığın gibi.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_IntroShove_Fail	Iı, heh, hayır... beni itmen gerektiğini söyledim. Yani, ittirmen.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_IntroShove_Reminder	Bir ayarlı anahtar al. Beni it. Tek yapman gereken bu.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_IntroShove_Success	Haha, ıım, evet, ben... sanırım buna itmek diyebiliriz.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Kick	Haha, evet. Sanırım buna itmek diyebiliriz.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Kick_2	Tamam, tekmelere geçelim. İyi bir tekme rakibi yere serer.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Kick_3	Benim kadar isabetli ve güçlü tekme atmak yıllar süren zorlu bir eğitim ister ama gönlünü hoş tutup bir denemene izin vermemi söylediler, o yüzden başla.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Kick_Fail	Senin geldiğin yerde buna tekme mi diyorlar?
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Kick_Reminder	İyi, güçlü bir tekme. Doğrudan göğsüme. Eminim yapabilirsin, herhalde.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Kick_Success	(hırıltı) Uuuhhff, acınası. Ben (öksürür) ben bunu... neredeyse hiç hissetmedim.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_LeaveEarly	Ah, ah evet, tabii, BEN sıkıcıyım...
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Medical	Gerçekten öldürdün! Yani, ıı, olsa olsa vasat bir iş ama idare eder.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Medical_2	Tamam, şimdi son bir şey. Çok fazla hayal gücü gerektirmemeli.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Medical_3	Sahada çok kötü yaralandığını hayal et. Herkes üzgün ama kurtulamayacağına hiç şaşırmamış ve başarısız olmamız senin suçun. Oyun bitti, değil mi? Hayır! Biraz ilaç al yeter!
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Medical_4	Düzgün tedavi için eve dönene kadar seni ayakta tutacak bir şey. Burada göz kulak olman gereken çeşitli tıbbi malzemeler var.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Medical_Fail	Hayır, hayır, hayır. Tıbbi malzemeler. Bilirsin, bandajlar, ilk yardım çantaları, öyle... öyle şeyler?
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Medical_Reminder	Ya da hiçbir şey alma ama sonra onları birbirinden ayıramadığında gelip bana ağlama.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Medical_Success	Aferin. Pekâlâ, burada işin bitti, hazır olduğunda silahları öğrenmek için şu kapılardan atış poligonuna geç.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Medical_Success_2	Seninle gelirdim ama, ah, pek... canım istemiyor.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_Medical_Success_3	(iç çeker) Bir kere adamın malafatını vurdun diye...
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_PlsGodStop	HAYIR! İMDAT!! BİRİ YARDIM ETSİN!
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_QuickAttacks	Uff, ıı, acınası! Ben (öksürerek) ben bunu ıı, neredeyse hiç hissetmedim!
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_QuickAttacks_2	Şimdi hızlı saldırılar. Bana yan yan, olabildiğince hızlı, sırayla soldan ve sağdan vur. Vurduğun kişiyi tam olarak yerle bir etmez ama sersemletir.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_QuickAttacks_3	Keskin bir silah kullanmıyorsan tabii. O sersemletmez ama karşındakini güzelce doğrar.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_QuickAttacks_Fail	Hayır, hayır. Hızlı saldırı, hızlı... saldırdığında olur.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_QuickAttacks_Reminder	Hadi şampiyon. Biraz hızlı saldırı görelim. Şu meşhur bir-iki? Onu sen bile duymuşsundur, eminim.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_QuickAttacks_Success	Tamam tamam, yaptın! Ah.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_StrongAttacks	Tamam tamam, yaptın, yaptın! Ah.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_StrongAttacks_2	Hızla devam ediyoruz. Şimdi iki güçlü saldırı yapacaksın. Bunlar daha geniş bir savuruş, daha yavaş ama daha çok acıtır. Tamam mı?
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_StrongAttacks_3	Hazır olduğunda bana iki güçlü saldırı yap, ikisini de aynı yönden yap. Hangi yön olduğu fark etmez.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_StrongAttacks_Fail	Eveeet, tabii. Güçlü saldırı senin gibi bir çelimsize fazla gelir. Belliydi.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_StrongAttacks_Reminder	İyi misin? Kendinde misin? Bak, burada dayak yiyen benim, sen değilsin. Şimdi bana iki güçlü saldırı yap. Okuyup moralimi bozacağım haberler var.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_StrongAttacks_Success	Gaaah... bah... evet.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_WrongMelee	Iıııı... onunla değil. Şey, söylediğim gibi şu ayarlı anahtarı alsan?
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ZombieFight	Vay beee, kötü, çok kötü iş... kötü iş...
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ZombieFight_2	Tamam, tamam... ıı, yani, ıı... ne kadar berbat olsa da şimdi gerçeğinin vakti. Şurada, şu (boğazını temizler) şu kafeste bir zombi var.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ZombieFight_3	Kıvranıp duran ölü bir adam, sen bile ıskalayamazsın. Aklım başka türlü söylese de kapıyı açmanı ve sana öğrettiklerimi kullanarak onu... onu ıstırabından kurtarmanı istiyorum.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ZombieFight_Fail	Vuhuhu, vay be, bu, ıı, acınasıydı. (gülerek)
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ZombieFight_Fail_2	Sana aktardığım o özel bilgilerin hiçbirini düşünmemiş olmalısın!
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ZombieFight_Fail_3	Peki, tekrar dene ve bu sefer değerlendirildiğini, notlandırıldığını ve sana gülündüğünü unutma.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ZombieFight_Reminder	Biliyorum, biliyorum, gerçekten korkutucu. Merak etme, sana bir şey olmasına izin vermeyeceğim. En azından çok kötü bir şey olmasına.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ZombieFight_Success	Gerçekten öldürdün mü? Yani, ıı, olsa olsa vasat bir iş ama idare eder.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_PunchingBag_ZombieFight_Success_2	Tamam şimdi, son bir şey. Çok fazla hayal gücü gerektirmemeli.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_CourseDone	Parkuru tamamladın. Güzel. Bak, kafana takma. Dışarısı her gün daha kötü, o yüzden herkes yapıyor. Ben bile. Hayatta kalmak için hepimizin akla ve reflekslere ihtiyacı var.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_CourseDone_2	Bu demişken: Doug burada sana yakın dövüşün temellerini gösterecek.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_ExtractionBasics	Tamam, aferin. Son konu tahliye. Sahada işin bittiğinde oradan çıkarsın. Hızla. Çoğu zaman bu, helikopterdeki Bravo olacak.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_ExtractionBasics_2	İniş yapamazsa bir halat vinci indirip seni yukarı çeker. Karabinayla takıl, ellerini olması gereken yerde tut ve helikoptere çıktığında adımına dikkat et.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_ExtractionBasics_3	Düşmek istemezsin. Utanç verici. Ve ölümcül.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_Firearms	Güzel iş, MacGyver. Pekâlâ, atış poligonu vakti. Burada bir sürü farklı silah, cephane, aparat var. O yüzden kurcala, neyi sevdiğini bul.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_Firearms_2	Atış hattının ötesindeki birkaç zombiyi indirmek için ne istersen kullan. Acele etme, burada işin bitince düğmeye bas. Bravo gelip seni alacak.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_FixDoor	Iı... sağ ol Doug. Ve tabii ki şimdi de kapı çalışmıyor. Hay Allah kahretsin. Söylemiştim, boktan kablolama. Atış poligonuna girebilmek için kapının yanındaki paneli tamir et.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_Intro	Pekâlâ, meteoroloji istasyonuna hoş geldin. Dışarı çıkıp işe yaramaya can attığını tahmin ediyorum, o yüzden bunu uzatmayacağız.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_Intro_2	Bu alıştırmalar saha çalışmasına bir giriş. İlk gün kendini öldürtmeyesin diye hızlı bir yoğunlaştırılmış kurs.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_Intro_3	İlk önce çeviklik. Engel parkuruna geç ve, evet, bazı kablolama sorunlarımız var, eski bir bina, bilirsin. O yüzden el fenerini açmayı unutma.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_Outro	Temelleri öğrendin. Dışarısı çetin, o yüzden zorlanırsan hemen geri gel...
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_Outro_2	çünkü öğrenecek çok daha fazla şeyin olduğu bambaşka bir eğitim alanı var. Ama şimdilik... aferin.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_Supplies	Güzel, biraz malzeme buldun. Hepinizin ne kadar getirdiğini kaydediyoruz. Ne kadar çok toplarsanız sizi göndermeden önce o kadar çok teçhizat verebiliriz.
+Narrative_Subtitles/Subtitle.Play_TVO_Tut_Sam_Supplies_2	Dışarıda takım çalışması esastır, o yüzden kurtarılan her şey için herkes eşit kredi alır.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_CoOp	Burada, bu odanın güvenliğinde tek başına kolayca tamamlanabilecek bazı eğitim görevleri var,
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_CoOp.V2	Normal şartlarda, böyle kontrollü bir ortamda o odadaki hiçbir şey senin için sorun olmaz.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_CoOp.V2_2	Ama bir görevde
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_CoOp.V3	Burada en iyi ekiple üstesinden gelinecek bazı engeller var. Bunları tek başına da halledebilirsin ama burada pusuya düşürülmekten korkmana gerek yok.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_CoOp.V3_2	Birlikten kuvvet doğar ve bir işle meşgulken çok daha savunmasız olursun.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_CoOp_2	ama sahada bunlara yardım almadan ya da arkanı kollayacak biri olmadan girişmek istemezsin.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_Intro	Pekâlâ, hoş geldin. Burası meteoroloji istasyonu. Artık senin gibi yeni CRC saha personelini burada
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_Intro_2	bir görevde hayatta kalmak ve zorlukların üstesinden gelmek için bilmen gerektiğini düşündüğümüz her konuda hazırlıyoruz.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_Intro_3	Iı, bugünlerde dekorasyona pek bütçemiz yok, o yüzden belki pek yüksek teknoloji gibi görünmüyor ama...
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_Intro_4	etrafta dolaşırsan, yapacağın iş ve karşılaşacağın tehditler hakkında şu an bildiğimiz her şey için pratik ve etkileşimli gösteriler hazırladığımızı göreceksin.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_Intro_5	İşe pusulana bakarak başla. Bunlar sahadaki herkese verilir ve nereye gideceğinden emin olamazsan ilk bakacağın yer orasıdır.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_Intro_6	Burada, meteoroloji istasyonunda pusula eğitim malzemelerini gösterecek. Şimdi çıkar ve bütün alıştırmaları bulmak için ona bakmaya devam et.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_MinigameSuccess	CRC Komuta. Sesin net ve güçlü geliyor. Tamam.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_PlayerDeath	DİKKATLİ. OL. Seni oradan çıkardık ama bir görevde böyle bir şey yaparsan başın belaya girer.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_PlayerDeathInfection	Bulanık görme, duyma güçlüğü, öksürük, halüsinasyonlar: Hepsi NPV enfeksiyonunun belirtileri. Onlara dikkat et, yoksa sonun koşucu olmak olur.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_PlayerDeathInfection.V2	NPV hem çok bulaşıcı hem de çabucak etkisiz hâle getirir. Ama sinsi değildir. Bir şeyler duymaya başlarsan ya da öksürüğün geldiğini hissedersen hemen Phalanx hapı ya da gen tedavisi bul.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_PlayerDeathInfection.V2_2	Bizimkiler enfeksiyonunu durdurmak için sana bir iğne yaptı ama sahada kendininkini bulacaksın. Üsse dönene kadar dağıtacak kadar elimizde yok.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_PlayerDeathInfection.V4	Enfeksiyon belirtilerini iyi bildiğinden emin ol. Bir şeyler görmeye, bir şeyler duymaya başlarsan HEMEN tedavi bulman lazım.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_PlayerDeathInfection.V4_2	Ekip burada sana bir gen iğnesi yaptı, şimdilik iyileştin. Ama bir görevde kendininkini bulman gerekecek.
+Narrative_Subtitles/Subtitle.Play_TVO_Tutorial_PlayerDeathInfection_2	Sana gen tedavisi iğnesi yaptık, şimdilik iyisin ama sahada bunları bulmak daha zor. Isırılma.
+#
+# 1.2.5.0 ile gelen altyazilar. Pottsville B senaryosunun (PO_B_*) satirlari
+# resmi dillerde henuz cevrilmemis (Ingilizce); zararsiz oldugu icin cevrildi.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_DyingAlone_3	Kahretsin. Neyse, artık önemi yok. Kurtarma ekibi, gitmeniz lazım. Yeşil ışıkları takip edin. Yüzeydeki bir kapağa çıkan bir kaçış yolu var.
+Narrative_Subtitles/Subtitle.Play_CVO_BU_Imp_DyingAlone_4	Yukarı çıkın. Sizi oradan alabiliriz ama eğitim tesisine çıkmanız gerekiyor.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_NS_Recording	Tamam... kaydediyor. (öhöm) Iı. Ben, ben... iki gündür yardım sinyali gönderiyorum.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_NS_Recording_2	Kimse zamanında gelemeyecek, ben... ısırıldım ve Phalanx hapımız kalmadı.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_NS_Recording_3	Eğer... bir mucize olur da CRC ya da herhangi biri bunu bulursa... şehir merkezine gittim.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_NS_Recording_4	Araştırmamız orada ve ben... elimden gelirken onu güvenceye alacağım.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_DecryptionKey	Son olarak, verilerin geri kalanını açacak şifre çözme anahtarı var. O da bira fabrikasındaki adamımızda.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_DecryptionKey_2	Oraya kadar gidebildiyse sığınacak bir yer seçmiştir, o yüzden dükkânlara bakın. Ne durumda olursa olsun o anahtara ihtiyacımız var.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_EnterCrypt	Mahzende misiniz? Tamam, biraz araştırdım. Kayıtlara göre aşağıda dosdoğru bira fabrikasına giden, içki yasağı döneminden kalma eski bir tünel var,
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_EnterCrypt_2	ve geçmek için bir "iskelet anahtarı" gerekecek. Burada yazdığına göre ilk sahibi
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_EnterCrypt_3	Aile mezarlarıyla ilgili bir şey mi? Bilmiyorum, siz şu kapıyı açın yeter.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_EnterMines	Çok gürültülüydü. Umarım bu, geçtiğiniz anlamına geliyordur. Madene inin ve hızla şehir merkezine gidin.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_FindScientist	Kapı açıldı, güzel. O tünel sizi bira fabrikasına götürecek.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_FindScientist_2	İçeri girin ve NIDC'deki adamımızı bulun. Sinyali hiç kıpırdamadı, yani hâlâ orada olmalı.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_GauntletStart	Çıktınız, güzel. Şehir merkezine daha epey yolunuz var ve Operasyon'a göre orası ölülerle kaynıyor... yol üstünde bir sürü dükkân var, ilerledikçe donanın.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_GotDecryptionKey	Onu buldunuz. Şifre çözme anahtarı da hâlâ üzerindeymiş. Güzel. Bu... güzel.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_InsideBrewery	İçeridesiniz ve sinyali tam bulunduğunuz yerden geliyor... ama kimse cevap vermiyor. Onu gönderen her neyse bulun.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_MatchStart	2. Ekip, işe böyle başlattığım için üzgünüm. 1. Ekip, NIDC'deki bağlantımızın yerini bulabilmemiz için elektriği geri getirmeye gitmişti.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_MatchStart_2	Ama onları kaybettik ve adamın nerede olduğunu hâlâ bilmiyoruz... 1. Ekibi ve teçhizatlarını bulun, sonra trafoların tamirini bitirin.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_MatchStart_3	O zaman onu bulma şansımız olur.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_OverloadVats	Lanet olsun. Şehir merkezine gitmiş... o zaman siz de gidiyorsunuz, o araştırmaya ihtiyacımız var.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_OverloadVats_2	Oraya en hızlı yol eski madenden geçiyor ama tünel kapatılmış, ben... bunu usulüne göre yapacak vaktimiz yok.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_OverloadVats_3	Bir yolunu bulun, ne olursa olsun, yetkiyi ben veriyorum.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_TransformersOn	Hepsi bu. Tamam, sinyalini alıyoruz... Oldling bira fabrikasında.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_B_SF_TransformersOn_2	Hm. Operasyon'a göre içeri girmenin en iyi yolu... aile mezar mahzeninden giden eski bir tünel mi? Peki. Mezarlığa gidin.
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_GymDistractPower_02_2	Kahretsin, elektrik gitti! CRC'ciler, onları bizden uzaklaştırmak için o müziğin çalması lazım!
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_GymDistractPower_2	Millet! Müzik durdu! Yeniden açmamız lazım!
+Narrative_Subtitles/Subtitle.Play_CVO_PO_Civ_GymDistractSuccess_2	Tamam... işe yarıyor, gidiyorlar!
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_GatesOpen_3	O cesetlerin her biri büyük ihtimalle varyantın kaynağı, o yüzden bulduğunuz her yerde yok edin.
+Narrative_Subtitles/Subtitle.Play_CVO_POA1_GatesOpen_4	Midtown'dayken silah dükkânına da uğrayın. Orada bir HERA ajanının izini kaybettik. İhtiyacınız olacak bazı teçhizatın anahtarı ondaydı.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_GasStation_2	Harika iş ama o santral onarılana kadar tehlikeyi atlatmış sayılmayız.
+Narrative_Subtitles/Subtitle.Play_CVO_PP_SF_POI_RangerStation	Burası CRC Komuta. Korucu istasyonunun iletişiminin yeniden sağlandığı onaylandı. Malzemeleri alın ve devam edin.

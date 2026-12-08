@@ -1,0 +1,22 @@
+OnlineError/AccessDenied	Erişim reddedildi
+OnlineError/CantParse	Sonuçlar çözümlenemiyor
+OnlineError/FailExtended	Ayrıntılı hata
+OnlineError/RequestFailure	İstek gönderilemedi
+OnlineError/IncompatibleVersion	Uyumsuz istemci sürümü
+OnlineError/MissingInterface	Arayüz bulunamadı
+OnlineError/InvalidCreds	Geçersiz kimlik bilgileri
+OnlineError/InvalidParams	Geçersiz parametre belirtildi
+OnlineError/InvalidAuth	Geçerli kimlik doğrulama yok
+OnlineError/NotConfigured	Geçerli yapılandırma yok
+OnlineError/NotConnected	Geçerli bağlantı yok
+OnlineError/InvalidUser	Geçerli kullanıcı yok
+OnlineError/NotImplemented	Uygulanmadı
+OnlineError/Canceled	İşlem iptal edildi
+OnlineError/AlreadyPending	İstek zaten beklemede
+OnlineError/InvalidResults	Sonuçlar geçersizdi
+OnlineError/TooManyRequests	Çok fazla istek
+OnlineError/Unknown	Bilinmeyen hata
+OnlinePresence/Away	Uzakta
+OnlinePresence/Chat	Sohbet
+OnlinePresence/Offline	Çevrimdışı
+OnlinePresence/Online	Çevrimiçi

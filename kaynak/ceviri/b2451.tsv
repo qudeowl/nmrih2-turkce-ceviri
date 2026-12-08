@@ -1,0 +1,150 @@
+UI_General/UI.Roadmap.Box02.07	Daha Fazla Harita
+UI_General/UI.Roadmap.Box02.08	Daha Fazla Zombi Türü
+UI_General/UI.Roadmap.Box02.09	Daha Fazla Silah, Eşya ve Yetenek
+UI_General/UI.Roadmap.Box02.10	Çatışma İyileştirmeleri
+UI_General/UI.Roadmap.Box02.11	Elektrik Santrali Haritası İyileştirmeleri
+UI_General/UI.Roadmap.Box02.12	...ve elbette geri bildirimlerinizi dinlemek! Ne düşündüğünüzü ve neler görmek istediğinizi bize söyleyin!
+UI_General/UI.Roadmap.Character	Karakter özelleştirme
+UI_General/UI.Roadmap.Coming.InActiveDevelopment	Aktif Geliştirmede
+UI_General/UI.Roadmap.Coming.InConcept	Konsept Aşamasında
+UI_General/UI.Roadmap.Coming.InConcept.EarlyDevelopment	Erken Geliştirme
+UI_General/UI.Roadmap.Coming.InDevelopment	Geliştiriliyor - Yakında
+UI_General/UI.Roadmap.Description	1.0'a doğru ilerlerken olası içerik ve özellikler için Yol Haritamıza göz at
+UI_General/UI.Roadmap.DirectionalMelee	Çatışma 2.0 (Yönlü Yakın Dövüş ve Dahası)
+UI_General/UI.Roadmap.EALaunch.4ZombieTypes	4 Zombi Türü
+UI_General/UI.Roadmap.EALaunch.8player	8 Oyunculu Ko-op
+UI_General/UI.Roadmap.EALaunch.Combat	Çatışma 1.0
+UI_General/UI.Roadmap.EALaunch.Permadeath	Kalıcı Ölüm İlerleyişi
+UI_General/UI.Roadmap.EALaunch.Powerplant	Elektrik Santrali Haritası
+UI_General/UI.Roadmap.InActiveDevelopment.CharacterCustomization	Karakter Özelleştirme
+UI_General/UI.Roadmap.InActiveDevelopment.Controller	Kumanda Desteği
+UI_General/UI.Roadmap.InActiveDevelopment.DownState	Yere Düşme Durumu Yeniden Tasarımı
+UI_General/UI.Roadmap.InActiveDevelopment.Equipment2	Ekipman 2.0
+UI_General/UI.Roadmap.InActiveDevelopment.HealthCheck	Bilekten Can ve Durum Kontrolü
+UI_General/UI.Roadmap.InActiveDevelopment.IndividualExtraction	Bireysel Tahliye
+UI_General/UI.Roadmap.InActiveDevelopment.Infection2.0	Enfeksiyon 2.0
+UI_General/UI.Roadmap.InActiveDevelopment.LobbyImprove	Lobi/Eşleştirme İyileştirmeleri
+UI_General/UI.Roadmap.InActiveDevelopment.LobbyJoin	Lobi Katılım Kodları
+UI_General/UI.Roadmap.InActiveDevelopment.Map4	Harita 5
+UI_General/UI.Roadmap.InActiveDevelopment.Molotov	Molotof
+UI_General/UI.Roadmap.InActiveDevelopment.More	Ve Dahası!
+UI_General/UI.Roadmap.InActiveDevelopment.NightmareBalance	Kâbus Dengelemesi
+UI_General/UI.Roadmap.InActiveDevelopment.Performance	Performans İyileştirmeleri
+UI_General/UI.Roadmap.InActiveDevelopment.ProgressionImprove	İlerleyiş İyileştirmeleri
+UI_General/UI.Roadmap.InActiveDevelopment.Stability	Kararlılık ve Hata Düzeltmeleri
+UI_General/UI.Roadmap.InActiveDevelopment.ThrowingObjects	Nesne Fırlatma
+UI_General/UI.Roadmap.InActiveDevelopment.TutorialHints	Daha Fazla Özellik İçin Öğretici İpuçları
+UI_General/UI.Roadmap.InActiveDevelopment.WeaponRanks	Silah Rütbeleri
+UI_General/UI.Roadmap.InActiveDevelopment.Weapons	Daha Fazla Silah, Alet ve Yetenek
+UI_General/UI.Roadmap.InConcept.Map6	Harita #6
+UI_General/UI.Roadmap.InConcept.Maps	Daha Fazla Harita
+UI_General/UI.Roadmap.InConcept.MuchMore	Çok Daha Fazlası. Ne İstediğinizi Bize Söyleyin!
+UI_General/UI.Roadmap.InConcept.NewProgression	Yeni İlerleyiş Özellikleri
+UI_General/UI.Roadmap.InConcept.Respawn	Yeni Müdahaleci Yeniden Doğuşu
+UI_General/UI.Roadmap.InConcept.SecondGameMode	İkinci Oyun Modu
+UI_General/UI.Roadmap.InConcept.Zombietypes	Daha Fazla Zombi Türü ve Karakter
+UI_General/UI.Roadmap.Infection.Infection1	Enfeksiyon: Aşama 1
+UI_General/UI.Roadmap.Infection.PrivateLobbies	Özel Lobiler
+UI_General/UI.Roadmap.Infection.SelfSacrifice	Kendini Feda Etme
+UI_General/UI.Roadmap.Infection.SprintStaminaDrain	Koşu Dayanıklılık Tüketimi
+UI_General/UI.Roadmap.InfectionImprovements	Enfeksiyon Sistemi İyileştirmeleri
+UI_General/UI.Roadmap.InventoryOverhaul	Envanter Sistemi Elden Geçirme
+UI_General/UI.Roadmap.Label.ComingSoon	Yakında
+UI_General/UI.Roadmap.Label.Launched	Yayınlandı
+UI_General/UI.Roadmap.Loadout	Maçta kazanılan Kredilerle teçhizat seçenekleri
+UI_General/UI.Roadmap.Medium.DifficultyRebalancing	Zorluk Yeniden Dengeleme
+UI_General/UI.Roadmap.Medium.Loadouts	Envanter Teçhizatları
+UI_General/UI.Roadmap.Medium.mp5	MP5 Hafif Makineli Tabanca
+UI_General/UI.Roadmap.Medium.Rochester	Rochester 1873 Tüfeği
+UI_General/UI.Roadmap.Nightmare.Backfill	Boşluk Doldurma
+UI_General/UI.Roadmap.Nightmare.Difficulty	Kâbus Zorluğu Elden Geçirme
+UI_General/UI.Roadmap.Nightmare.NewScenarios	Yeni Elektrik Santrali Senaryoları
+UI_General/UI.Roadmap.Nightmare.WeaponAttachments	Silah Aparatları
+UI_General/UI.Roadmap.Reanimation.CharacterRoster	Karakter Kadrosu
+UI_General/UI.Roadmap.Reanimation.Combat2.0	Çatışma 2.0 ve Yeni Yakın Dövüş Silahları
+UI_General/UI.Roadmap.Reanimation.Maps	Lewiston ve Pottsville Haritaları
+UI_General/UI.Roadmap.Reanimation.Radial	Çark Envanter ve Çok Daha Fazlası!
+UI_General/UI.Roadmap.Reanimation.RiotPolice	Çevik Kuvvet ve İnşaat İşçisi Zombiler
+UI_General/UI.Roadmap.Reinforcement.HitResponses	Geliştirilmiş Darbe Tepkileri
+UI_General/UI.Roadmap.Reinforcement.m1911a1	M1911A1 Tabancası
+UI_General/UI.Roadmap.Reinforcement.m7a1	M7A1 Saldırı Tüfeği
+UI_General/UI.Roadmap.Reinforcement.MinimalHUD	Minimal HUD Seçenekleri
+UI_General/UI.Roadmap.Reinforcement.QoLandBugfixes	Kullanım Kolaylığı ve Hata Düzeltmeleri
+UI_General/UI.Roadmap.Responder	Çoklu Müdahaleci Yuvası ve Karakter Özelleştirme
+UI_General/UI.Roadmap.Scopes	Dürbün Aparatları
+UI_General/UI.Roadmap.Summer2025.BalancingUpdates	Denge Güncellemeleri
+UI_General/UI.Roadmap.Summer2025.CasualMode	Yeniden Doğmalı Rahat Zorluk
+UI_General/UI.Roadmap.Summer2025.Customization	Karakter Özelleştirme
+UI_General/UI.Roadmap.Summer2025.DifficultyPref	Zorluk Tercihi
+UI_General/UI.Roadmap.Summer2025.MapBroadway	Yeni Harita - Broadway
+UI_General/UI.Roadmap.Summer2025.MatchReconnect	Maça Yeniden Bağlanma
+UI_General/UI.Roadmap.Summer2025.MultipleUpdates	Çoklu Güncellemeler
+UI_General/UI.Roadmap.Summer2025.NewAttachments	Yeni Aparat Türleri
+UI_General/UI.Roadmap.Summer2025.NewWeapons	Yeni Silahlar
+UI_General/UI.Roadmap.Summer2025.StabilityBugFixes	Kararlılık ve Hata Düzeltmeleri
+UI_General/UI.Roadmap.Summer2025.TutorialGym	Öğretici Alanı
+UI_General/UI.Roadmap.Title.01	GELİŞTİRME AŞAMASINDA
+UI_General/UI.Roadmap.Title.02	KONSEPT AŞAMASINDAKİ FİKİRLER
+UI_General/UI.Roadmap.Update.0.2.4	0.2.4
+UI_General/UI.Roadmap.Update.0.4.1	0.4.1 Güncellemesi
+UI_General/UI.Roadmap.Update.0.5.0	0.5.0 Güncellemesi
+UI_General/UI.Roadmap.Update.0.6.0	Doğuş
+UI_General/UI.Roadmap.Update.0.6.1	0.6.1
+UI_General/UI.Roadmap.Update.0.7.0	Hastane
+UI_General/UI.Roadmap.Update.0.7.1	0.7.1
+UI_General/UI.Roadmap.Update.0.8.0	Yaratılış
+UI_General/UI.Roadmap.Update.0.9.0	0.9.0
+UI_General/UI.Roadmap.Update.AvatarCust	Avatar Özelleştirme
+UI_General/UI.Roadmap.Update.EA	Erken Erişim Çıkışı
+UI_General/UI.Roadmap.Update.EconomnyRework	İlerleyiş Ekonomisi Yeniden Dengeleme
+UI_General/UI.Roadmap.Update.EngineUpgrade	Motor Yükseltmesi (Performans İyileştirmeleri)
+UI_General/UI.Roadmap.Update.GunRework	Ateşli Silah Yenilemesi
+UI_General/UI.Roadmap.Update.HospitalMap	Beaulieu Hastanesi Haritası
+UI_General/UI.Roadmap.Update.Infection	Enfeksiyon
+UI_General/UI.Roadmap.Update.Medium	0.3.1 Güncellemesi
+UI_General/UI.Roadmap.Update.Molotov	Molotof
+UI_General/UI.Roadmap.Update.Nightmare	Kâbus
+UI_General/UI.Roadmap.Update.Performance	Performans İyileştirmeleri
+UI_General/UI.Roadmap.Update.PerkPass	Yetenek Paketi #2
+UI_General/UI.Roadmap.Update.PowerPlantImprovement	Elektrik Santrali İyileştirmeleri
+UI_General/UI.Roadmap.Update.PrimeRunner	Üstün Koşucular
+UI_General/UI.Roadmap.Update.ProgressionUpdate	Müdahaleci İlerleyiş Güncellemesi
+UI_General/UI.Roadmap.Update.Reanimation	Yeniden Canlanma
+UI_General/UI.Roadmap.Update.Reinforcement	Takviye
+UI_General/UI.Roadmap.Update.RunnerCrawler	Sürünen Koşucu
+UI_General/UI.Roadmap.Update.SkillRebalance	Yetenek Yeniden Dengeleme
+UI_General/UI.Roadmap.Update.SkillReroll	Yetenek Yeniden Çekme ve Yükseltme
+UI_General/UI.Roadmap.Update.Summer2025	Yaz 2025
+UI_General/UI.Roadmap.Update.ZombieStim	Zombi Algısı Yenilemesi
+UI_General/UI.Roadmap.Waldoboro	Yeni Harita: Waldoboro
+UI_General/UI.Roadmap.ZombieSpawning	Değiştirilmiş Zombi Doğuşu
+UI_General/UI.Scoreboard.Footer.TotalSupplies	Toplam Maç Malzemesi
+UI_General/UI.Scoreboard.Header.Ping	Ping
+UI_General/UI.Scoreboard.Header.Player	Oyuncu
+UI_General/UI.Scoreboard.Header.Status	Durum
+UI_General/UI.Scoreboard.Header.Supplies	Malzeme
+UI_General/UI.Scoreboard.MapDifficulty	Zorluk:
+UI_General/UI.Scoreboard.PlayerStatus.Alive	Hayatta
+UI_General/UI.Scoreboard.PlayerStatus.Disconnected	Bağlantı Koptu
+UI_General/UI.Scoreboard.PlayerStatus.Extracted	Tahliye Oldu
+UI_General/UI.Scoreboard.PlayerStatus.Infected	Enfekte
+UI_General/UI.Scoreboard.PlayerStatus.LeftBehind	Geride Kaldı
+UI_General/UI.Scoreboard.PlayerStatus.Rescued	Kurtarıldı
+UI_General/UI.SelfRevive	Şırınga Kullan
+UI_General/UI.Shop.Error.PurchaseFailed	Satın alma sırasında bir hata oluştu, lütfen tekrar dene.
+UI_General/UI.Shop.PremiumCurrencyName	Liyakat
+UI_General/UI.Shop.Purchase	Satın Al
+UI_General/UI.Shop.Purchase.NotEnoughCurrency	Eşyayı satın almak için yeterli para birimin yok.
+UI_General/UI.Shop.Purchase.NotEnoughCurrency.Title	Yeterli para birimi yok.
+UI_General/UI.Shop.PurchaseTitle	Satın Almayı Onayla
+UI_General/UI.Shop.PurchaseWithCredits	Krediyle Satın Al
+UI_General/UI.Shop.PurchaseWithMerits	Liyakatle Satın Al
+UI_General/UI.SkillPool.Description	Yetenek Havuzu, var olan ve yetenek seçimine rastgele gelebilecek tüm yetenekleri gösterir. Hem kilitli hem de açılmış yetenekleri listeler.
+UI_General/UI.SkillPool.SkillUnlock	Sonraki yetenek açılışı:
+UI_General/UI.SkillPool.TitleNew	Yetenek Havuzu
+UI_General/UI.SkillSelection.SkillPopup.Description	Sahadaki deneyimin, sıkı çalışman ve azmin sayesinde yeni bir kabiliyet kazandın.
+UI_General/UI.SkillSelection.SkillPopup.Title	Yetenek seç
+UI_General/UI.SocialMenu.FriendList.Offline	Çevrimdışı Arkadaşlar {num}
+UI_General/UI.SocialMenu.FriendList.Offline.Empty	Çevrimdışı arkadaş yok
+UI_General/UI.SocialMenu.FriendList.Online	Çevrimiçi Arkadaşlar {num}
+UI_General/UI.SocialMenu.FriendList.Online.Empty	Çevrimiçi arkadaş yok

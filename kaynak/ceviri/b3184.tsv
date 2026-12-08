@@ -1,0 +1,160 @@
+UI_Progression/Skill.Deprived.Description	Maksimum ağırlık limitin azalır ama canın artar.
+UI_Progression/Skill.Deprived.Lore	Becerilerinde ustalaştın. Azıcık şeyle çok iş çıkarabiliyorsun.
+UI_Progression/Skill.Deprived.Name	Yoksun
+UI_Progression/Skill.DeprivedUltimate.Description	Maksimum ağırlık limitin büyük ölçüde azalır ama çok daha fazla canın olur.
+UI_Progression/Skill.DeprivedUltimate.Lore	Gerçek bir savaşçı bir sürüyü çırılçıplak da indirebilir.
+UI_Progression/Skill.DeprivedUltimate.Name	Yoksun - Uzman
+UI_Progression/Skill.DevilsPact.Description	Yüklü saldırılar çok daha fazla hasar verir ama canının bir kısmını tüketir.
+UI_Progression/Skill.DevilsPact.Lore	Yakın dövüşte kendini öyle bir güç ve şiddetle zorluyorsun ki bu sırada kendine de zarar veriyorsun.
+UI_Progression/Skill.DevilsPact.Name	Şeytanla Anlaşma
+UI_Progression/Skill.DevilsPactUltimate.Description	Yüklü saldırılar kayda değer ölçüde daha fazla hasar verir ama canının bir kısmını tüketir.
+UI_Progression/Skill.DevilsPactUltimate.Lore	Bedenin, bazılarının doğal saymadığı yoğun bir güç ve kuvvetin geçiş yolu.
+UI_Progression/Skill.DevilsPactUltimate.Name	Şeytanla Anlaşma - Uzman
+UI_Progression/Skill.Doorbreaker.Description	Tekmeler kapılara ve barikatlara daha çok hasar verir.
+UI_Progression/Skill.Doorbreaker.Lore	Spor salonuna sık gitmen bacaklarını zirve formda tuttu.
+UI_Progression/Skill.Doorbreaker.Name	Kapı Kıran
+UI_Progression/Skill.DoorbreakerUltimate.Description	Tekmeler kapılara ve barikatlara çok daha fazla hasar verir.
+UI_Progression/Skill.DoorbreakerUltimate.Lore	Bacak gününü hiç atlamadın ve sonunda belli oluyor.
+UI_Progression/Skill.DoorbreakerUltimate.Name	Kapı Kıran - Uzman
+UI_Progression/Skill.EfficientHoldout.Description	Yakalandığında daha az dayanıklılık harcarsın.
+UI_Progression/Skill.EfficientHoldout.Lore	Tutuş ve güreş antrenmanların kontrollü hareket etmeni sağlıyor. Böylece enerjini koruyup en az çabayla kurtuluyorsun.
+UI_Progression/Skill.EfficientHoldout.Name	Verimli Direniş
+UI_Progression/Skill.EfficientHoldoutUltimate.Description	Yakalandığında çok daha az dayanıklılık harcarsın.
+UI_Progression/Skill.EfficientHoldoutUltimate.Lore	Yakalanmalardan kurtulmakta ustasın. Sıkı antrenman sayesinde hareketlerini sakin ve ustaca kontrol ederek kendini kurtarıyorsun.
+UI_Progression/Skill.EfficientHoldoutUltimate.Name	Verimli Direniş - Uzman
+UI_Progression/Skill.Electrician.Description	Kablo bulmacalarını anında çözmek için KULLAN tuşunu basılı tut.
+UI_Progression/Skill.Electrician.Lore	Elektrik tesisatı uzmanlığın, bağlantı kutularını hızlı ve bilgili bir dokunuşla atlamanı sağlıyor.
+UI_Progression/Skill.Electrician.Name	Kablo Sihirbazı
+UI_Progression/Skill.ElectricianUltimate.Description	Herhangi bir elektrik bulmacasını anında çözmek için KULLAN tuşunu basılı tut.
+UI_Progression/Skill.ElectricianUltimate.Lore	Usta bir elektrikçinin becerisiyle neredeyse her elektrik sorununu göz açıp kapayıncaya kadar çözebiliyorsun.
+UI_Progression/Skill.ElectricianUltimate.Name	Kablo Sihirbazı - Uzman
+UI_Progression/Skill.EndlessBarrage.Description	Çift elli yakın dövüş silahıyla öldürdükten sonra kısa süre dayanıklılık harcamazsın.
+UI_Progression/Skill.EndlessBarrage.Lore	Ölüm kalım durumlarını atlatmaktaki yılmaz azmin, her öldürmenin ardından sana kısa bir nefes aldırıyor.
+UI_Progression/Skill.EndlessBarrage.Name	Bitmeyen Yaylım
+UI_Progression/Skill.EndlessBarrageUltimate.Description	Çift elli silahla öldürdükten sonra dayanıklılık harcamama süresi uzar.
+UI_Progression/Skill.EndlessBarrageUltimate.Lore	Çift elli bir silahla düşman devirdikten sonra yükselen adrenalin seni devam ettiriyor.
+UI_Progression/Skill.EndlessBarrageUltimate.Name	Bitmeyen Yaylım - Uzman
+UI_Progression/Skill.FasterRevive.Description	Diğer Müdahalecileri daha hızlı ayağa kaldırırsın.
+UI_Progression/Skill.FasterRevive.Lore	İlk yardım eğitimin yoldaşlarını hızla stabil hâle getirip ayağa kaldırmanı ve çabucak savaşa döndürmeni sağlıyor.
+UI_Progression/Skill.FasterRevive.Name	Hayatta Kal
+UI_Progression/Skill.FasterReviveUltimate.Description	Başkalarını çok daha hızlı ayağa kaldırırsın.
+UI_Progression/Skill.FasterReviveUltimate.Lore	Uzman düzeydeki tıbbi yetkinliğinle düşen müttefikleri rekor sürede ayağa kaldırıp neredeyse anında sahaya döndürüyorsun.
+UI_Progression/Skill.FasterReviveUltimate.Name	Hayatta Kal - Uzman
+UI_Progression/Skill.FireImmunity.Description	Ateşe direnç artar.
+UI_Progression/Skill.FireImmunity.Lore	Akıllı katmanlama ve malzeme seçimin daha yüksek sıcaklıklara ve alevlere dayanmanı sağlıyor. Ateşin verdiği zararı azaltıyor.
+UI_Progression/Skill.FireImmunity.Name	Ateş Bağışıklığı
+UI_Progression/Skill.FireImmunityUltimate.Description	Ateşe direnç muazzam ölçüde artar.
+UI_Progression/Skill.FireImmunityUltimate.Lore	Saha kıyafetine uygulanan ateşe dayanıklı kimyasal karışım sayesinde yoğun sıcağa ve alevlere dayanabiliyorsun. Ateş artık küçük bir tehdit.
+UI_Progression/Skill.FireImmunityUltimate.Name	Ateş Bağışıklığı - Uzman
+UI_Progression/Skill.Foreman.Description	Tekmeler zombilere hasar verir.
+UI_Progression/Skill.Foreman.Lore	Bir bakıma, iyi bir tekmenin çözemeyeceği şey yoktur.
+UI_Progression/Skill.Foreman.Name	Şantiye Şefi
+UI_Progression/Skill.ForemanUltimate.Description	Tekmeler zombilere kayda değer hasar verir.
+UI_Progression/Skill.ForemanUltimate.Lore	Ayağın kıçlarına girdiğinde zombiler epey daha az korkutucu oluyor.
+UI_Progression/Skill.ForemanUltimate.Name	Şantiye Şefi - Uzman
+UI_Progression/Skill.Grenadier.Description	Fırlatılabilir ve yerleştirilebilir eşyaların ağırlığı azalır.
+UI_Progression/Skill.Grenadier.Lore	Derin ceplerin daha fazla fırlatılabilir ve yerleştirilebilir eşya taşımanı sağlıyor.
+UI_Progression/Skill.Grenadier.Name	Bombacı
+UI_Progression/Skill.GrenadierUltimate.Description	Fırlatılabilir ve yerleştirilebilir eşyaların ağırlığı büyük ölçüde azalır.
+UI_Progression/Skill.GrenadierUltimate.Lore	Bütün o hantal ve düzensiz şekilleri derli toplu istifleyebiliyorsun. Mümkün olan en güvenli biçimde alanı sonuna kadar kullanıyorsun.
+UI_Progression/Skill.GrenadierUltimate.Name	Bombacı - Uzman
+UI_Progression/Skill.Guts.Description	Dayanıklılığın tükendiğinde daha hızlı toparlanırsın.
+UI_Progression/Skill.Guts.Lore	Yeterince öfkeyle, savaş dışı kaldığın süre hiçbir zaman uzun olmaz.
+UI_Progression/Skill.Guts.Name	Cesaret
+UI_Progression/Skill.GutsUltimate.Description	Dayanıklılığın tükendiğinde çok daha hızlı toparlanırsın.
+UI_Progression/Skill.GutsUltimate.Lore	En büyük kılıç bile düşmanlarına savurmanı engelleyemez.
+UI_Progression/Skill.GutsUltimate.Name	Cesaret - Uzman
+UI_Progression/Skill.HandgunHeadblown.Description	Tabancalar kafa atışlarında daha çok hasar verir.
+UI_Progression/Skill.HandgunHeadblown.Lore	Keskin gözün ve sarsılmaz ellerin tabancayla yaptığın kafa atışlarını özellikle ölümcül kılıyor.
+UI_Progression/Skill.HandgunHeadblown.Name	Kafa Patlatan
+UI_Progression/Skill.HandgunHeadblownUltimate.Description	Tabancalar kafa atışlarında çok daha fazla hasar verir.
+UI_Progression/Skill.HandgunHeadblownUltimate.Lore	Boş zamanının çoğunu uzman düzeyde yetkinlik ve öldürücülükle tabanca talimi yaparak geçiriyorsun. Bu da hedefleri çabucak indirmeni sağlıyor.
+UI_Progression/Skill.HandgunHeadblownUltimate.Name	Kafa Patlatan - Uzman
+UI_Progression/Skill.HandgunQuickAim.Description	Tabancalarla daha hızlı nişan alırsın.
+UI_Progression/Skill.HandgunQuickAim.Lore	Kapsamlı eğitim sana tabancanı hızla doğrultmayı öğretti. Hedeflere anında karşılık verebiliyorsun.
+UI_Progression/Skill.HandgunQuickAim.Name	Hızlı Nişan
+UI_Progression/Skill.HandgunQuickAimUltimate.Description	Tabancalarla çok daha hızlı nişan alırsın.
+UI_Progression/Skill.HandgunQuickAimUltimate.Lore	Kişisel savunma uzmanı olarak tabancanı çabucak doğrultuyorsun. Bu da her yakın mesafe karşılaşmasında sana üstünlük sağlıyor.
+UI_Progression/Skill.HandgunQuickAimUltimate.Name	Hızlı Nişan - Uzman
+UI_Progression/Skill.HandgunSteadyHand.Description	Tabanca saçılması azalır.
+UI_Progression/Skill.HandgunSteadyHand.Lore	Güvendiğin yan silahınla sahada geçirdiğin onca zamandan sonra tutuşunda ustalaştın.
+UI_Progression/Skill.HandgunSteadyHand.Name	Sarsılmaz El
+UI_Progression/Skill.HandgunSteadyHandUltimate.Description	Tabanca saçılması büyük ölçüde azalır.
+UI_Progression/Skill.HandgunSteadyHandUltimate.Lore	Nişanını kusursuzlaştırdın. Parmakların kabzaya sanki sana özel yapılmış gibi kenetleniyor.
+UI_Progression/Skill.HandgunSteadyHandUltimate.Name	Sarsılmaz El - Uzman
+UI_Progression/Skill.HandgunSteadyMovement.Description	Tabancayla nişan alırken daha hızlı hareket edersin.
+UI_Progression/Skill.HandgunSteadyMovement.Lore	Çalışılmış hareketlerin ve ustaca ayak oyunların akıcı biçimde nişan alıp hareket etmeni sağlıyor. Tehlikenin hep bir adım önündesin.
+UI_Progression/Skill.HandgunSteadyMovement.Name	Sarsılmaz Hareket
+UI_Progression/Skill.HandgunSteadyMovementUltimate.Description	Tabancayla nişan alırken çok daha hızlı hareket edersin.
+UI_Progression/Skill.HandgunSteadyMovementUltimate.Lore	Tabancayla manevra yapma konusundaki kapsamlı pratiğin, karşına ne çıkarsa çıksın hazır hâlde hızla hareket etmeni sağlıyor.
+UI_Progression/Skill.HandgunSteadyMovementUltimate.Name	Sarsılmaz Hareket - Uzman
+UI_Progression/Skill.HandgunWicked.Description	Tabancalar uzuvlara daha çok hasar verir.
+UI_Progression/Skill.HandgunWicked.Lore	Keskin bir göz eklemlerin tam olarak nerede kesiştiğini bilir.
+UI_Progression/Skill.HandgunWicked.Name	Zalim
+UI_Progression/Skill.HandgunWickedUltimate.Description	Tabancalar uzuvlara çok daha fazla hasar verir.
+UI_Progression/Skill.HandgunWickedUltimate.Lore	Uzvu gövdeden ayırdığın hassasiyet neredeyse acımasız.
+UI_Progression/Skill.HandgunWickedUltimate.Name	Zalim - Uzman
+UI_Progression/Skill.Headhunter.Description	Yakın dövüşte kafa vuruşu hasarı artar.
+UI_Progression/Skill.Headhunter.Lore	Güçlü darbelerin yakın dövüşteki kafa vuruşlarını yıkıcı hamlelere dönüştürüyor. Rakipleri çabucak indiriyorsun.
+UI_Progression/Skill.Headhunter.Name	Kelle Avcısı
+UI_Progression/Skill.HeadhunterUltimate.Description	Yakın dövüşte kafa vuruşu hasarı büyük ölçüde artar.
+UI_Progression/Skill.HeadhunterUltimate.Lore	Kafayı kopar, beyni yok et. O ikinci kısım senin uzmanlığın.
+UI_Progression/Skill.HeadhunterUltimate.Name	Kelle Avcısı - Uzman
+UI_Progression/Skill.HealingItemStack.Description	Tıbbi eşyaların ağırlığı azalır.
+UI_Progression/Skill.HealingItemStack.Lore	CRC'deki kurtarma operasyonu deneyimin her zaman hazırlıklı olmanı sağlıyor. Daha fazla tıbbi eşyayı verimli biçimde taşıyabiliyorsun.
+UI_Progression/Skill.HealingItemStack.Name	Tıbbi İstif
+UI_Progression/Skill.HealingItemStackUltimate.Description	Tıbbi eşyaların ağırlığı büyük ölçüde azalır.
+UI_Progression/Skill.HealingItemStackUltimate.Lore	Zeki ve tecrübeli becerikliliğin, tıbbi malzemeleri pişmiş bir saha sıhhiyecisinin verimliliğiyle istiflemeni sağlıyor.
+UI_Progression/Skill.HealingItemStackUltimate.Name	Tıbbi İstif - Uzman
+UI_Progression/Skill.HeavyShoves.Description	İtmek hasar verir.
+UI_Progression/Skill.HeavyShoves.Lore	Fiziksel disiplinin ve deneyimin basit bir itişi bile tehlikeli bir darbeye dönüştürüyor.
+UI_Progression/Skill.HeavyShoves.Name	Ağır İtiş
+UI_Progression/Skill.HeavyShovesUltimate.Description	İtmek ağır hasar verir.
+UI_Progression/Skill.HeavyShovesUltimate.Lore	Ustaca itişlerin yıkıcı bir güçle iniyor ve zayıf noktaları hassasiyetle istismar ediyor.
+UI_Progression/Skill.HeavyShovesUltimate.Name	Ağır İtiş - Uzman
+UI_Progression/Skill.Immunity.Description	Zombiler tarafından enfekte olma ihtimalin azalır.
+UI_Progression/Skill.Immunity.Lore	Çevredeki NPV-26'ya maruz kalman bedeninde aktif bir bağışıklık tepkisi tetikledi.
+UI_Progression/Skill.Immunity.Name	Kazanılmış Bağışıklık
+UI_Progression/Skill.ImmunityUltimate.Description	Zombiler tarafından enfekte olma ihtimalin çok daha azalır.
+UI_Progression/Skill.ImmunityUltimate.Lore	Aktif bağışıklık tepkin, dendritik hücrelerin aracılığıyla çok nadir görülen doğuştan bir bağışıklığı tetikledi.
+UI_Progression/Skill.ImmunityUltimate.Name	Kazanılmış Bağışıklık - Uzman
+UI_Progression/Skill.Limbo.Description	Yere düştüğünde daha uzun süre hayatta kalırsın.
+UI_Progression/Skill.Limbo.Lore	Yere serildiğinde bile boyun eğmez ruhun seni hayata tutunmaya devam ettiriyor. Sıradan birini yutacak olasılıklara resmen meydan okuyorsun.
+UI_Progression/Skill.Limbo.Name	Araf
+UI_Progression/Skill.LimboUIltimate.Description	Yere düştüğünde dayanıklılığın artar.
+UI_Progression/Skill.LimboUIltimate.Lore	Salt irade gücün ve hayata tutunma inadın kalbini attırmaya devam ediyor. Hayat seni yüzüstü bıraktığında bile sana bir şans veriyor.
+UI_Progression/Skill.LimboUIltimate.Name	Araf - Uzman
+UI_Progression/Skill.LockedOn.Description	Hafif makineli tabancaların geri tepmesi azalır.
+UI_Progression/Skill.LockedOn.Lore	Daha ergonomik bir tutuş atışların üzerinde daha fazla kontrol sağlıyor.
+UI_Progression/Skill.LockedOn.Name	Kilitlendi
+UI_Progression/Skill.LockedOnUltimate.Description	Hafif makineli tabancaların geri tepmesi büyük ölçüde azalır.
+UI_Progression/Skill.LockedOnUltimate.Lore	Suya dayanıklı kabza bandı her koşulda sağlam kontrol sağlıyor.
+UI_Progression/Skill.LockedOnUltimate.Name	Kilitlendi - Uzman
+UI_Progression/Skill.LongerBattery.Description	El feneri pillerinin ömrü uzar.
+UI_Progression/Skill.LongerBattery.Lore	Teknik uzmanlığın fenerini optimize etmeni sağlıyor. Piller daha uzun dayanıyor.
+UI_Progression/Skill.LongerBattery.Name	Uzun Ömürlü Pil
+UI_Progression/Skill.LongerBatteryUltimate.Description	El feneri pillerinin ömrü azami seviyeye çıkar.
+UI_Progression/Skill.LongerBatteryUltimate.Lore	İleri mühendislik becerilerinle el feneri pillerini sınırlarına kadar zorlayabiliyorsun.
+UI_Progression/Skill.LongerBatteryUltimate.Name	Uzun Ömürlü Pil - Uzman
+UI_Progression/Skill.LuckyPathogen.Description	Enfekteyken daha az hasar alırsın.
+UI_Progression/Skill.LuckyPathogen.Lore	Enfeksiyona verdiğin bağışıklık tepkisi, hayatta kalma konusunda sana ufak bir avantaj sağlıyor gibi.
+UI_Progression/Skill.LuckyPathogen.Name	Şanslı Patojen
+UI_Progression/Skill.LuckyPathogenUltimate.Description	Enfekteyken çok daha az hasar alırsın.
+UI_Progression/Skill.LuckyPathogenUltimate.Lore	Enfeksiyon seni yavaşça ele geçirirken bedenin acıya uyuşuyor.
+UI_Progression/Skill.LuckyPathogenUltimate.Name	Şanslı Patojen - Uzman
+UI_Progression/Skill.MarathonRunner.Description	Koşmak daha az dayanıklılık tüketir.
+UI_Progression/Skill.MarathonRunner.Lore	Egzersiz dolu sağlıklı yaşam tarzın kıyamette sana avantaj sağladı.
+UI_Progression/Skill.MarathonRunner.Name	Maratoncu
+UI_Progression/Skill.MarathonRunnerUltimate.Description	Koşmak çok daha az dayanıklılık tüketir.
+UI_Progression/Skill.MarathonRunnerUltimate.Lore	Gump bile senin eline su dökemez.
+UI_Progression/Skill.MarathonRunnerUltimate.Name	Maratoncu - Uzman
+UI_Progression/Skill.Mohawk.Description	Tüfekler daha fazla hedefi deler geçer.
+UI_Progression/Skill.Mohawk.Lore	İyi imal edilmiş fişekleri kullanmak, fazladan mermi harcamadan iki katı zombi indirmeni sağlıyor.
+UI_Progression/Skill.Mohawk.Name	Mohawk
+UI_Progression/Skill.MohawkUltimate.Description	Tüfekler çok daha fazla hedefi deler geçer.
+UI_Progression/Skill.MohawkUltimate.Lore	Bu özel güçlendirilmiş fişekler en kalın çelik yeleği bile delebilir.
+UI_Progression/Skill.MohawkUltimate.Name	Mohawk - Uzman
+UI_Progression/Skill.MoreAmmo.Description	Cephanenin ağırlığı azalır.
+UI_Progression/Skill.MoreAmmo.Lore	Organizasyon becerin ve sırt çantandaki bir sürü rastgele eşyayı idare etme deneyimin, daha büyük miktarda cephaneyi verimli biçimde taşımanı sağlıyor.
+UI_Progression/Skill.MoreAmmo.Name	Akbaba
+UI_Progression/Skill.MoreAmmoUltimate.Description	Cephanenin ağırlığı büyük ölçüde azalır.

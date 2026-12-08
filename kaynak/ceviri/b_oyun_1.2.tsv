@@ -1,0 +1,166 @@
+# Oyun surumu 1.2.0.0 (Steam build 25975662) ile gelen yeni arayuz satirlari.
+# Karakter emekliligi sistemi, yeni kozmetikler ve DLC paketleri, yeni pasif
+# esyalar ve yetenekler, yenilenen altyazi ayarlari, kol cubugu olu bolgesi.
+# Altyazilarin kendisi b_altyazi.tsv icinde.
+Cosmetics_General/Cosmetic.Compass.BadassCompass	Belalı Kedi Pusulası
+Cosmetics_General/Cosmetic.Compass.Golden	Altın Pusula
+Cosmetics_General/Cosmetic.Compass.Hockey	Retro Hokey Pusulası
+Cosmetics_General/Cosmetic.Compass.Scarecrow	Korkuluk Pusulası
+Cosmetics_General/Cosmetic.Facewear.Hardtek	Hardtek Balistik Maske
+Cosmetics_General/Cosmetic.Facewear.NeckGaiter	Boyunluk
+Cosmetics_General/Cosmetic.Facewear.RomeroGlasses	Romero'nun Gözlüğü
+Cosmetics_General/Cosmetic.Facewear.Scarecrow	Korkuluk Maskesi
+Cosmetics_General/Cosmetic.Flashlight.Badass	TriLite El Feneri
+Cosmetics_General/Cosmetic.Flashlight.Golden	Altın El Feneri
+Cosmetics_General/Cosmetic.Flashlight.Hockey	Soğuğa Dayanıklı El Feneri
+Cosmetics_General/Cosmetic.Flashlight.Pumpkin	Bal Kabağı El Feneri
+Cosmetics_General/Cosmetic.Footwear.BadassBoots	Belalı Bot
+Cosmetics_General/Cosmetic.Footwear.HockeyShoes	Retro Hokey Ayakkabısı
+Cosmetics_General/Cosmetic.Gloves.SkeletonGloves	İskelet Eldiveni
+Cosmetics_General/Cosmetic.Headware.BadassCatEars	Belalı Kedi Kulakları
+Cosmetics_General/Cosmetic.Headware.BowlerHat	Melon Şapka
+Cosmetics_General/Cosmetic.Headware.HockeyMask	Retro Hokey Maskesi
+Cosmetics_General/Cosmetic.Headware.Scarecrow	Korkuluk Başlığı
+Cosmetics_General/Cosmetic.Legwear.BadassJeans	Belalı Kot
+Cosmetics_General/Cosmetic.Legwear.HockeyJeans	Retro Hokey Kotu
+Cosmetics_General/Cosmetic.Logo.Badass1	Belalı Prenses Miko
+Cosmetics_General/Cosmetic.Logo.Badass2	Belalı Nanaki
+Cosmetics_General/Cosmetic.Logo.CapybaraTouchGrass	Kapibara: Çimlere Dokun
+Cosmetics_General/Cosmetic.Logo.ChoppedUnc	Dağılmış Dayı
+Cosmetics_General/Cosmetic.Logo.Halloween2026	Cadılar Bayramı 2026
+Cosmetics_General/Cosmetic.Logo.Hockey	Red Bears Hokey
+Cosmetics_General/Cosmetic.Logo.LootGoblin	Ganimet Delisi
+Cosmetics_General/Cosmetic.Logo.Scarecrow	Korkuluk Kargası
+Cosmetics_General/Cosmetic.Torso.BadassShirt	Belalı Gömlek
+Cosmetics_General/Cosmetic.Torso.HockeyJersey	Retro Hokey Forması
+Cosmetics_General/Cosmetic.Torso.Scarecrow	Korkuluk Tulumu
+Cosmetics_General/DLC.BadassPack	Killer Cat Paketi
+Cosmetics_General/DLC.BadassPack.Console	Killer Cat Paketi
+Cosmetics_General/DLC.HockeyPack	Enforcer Paketi
+Cosmetics_General/DLC.ScarecrowPack	Scarecrow Paketi
+Items_General/Item.Gear.HerbalRemedy.Description	Pasif Eşya: Gizemli yeşil otlar, bandajların etkisini 10 can puanı artırır.
+Items_General/Item.Gear.HerbalRemedy.Name	Şifalı Otlar
+Items_General/Item.Gear.N95Mask.Description	Pasif Eşya: Yüze tam oturan yüksek kaliteli N95 maskesi, sendeleyenlerin enfeksiyon bulutlarına karşı bağışıklık sağlar.
+Items_General/Item.Gear.N95Mask.Name	N95 Maskesi
+Items_General/Item.Gear.RunningShoes.Description	Pasif Eşya: Ergonomik taban desenleri, ortopedik iç tabanlar ve fahiş fiyatlı bir marka logosu koşu hızını %10 artırır.
+Items_General/Item.Gear.RunningShoes.Name	Koşu Ayakkabısı
+Items_General/Item.Gear.WeaponSling.Description	Pasif Eşya: Silahlar arasında geçiş %50 daha hızlıdır.
+Items_General/Item.Gear.WeaponSling.Name	Silah Askısı
+Narrative_General/Mission.Map05.Hospital.Eastwing	Numuneyi Sentezle
+Narrative_General/Mission.Map05.Hospital.Wards.CollectSamples	Numuneleri Topla
+Narrative_General/POI.Map10.RubyLake.ZoneA	Kamp Çardağı
+Narrative_General/POI.Map10.RubyLake.ZoneB	Asker Kulübeleri
+Narrative_General/POI.Map10.RubyLake.ZoneC	Korucu İstasyonu
+Online_General/UI.SocialMenu.FriendInviteAlreadyFriend	Bu kullanıcı zaten arkadaşın.
+UI_General/UI.Accessibility.Subtitles.BackgroundOpacity	Arka Plan Opaklığı
+UI_General/UI.Accessibility.Subtitles.BackgroundOpacity.Description	Altyazı metninin arkasındaki arka planın opaklığını değiştirir.
+UI_General/UI.Accessibility.Subtitles.Enable	Altyazıları Etkinleştir (Deneysel)
+UI_General/UI.Accessibility.Subtitles.Enable.Description	Altyazıları açar veya kapatır.\n\nAltyazılar bazı durumlarda söylenen cümleyle birebir aynı olmayabilir.
+UI_General/UI.Accessibility.Subtitles.Header	Altyazılar
+UI_General/UI.Accessibility.Subtitles.ShowSpeaker	Konuşmacıyı Göster
+UI_General/UI.Accessibility.Subtitles.ShowSpeaker.Description	Varsa altyazılardaki konuşmacı adlarını açar veya kapatır.
+UI_General/UI.Accessibility.Subtitles.TextSize	Metin Boyutu
+UI_General/UI.Accessibility.Subtitles.TextSize.Description	Altyazı metninin boyutunu değiştirir.
+UI_General/UI.Accessibility.Subtitles.UseSpeakerColor	Konuşmacı Rengini Kullan
+UI_General/UI.Accessibility.Subtitles.UseSpeakerColor.Description	Altyazılarda konuşmacıların renkli gösterilmesini açar veya kapatır.
+UI_General/UI.Customization.DLCLocked	DLC
+UI_General/UI.Customization.DLCPackItems1	Kıyafet, El Feneri, Pusula, Logo
+UI_General/UI.Customization.DLCPackItems2	Kıyafet, El Feneri, Pusula, Baskı
+UI_General/UI.Customization.DLCPurchased	{0} satın alındı!
+UI_General/UI.Customization.FromDLC	DLC: {0}
+UI_General/UI.Customization.LoadoutOverCapacity	Teçhizatın taşıma kapasiteni aşıyor. Bazı eşyaları çıkar ya da değiştir.
+UI_General/UI.Customization.PendingPurchase	Satın Alma Bekleniyor
+UI_General/UI.Customization.Purchased	Satın Alındı
+UI_General/UI.Customization.PurchaseSuccessful	Satın Alma Başarılı
+UI_General/UI.Customization.ToCheckout	Ödemeye Geç
+UI_General/UI.Customization.ToCheckoutMicrosoft	Microsoft Ödemesine Geç
+UI_General/UI.Customization.ToCheckoutPlayStation	PlayStation Store Ödemesine Geç
+UI_General/UI.Customization.TransactionCancelled	İşlem iptal edildi. Lütfen tekrar dene.
+UI_General/UI.Gameplay.Description.LeftStickDeadzone	En düşük girdinin algılanması için sol çubuğun merkezden ne kadar uzaklaşması gerektiğini ayarlar.\r\nDüşük değer daha duyarlı hissettirir. Yüksek değer çubuk kaymasını azaltır.
+UI_General/UI.Gameplay.Description.RightStickDeadzone	En düşük girdinin algılanması için sağ çubuğun merkezden ne kadar uzaklaşması gerektiğini ayarlar.\r\n\r\nDüşük değer daha duyarlı hissettirir. Yüksek değer çubuk kaymasını azaltır.
+UI_General/UI.Gameplay.LeftStickDeadzone.Header	Sol Çubuk Ölü Bölgesi
+UI_General/UI.Gameplay.RightStickDeadzone.Header	Sağ Çubuk Ölü Bölgesi
+UI_General/UI.Level.RetirementXP.Tooltip	100. seviyeye ulaşan karakterleri emekli ederek Üstün Hizmet XP'si kazanırsın.
+UI_General/UI.Requirement.RetirementLevel	Üstün Hizmet Rütbesi
+UI_General/UI.Shop.EarnedCurrencyName	Kredi
+UI_General/UI.Stats.Kills.Zombies	Öldürülen Zombiler
+UI_General/UI.Stats.Kills.Zombies.Desc	Öldürülen zombi sayısı
+UI_General/UI.Stats.RescueBeacons	Kullanılan Kurtarma Fenerleri
+UI_General/UI.Stats.RescueBeacons.Desc	Kurtarma feneriyle kurtarılma sayısı
+UI_Interactions/InteractionHint.Bonfire.AddPlank	Ateşe Tahta Ekle
+UI_Interactions/InteractionHint.Bonfire.NeedPlank	Ağır Tahta Gerekiyor
+UI_Interactions/InteractionHint.C4.Place	C4'ü Yerleştir
+UI_Interactions/InteractionHint.WaterPump.InstallPump	Su Pompasını Tak
+UI_Interactions/InteractionHint.WaterPump.NeedPump	Su Pompası Gerekiyor
+UI_Progression/CharacterRetirement.BlockedWhileMatchmaking	Eşleştirme sürerken karakter emekliliği kullanılamaz.
+UI_Progression/CharacterRetirement.Bonus.ExpertPerks.Description	Her uzman yetenek için <Color.XP>{BonusXP} XP</>.
+UI_Progression/CharacterRetirement.Bonus.ExpertPerks.Title	Uzman Yetenekler
+UI_Progression/CharacterRetirement.Bonus.MedalLevels.Description	Her <Color.Gold>altın madalya</> için <Color.XP>{GoldXP} XP</>, her <Color.Silver>gümüş madalya</> için <Color.XP>{SilverXP}</> XP ve her <Color.Bronze>bronz madalya</> için <Color.XP>{BronzeXP} XP</>.
+UI_Progression/CharacterRetirement.Bonus.MedalLevels.Title	Madalya Seviyeleri
+UI_Progression/CharacterRetirement.Bonus.NoRescueBeacon.Description	Kurtarma feneri harcamadan emekli olan müdahaleciler <Color.XP>{BonusXP} XP</> kazanır.
+UI_Progression/CharacterRetirement.Bonus.NoRescueBeacon.Title	Kurtarma Feneri Kullanılmadı
+UI_Progression/CharacterRetirement.Bonus.ResponderLevel.Description	Müdahaleci Seviyesi 100 = <Color.XP>{BaseXP} XP</>. 100'ün üzerindeki her seviye için <Color.XP>+{BonusPerLevel} XP</>.
+UI_Progression/CharacterRetirement.Bonus.ResponderLevel.Title	Müdahaleci Seviyesi
+UI_Progression/CharacterRetirement.BonusResult.ExpertPerks	{Count}|plural(one={Count} uzman yetenek, other={Count} uzman yetenek)
+UI_Progression/CharacterRetirement.BonusResult.MedalLevels	{NumGold} altın, {NumSilver} gümüş, {NumBronze} bronz
+UI_Progression/CharacterRetirement.BonusResult.RescueBeacon	{Count}|plural(one={Count} fener, other={Count} fener) kullanıldı
+UI_Progression/CharacterRetirement.Failure.Description	Emeklilik başarısız oldu. Lütfen tekrar dene.
+UI_Progression/CharacterRetirement.LockedLoadoutSlot.Tooltip	Üstün Hizmet Rütbesi {Level} ile açılır
+UI_Progression/CharacterRetirement.NextReward.Tooltip	Sonraki ödül Üstün Hizmet Rütbesi {Level} ile açılacak
+UI_Progression/CharacterRetirement.NotifyPopup.Description	Tebrikler! {CharacterName} 100. seviyeye ulaştı. Artık bu karakteri emekli edebilirsin. Emeklilik, ödüller karşılığında karakteri kadrondan çıkarır.\n\nKarakteri şimdi ya da istediğin zaman Teçhizat menüsünden emekli edebilirsin.
+UI_Progression/CharacterRetirement.NotifyPopup.RetireNow	Şimdi Emekli Et
+UI_Progression/CharacterRetirement.NotifyPopup.Title	Karakter Emekliliği Kullanılabilir
+UI_Progression/CharacterRetirement.ProgressWidget.PopupButton	Ödülleri Gör
+UI_Progression/CharacterRetirement.ProgressWidget.RetirementLevelBoost	Yeni Müdahaleci Seviye Artışı: +{Amount}
+UI_Progression/CharacterRetirement.ProgressWidget.Title	Üstün Hizmet Rütbesi
+UI_Progression/CharacterRetirement.RetireButton.DisabledTooltip	Emeklilik, müdahaleci 100. seviyeye ulaşana kadar kullanılamaz.
+UI_Progression/CharacterRetirement.RetireButton.Text	Müdahaleciyi Emekli Et
+UI_Progression/CharacterRetirement.RetireButton.Tooltip	Üstün Hizmet XP'si ve ödül kazanmak için bu müdahaleciyi emekli et
+UI_Progression/CharacterRetirement.RetirePopup.Confirmation.Body	{CharacterName} adlı karakteri emekli etmek onu kadrondan çıkarır. Bu işlem geri alınamaz. {CharacterName} adlı karakteri emekli etmek istediğine emin misin?
+UI_Progression/CharacterRetirement.RetirePopup.Confirmation.Title	Emekliliği Onayla
+UI_Progression/CharacterRetirement.RetirePopup.DistinguishedServiceXP	Üstün Hizmet XP'si
+UI_Progression/CharacterRetirement.RetirePopup.MaxRetirementLevel	En yüksek Üstün Hizmet Rütbesine ulaştın. Daha fazla deneyim kazanılamaz.
+UI_Progression/CharacterRetirement.RetirePopup.Overview.Body.1	Müdahaleciler 100. seviyeden itibaren emekli edilebilir. Bir müdahaleciyi emekli etmek onu kadrondan kalıcı olarak çıkarır.
+UI_Progression/CharacterRetirement.RetirePopup.Overview.Body.2	Emekli edilen her müdahaleci {CreditReward}|plural(one=<Color.XP>{CreditReward}</> kredi, other=<Color.XP>{CreditReward}</> kredi) ve {MeritReward}|plural(one=<Color.XP>{MeritReward}</> liyakat, other=<Color.XP>{MeritReward}</> liyakat) kazandırır. Ayrıca gelecekteki tüm müdahalecilerin başlangıç seviyesine <Color.XP>+1</> ekler (en yüksek başlangıç seviyesi <Color.XP>{LevelBoostCap}</>).
+UI_Progression/CharacterRetirement.RetirePopup.Overview.Body.3	Bir müdahaleciyi emekli etmek, başarılarına göre Üstün Hizmet XP'si kazandırır ve bu da Üstün Hizmet Rütbeni yükseltir. Her rütbe artışı bir ödülün kilidini açar.
+UI_Progression/CharacterRetirement.RetirePopup.Overview.Title	Emekliliğe Genel Bakış
+UI_Progression/CharacterRetirement.RetirePopup.ScoringBreakdown	Puan Dökümü
+UI_Progression/CharacterRetirement.RetirePopup.Title	Emekli Et: {CharacterName}
+UI_Progression/CharacterRetirement.RetirePopup.TotalDistinguishedServiceXP	Toplam XP
+UI_Progression/CharacterRetirement.RewardCatalog.AdditionalLoadoutSlot	Ek Teçhizat Yuvası
+UI_Progression/CharacterRetirement.RewardCatalog.AdditionalLoadoutSlot.Description	Ek bir teçhizat yuvasının kilidi açılacak.
+UI_Progression/CharacterRetirement.RewardCatalog.NextReward	Sonraki Ödül:
+UI_Progression/CharacterRetirement.RewardCatalog.Title	Üstün Hizmet Ödülleri
+UI_Progression/CharacterRetirement.RewardCatalog.TypeName.CosmeticItem	Kozmetik Eşya
+UI_Progression/CharacterRetirement.RewardCatalog.TypeName.CosmeticLogo	Kozmetik Logo
+UI_Progression/CharacterRetirement.RewardCatalog.TypeName.CosmeticPrint	Kozmetik Baskı
+UI_Progression/CharacterRetirement.RewardCatalog.TypeName.LoadoutItem	Teçhizat Eşyası
+UI_Progression/CharacterRetirement.RewardCatalog.TypeName.LoadoutSlot	Teçhizat Yuvası
+UI_Progression/CharacterRetirement.RewardCatalog.TypeName.Skill	Yetenek
+UI_Progression/CharacterRetirement.Success.Description	{CharacterName} başarıyla emekli edildi.
+UI_Progression/CharacterRetirement.Success.Title	Emeklilik Başarılı
+UI_Progression/Progression.Skill.Requirements.RetirementLevel	Üstün Hizmet Rütbesi: {0}
+UI_Progression/Skill.Berserker.Description	Bir zombiyi öldürmek az miktarda dayanıklılık yeniler.
+UI_Progression/Skill.Berserker.Lore	Öfkeni ölülerin kanı besliyor.
+UI_Progression/Skill.Berserker.Name	Gözü Dönmüş
+UI_Progression/Skill.BerserkerUltimate.Description	Bir zombiyi öldürmek orta miktarda dayanıklılık yeniler.
+UI_Progression/Skill.BerserkerUltimate.Lore	Savaşa olan sevdan bir kamyon gibi, gözü dönmüş.
+UI_Progression/Skill.BerserkerUltimate.Name	Gözü Dönmüş - Uzman
+UI_Progression/Skill.Doctor.Description	Başka bir oyuncuyu iyileştirdiğinde iyileştirmenin %33'ü sana da uygulanır.
+UI_Progression/Skill.Doctor.Lore	Deneyimli saha tıbbı teknikleri, tıbbi eşyalardan hem kendin hem başkaları için en yüksek verimi almanı sağlar.
+UI_Progression/Skill.Doctor.Name	Doktor!
+UI_Progression/Skill.DoctorUltimate.Description	Başka bir oyuncuyu iyileştirdiğinde iyileştirmenin %50'si sana da uygulanır.
+UI_Progression/Skill.DoctorUltimate.Lore	Her tıbbi eşyayı büyük bir verimlilikle paylaştırır, artan kısmını kendin için kullanırsın.
+UI_Progression/Skill.DoctorUltimate.Name	Doktor! - Uzman
+UI_Progression/Skill.Moshpit.Description	İtmenin dayanıklılık maliyeti artar ama daha fazla denge hasarı verir.
+UI_Progression/Skill.Moshpit.Lore	Pogoda dirsekleri konuşturup efsane hareketlerine yer açıyorsun.
+UI_Progression/Skill.Moshpit.Name	Pogo
+UI_Progression/Skill.MoshpitUltimate.Description	İtmenin dayanıklılık maliyeti artar ama belirgin şekilde daha fazla denge hasarı verir.
+UI_Progression/Skill.MoshpitUltimate.Lore	Konser sahnesinin efsanesi, pogoda çekilmez olmasıyla nam salmış.
+UI_Progression/Skill.MoshpitUltimate.Name	Pogo - Uzman
+UI_Progression/Skill.SpreadTheLove.Description	İtmenin dayanıklılık maliyeti orta düzeyde artar ama aynı anda bir hedef daha itebilirsin.
+UI_Progression/Skill.SpreadTheLove.Lore	Bu kalabalık kontrolü mü, yoksa sevgi mi?
+UI_Progression/Skill.SpreadTheLove.Name	Sevgi Dağıt
+UI_Progression/Skill.SpreadTheLoveUltimate.Description	İtmenin dayanıklılık maliyeti artar ama aynı anda bir hedef daha itebilirsin.
+UI_Progression/Skill.SpreadTheLoveUltimate.Lore	Kesinlikle sevgi.
+UI_Progression/Skill.SpreadTheLoveUltimate.Name	Sevgi Dağıt - Uzman

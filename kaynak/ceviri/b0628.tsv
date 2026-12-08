@@ -1,0 +1,120 @@
+Narrative_General/Banner.Map01.PowerPlant.SS2.GatesOpen	Tüm Geçitler Açıldı
+Narrative_General/Banner.Map09.Bunker.Detonate	Patlamaya Kalan
+Narrative_General/Banner.Map09.Bunker.WaitTrain	Treni Bekle
+Narrative_General/Broadcast.Map02.CommunityCenter.Enter	TOPLUM MERKEZİNE GİR
+Narrative_General/Broadcast.Map02.CommunityCenter.Holdout	HAYATTA KALANLAR TAHLİYE OLURKEN DAYAN
+Narrative_General/Broadcast.Map02.Downtown.CRCResearch	CRC ARAŞTIRMASINI TAMAMLA
+Narrative_General/Broadcast.Map02.Midtown.GoDowntown	ŞEHİR MEYDANINA GİT
+Narrative_General/Broadcast.Map02.Midtown.Holdout	GEÇİT AÇILANA KADAR DAYAN
+Narrative_General/Broadcast.Map03.BoatHouse.Assembly	Toplanmayı bekle
+Narrative_General/Broadcast.Map03.BoatHouse.Extraction	Tekneyle tahliye ol
+Narrative_General/Broadcast.Map03.BoatHouse.GetToFinale	KAYIKHANEYE GİT
+Narrative_General/Broadcast.Map03.BoatHouse.Holdout	Çalıştırma sürüyor
+Narrative_General/Broadcast.Map03.Library.Holdout	Şifre çözmeyi bekle
+Narrative_General/Broadcast.Map03.MedicineTools.Complete	İLAÇ VE ALETLER KURTARILDI
+Narrative_General/Broadcast.Map03.ResearchAccessCode.Complete	ARAŞTIRMA VE ERİŞİM KODU KURTARILDI
+Narrative_General/Broadcast.Map03.Trainyard.GetToFinale	TREN DEPOSUNA GİT
+Narrative_General/Broadcast.Map03.Trainyard.Holdout	Trenin çalışmasını bekle
+Narrative_General/Broadcast.Map04.Broadway.Bonfire	Ateşe Yakıt Ver
+Narrative_General/Broadcast.Map04.Broadway.Explosion	Patlamadan Uzak Dur
+Narrative_General/Broadcast.Map04.Broadway.FileUpload1	1. Dosya Yükleniyor
+Narrative_General/Broadcast.Map04.Broadway.FileUpload2	2. Dosya Yükleniyor
+Narrative_General/Broadcast.Map04.Broadway.FileUpload3	3. Dosya Yükleniyor
+Narrative_General/Broadcast.Map04.Broadway.PassCourt	Adliyeden Geç
+Narrative_General/Broadcast.Map04.Broadway.PassMovie	Sinemadan Geç
+Narrative_General/Broadcast.Map04.Broadway.PassSubway	Metrodan Geç
+Narrative_General/Broadcast.Map04.Broadway.SecureFire	İtfaiyeyi Güvenceye Al
+Narrative_General/Broadcast.Map04.Broadway.SecureGrocery	Marketi Güvenceye Al
+Narrative_General/Broadcast.Map04.Broadway.SecureMedical	Kliniği Güvenceye Al
+Narrative_General/Broadcast.Map05.Hospital.Sythetizing	Sentezleme Sürüyor
+Narrative_General/Broadcast.Map05.Hospital.Ventilation	Havalandırma Sürüyor
+Narrative_General/Character.CRC.CRCActual.Full	CRC Komutanı
+Narrative_General/Character.CRC.SamFoster.First	Sam
+Narrative_General/Character.CRC.SamFoster.Full	Sam Foster
+Narrative_General/Character.CRC.SamFoster.Title	Pennsylvania CRC Direktörü
+Narrative_General/Character.CRC.VictoriaPierce.First	Victoria
+Narrative_General/Character.CRC.VictoriaPierce.Full	Victoria Pierce
+Narrative_General/Character.CRC.VictoriaPierce.Title	Operasyon Müdürü
+Narrative_General/EscapeBunker.Description	Sığınağa girerek görevini terk etmiş olacaksın. Karakterin hayatta kalır ama hiçbir ödül alamazsın.
+Narrative_General/EscapeBunker.Title	UYARI - GÖREV TERK EDİLİYOR
+Narrative_General/HelpGuide.Name	Yardım Rehberi
+Narrative_General/HelpGuide.Page1.Description	Sivil Toparlanma Teşkilatı, NPV pandemisinin ilk döneminde topluluklara yardım eden bir federal kurum olarak yola çıktı. Bugün ise istila edilmiş bölgelere gönüllüler göndererek hayati malzemeleri, ekipmanları ve verileri geri getiriyor, hatta sivillerin kurtarılmasına da yardım ediyor. \n\nGeri getirdiğin her şey, medeniyeti ayakta tutmak ve belki bir gün bu pandemiye kesin olarak son vermek için çalışan hayatta kalanlara, kuruluşlara ve bilim insanlarına destek oluyor.
+Narrative_General/HelpGuide.Page1.Title	CRC'YE HOŞ GELDİN
+Narrative_General/HelpGuide.Page2.Description	Zorlu bir çatışmadan sonra kendini iyileştirmek için İlk Yardım Çantası ve Bandaj kullan. \n\nDışarıda, ölülerin arasında hayatta kalabilmen sağlığını korumana ve enfeksiyondan uzak durmana bağlı. Enfekte olursan belirtileri geciktirmek için Hapları kullan. Bulacak kadar şanslıysan Gen Tedavisi seni iyileştirir ve bağışıklık kazandırır.
+Narrative_General/HelpGuide.Page2.Title	ENFEKSİYONDAN KAÇIN
+Narrative_General/HelpGuide.Page3.Description	Dikkatli ilerle, çevrene karşı tetikte ol, sessiz kal ve ölülerden uzak dur. Zombiler fazla yaklaşırsa, enfekte olmadan önce yakın dövüş silahlarıyla yol aç ya da onları tekmeleyip geri it. \n\nAma dayanıklılığını tamamen tüketmemeye dikkat et! Sen yorulursun, onlar yorulmaz.
+Narrative_General/HelpGuide.Page3.Title	SAVAŞINI AKILLICA SEÇ
+Narrative_General/HelpGuide.Page4.Description	Ateşli silahlar son derece etkilidir ama bir kalabalığı üzerine çekecek kadar da gürültülüdür. Onları son çare olarak kullan ve cephaneni yakından takip et.\n\nCephane kıttır ve her silah farklıdır. Bulduğun cephaneyi topla ve diğerleriyle paylaş. \n\nSilah sesleri başladığı anda ölüler üzerine akın eder.
+Narrative_General/HelpGuide.Page4.Title	CEPHANEYİ BOŞA HARCAMA
+Narrative_General/HelpGuide.Page5.Description	Takım çalışması hayati önem taşır, çünkü başarının anahtarı iletişimdir. \n\nDiğer müdahalecilerle konuş. Kaynakları paylaş. Birbirinize göz kulak olun ve hep birlikte sağ çıkın. \n\nSeviye atlama: Malzemeler sayılır ve hayatta kalanlara toplam kredi verilir. Kredi ve yetenek kazanmak, postunu bir gün daha kurtarabilir.
+Narrative_General/HelpGuide.Page5.Title	EKİPLE HAREKET ET
+Narrative_General/HelpGuide.Page6.Description	Sağ dönmeyi başarırsan, ekibinin yol boyunca kazandığı kaynaklardan ve deneyimden sen de yararlanırsın. Yanına bir Kurtarma Feneri alman, acil bir durumda seni kurtarabilmemizi sağlar. Müdahalecin ölürse ilerlemen ve eşyaların da onunla birlikte kaybolur. Kalıcı olarak. \n\nSağ dönmek için ne gerekiyorsa yap. Birlikte hayatta kalamazsan, yalnız ölürsün.
+Narrative_General/HelpGuide.Page6.Title	SAĞ ÇIK
+Narrative_General/Level.Map01.Description	[PH]
+Narrative_General/Level.Map01.Name	Elektrik Santrali
+Narrative_General/Level.Map02.Description	[PH]
+Narrative_General/Level.Map02.Name	Pottsville
+Narrative_General/Level.Map04.Name	Broadway
+Narrative_General/Level.Map05.Name	Hastane
+Narrative_General/MapIntro.Date.Broadway	26 Eylül 2028
+Narrative_General/MapIntro.Date.Bunker	3 Ekim 2028
+Narrative_General/MapIntro.Date.Flooded	19 Eylül 2028
+Narrative_General/MapIntro.Date.Hospital	1 Ekim 2028
+Narrative_General/MapIntro.Date.Lewiston	23 Eylül 2028
+Narrative_General/MapIntro.Date.Lighthouse	18 Eylül 2028
+Narrative_General/MapIntro.Date.NOTLD	17 Eylül 2028
+Narrative_General/MapIntro.Date.Pottsville	21 Eylül 2028
+Narrative_General/MapIntro.Date.PowerPlant	20 Eylül 2028
+Narrative_General/MapIntro.Date.RubyLake	21 Eylül 2028
+Narrative_General/MapIntro.Date.Tutorial	16 Eylül 2028
+Narrative_General/MapIntro.DaySince.Broadway	13. Gün
+Narrative_General/MapIntro.DaySince.Bunker	21. Gün
+Narrative_General/MapIntro.DaySince.Flooded	6. Gün
+Narrative_General/MapIntro.DaySince.Hospital	18. Gün
+Narrative_General/MapIntro.DaySince.Lewiston	10. Gün
+Narrative_General/MapIntro.DaySince.Lighthouse	5. Gün
+Narrative_General/MapIntro.DaySince.NOTLD	4. Gün
+Narrative_General/MapIntro.DaySince.Pottsville	8. Gün
+Narrative_General/MapIntro.DaySince.PowerPlant	7. Gün
+Narrative_General/MapIntro.DaySince.RubyLake	8. Gün
+Narrative_General/MapIntro.DaySince.Tutorial	3. Gün
+Narrative_General/MapIntro.Location.Broadway	Jackson Heights, New York
+Narrative_General/MapIntro.Location.Bunker	Raven Rock, Pennsylvania
+Narrative_General/MapIntro.Location.Flooded	Berks İlçesi, Pennsylvania
+Narrative_General/MapIntro.Location.Hospital	Manhattan, New York
+Narrative_General/MapIntro.Location.Lewiston	Androscoggin İlçesi, Maine
+Narrative_General/MapIntro.Location.Lighthouse	Cape Elizabeth, Maine
+Narrative_General/MapIntro.Location.NOTLD	Butler İlçesi, Pennsylvania
+Narrative_General/MapIntro.Location.Pottsville	Schuylkill İlçesi, Pennsylvania
+Narrative_General/MapIntro.Location.PowerPlant	Berks İlçesi, Pennsylvania
+Narrative_General/MapIntro.Location.RubyLake	Warren İlçesi, New Jersey
+Narrative_General/MapIntro.Location.Tutorial	Nexrad İstasyonu NWCX, Pennsylvania
+Narrative_General/MapIntro.Name.Broadway	BROADWAY
+Narrative_General/MapIntro.Name.Bunker	RAVEN ROCK
+Narrative_General/MapIntro.Name.Flooded	SULAR ALTINDA
+Narrative_General/MapIntro.Name.Hospital	BEAULIEU HASTANESİ
+Narrative_General/MapIntro.Name.Lewiston	LEWISTON
+Narrative_General/MapIntro.Name.Lighthouse	DENİZ FENERİ
+Narrative_General/MapIntro.Name.NOTLD	YAŞAYAN ÖLÜLERİN GECESİ
+Narrative_General/MapIntro.Name.Pottsville	POTTSVILLE
+Narrative_General/MapIntro.Name.PowerPlant	ELEKTRİK SANTRALİ
+Narrative_General/MapIntro.Name.RubyLake	RUBY LAKE
+Narrative_General/MapIntro.Name.Tutorial	CRC EĞİTİM KAMPI
+Narrative_General/MapIntro.Time.Broadway	00:07
+Narrative_General/MapIntro.Time.Bunker	09:40
+Narrative_General/MapIntro.Time.Flooded	07:36
+Narrative_General/MapIntro.Time.Hospital	14:07
+Narrative_General/MapIntro.Time.Lewiston	20:15
+Narrative_General/MapIntro.Time.Lighthouse	07:13
+Narrative_General/MapIntro.Time.NOTLD	23:20
+Narrative_General/MapIntro.Time.Pottsville	05:44
+Narrative_General/MapIntro.Time.PowerPlant	22:31
+Narrative_General/MapIntro.Time.RubyLake	01:26
+Narrative_General/MapIntro.Time.Tutorial	11:32
+Narrative_General/MapSelect.Broadway	Kaçış planın suya düştü. New York'tan çıkmanın bir yolunu bul.
+Narrative_General/MapSelect.Flooded	Ulusal Muhafızların Berks İlçesi'nde hayatta kalanları kurtarmasına yardım et.
+Narrative_General/MapSelect.Hospital	Tedavi geliştirmeye çalışan DSÖ bilim insanları için hasta dosyalarını kurtar.
+Narrative_General/MapSelect.Lewiston	Şehirdeki son hayatta kalanların güvenli bir yere kaçmasına yardım et.
+Narrative_General/MapSelect.Lighthouse	Ulusal Muhafızların Cape Elizabeth'te hayatta kalanları kurtarmasına yardım et.
+Narrative_General/MapSelect.NotLD	Ulusal Muhafızların Butler İlçesi'nde hayatta kalanları kurtarmasına yardım et.
+Narrative_General/MapSelect.Pottsvile	Mahsur kalan hayatta kalanları kurtar ve hayati verileri ele geçir.

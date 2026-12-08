@@ -1,0 +1,140 @@
+UI_General/UI.Customization.Logos.Header	Logo
+UI_General/UI.Customization.Prints.Header	Baskılar
+UI_General/UI.Customization.RequiresDLC	DLC: {0}
+UI_General/UI.Customization.Wardrobe.ApplyClose	Uygula ve Kapat
+UI_General/UI.Customization.Wardrobe.ApplyWardrobe	Kuşan
+UI_General/UI.Customization.Wardrobe.Category.Compass	Pusula
+UI_General/UI.Customization.Wardrobe.Category.Facewear	Yüz Aksesuarı
+UI_General/UI.Customization.Wardrobe.Category.Feet	Ayakkabı
+UI_General/UI.Customization.Wardrobe.Category.Flashlight	El Feneri
+UI_General/UI.Customization.Wardrobe.Category.Gloves	Eldiven
+UI_General/UI.Customization.Wardrobe.Category.Head	Kafa
+UI_General/UI.Customization.Wardrobe.Category.Legs	Bacaklar
+UI_General/UI.Customization.Wardrobe.Category.Torso	Gövde
+UI_General/UI.Customization.Wardrobe.Confirm.PresetEquip	Hazır ayarını kuşanmak mevcut değişiklikleri iptal eder.
+UI_General/UI.Customization.Wardrobe.Confirm.PresetOverride	Mevcut hazır ayarının üzerine yazmak istediğine emin misin?
+UI_General/UI.Customization.Wardrobe.EquipPreset	Hazır Ayarı Kuşan
+UI_General/UI.Customization.Wardrobe.Preview.Color.Title	Renk
+UI_General/UI.Customization.Wardrobe.Preview.Logo.Title	Logo
+UI_General/UI.Customization.Wardrobe.Preview.LogoOpacity.Title	Logo Opaklığı
+UI_General/UI.Customization.Wardrobe.Preview.Pattern.Title	Desen
+UI_General/UI.Customization.Wardrobe.Preview.PatternTint.Title	Desen Tonu
+UI_General/UI.Customization.Wardrobe.Preview.Variant.Title	Varyasyon
+UI_General/UI.Customization.Wardrobe.RandomizeAll	Rastgele Seç
+UI_General/UI.Customization.Wardrobe.RandomizeCategory	{0} Rastgele Seç
+UI_General/UI.Customization.Wardrobe.SavePreset	Hazır Ayarı Kaydet
+UI_General/UI.Customization.Wardrobe.SavePresetAsDefault	Hazır Ayarı Varsayılan Olarak Kaydet
+UI_General/UI.Customization.Wardrobe.StartEditingButton.Title	Kıyafeti Özelleştir
+UI_General/UI.Customization.Wardrobe.UserGuide.Text	Satın alınan kozmetikler hesabının tamamına uygulanır. Ölmek bunları etkilemez.
+UI_General/UI.DangerLevel.Green	Yeşil
+UI_General/UI.DangerLevel.Orange	Turuncu
+UI_General/UI.DangerLevel.Purple	Mor
+UI_General/UI.DangerLevel.Red	Kırmızı
+UI_General/UI.DangerLevel.Yellow	Sarı
+UI_General/UI.DeathExperience.LeftBehind	Geride Kaldı
+UI_General/UI.DeathExperience.Rescued	{SurvivorName} Kurtarıldı
+UI_General/UI.DeathExperience.Tagline.Format	{SurvivorName} şeref listesine eklendi
+UI_General/UI.DeathExperience.YouDied	{SurvivorName} Öldü
+UI_General/UI.Difficulty.XPMultiplier.Account	Hesap XP: {multiplier}
+UI_General/UI.Difficulty.XPMultiplier.Character	Karakter XP: {multiplier}
+UI_General/UI.DifficultyPreferences.AccountXPLabel	Hesap XP
+UI_General/UI.DifficultyPreferences.Change	Değiştir
+UI_General/UI.DifficultyPreferences.CharacterXPLabel	Karakter XP
+UI_General/UI.DifficultyPreferences.Description	Eşleştirme, zorluk tercihlerine öncelik verir. Kısa sürede maç bulunamazsa zorluk fark etmeksizin herhangi bir maça katılırsın.
+UI_General/UI.DifficultyPreferences.List	Tercih Edilen Zorluk:
+UI_General/UI.DifficultyPreferences.NightmareMedalLabel	Kâbus Madalyası
+UI_General/UI.DifficultyPreferences.Title	Zorluk Tercihleri
+UI_General/UI.Display.AdjustGamma	Gamayı Ayarla
+UI_General/UI.Display.Description.Antialiasing	Nesnelerdeki tırtıklı kenarları azaltarak daha yumuşak bir görüntü sağlar.
+UI_General/UI.Display.Description.DisplayMode	Tam ekran, pencere ve tam ekran pencere modları arasında seçim yap.
+UI_General/UI.Display.Description.DLSSMode	NVIDIA Deep Learning Super Sampling için render modunu seçer.
+UI_General/UI.Display.Description.FidelityFX	Daha akıcı performans için AMD teknolojisiyle ek kareler üretir.
+UI_General/UI.Display.Description.FieldOfView	Yatay görüş açısını ayarlar, çevresel görüşü etkiler.
+UI_General/UI.Display.Description.FrameGeneration	Daha akıcı bir görüntü için NVIDIA yapay zekâ teknolojisiyle ek kareler üretir. Yalnızca RTX 40 serisi ve sonrası ekran kartlarında desteklenir. Çoklu kare üretme modları RTX 50 serisi veya sonrası bir ekran kartı gerektirir.
+UI_General/UI.Display.Description.FSR.Mode	Ölçek büyütme yoluyla performansı artırmak için AMD FidelityFX Super Resolution'ı etkinleştirir.
+UI_General/UI.Display.Description.Gamma	Görüntünün parlaklık ve kontrastını kontrol eder, genel görünürlüğü etkiler.
+UI_General/UI.Display.Description.LimitFrameRate	Güç tüketimini ve ısınmayı azaltmak için maksimum kare hızını sınırlar.
+UI_General/UI.Display.Description.MaxFrameRate	Oynanış sırasındaki kare hızı için belirli bir üst sınır belirler.
+UI_General/UI.Display.Description.MaxFrameRateInMenus	Menülerde gezinirken kare hızı için belirli bir üst sınır belirler.
+UI_General/UI.Display.Description.Reflex	Daha tepkisel bir oynanış için giriş gecikmesini en aza indirir.
+UI_General/UI.Display.Description.Resolution	Görüntü netliği için piksel sayısını belirler.
+UI_General/UI.Display.Description.Sharpening	Dokulardaki kontrast ve detayı artırarak görüntü netliğini iyileştirir.
+UI_General/UI.Display.Description.Technique	Karelerin render edilme yöntemini belirler.
+UI_General/UI.Display.Description.TSR.Mode	Daha net görüntüyle kare hızını iyileştirir.
+UI_General/UI.Display.Description.VSync	Ekran yırtılmasını önlemek için kare hızını monitörün yenileme hızıyla eşitler.
+UI_General/UI.Display.Description.XESS.Mode	Daha iyi bir görüntü için görsel kaliteyi artırır.
+UI_General/UI.Display.DisplayHeader	Görüntü
+UI_General/UI.Display.DisplayMode	Görüntü Modu
+UI_General/UI.Display.FieldOfView	Görüş Açısı
+UI_General/UI.Display.FramePacing	Kare Düzenleme
+UI_General/UI.Display.FramePacing.AMD.AntiLag2	AMD Radeon Anti-Lag 2
+UI_General/UI.Display.FramePacing.FFX.FrameGeneration	Fidelity FX Kare Üretimi
+UI_General/UI.Display.FramePacing.FrameGenMode.Auto	Otomatik
+UI_General/UI.Display.FramePacing.FrameGenMode.Disabled	Kapalı
+UI_General/UI.Display.FramePacing.FrameGenMode.Dynamic	Dinamik
+UI_General/UI.Display.FramePacing.FrameGenMode.Enabled2X	2X
+UI_General/UI.Display.FramePacing.FrameGenMode.Enabled3X	3X
+UI_General/UI.Display.FramePacing.FrameGenMode.Enabled4X	4X
+UI_General/UI.Display.FramePacing.FrameGenMode.Enabled5X	5X
+UI_General/UI.Display.FramePacing.FrameGenMode.Enabled6X	6X
+UI_General/UI.Display.FramePacing.LimitFrameRate	Kare Hızını Sınırla
+UI_General/UI.Display.FramePacing.MaxFrameRate	Maksimum Kare Hızı
+UI_General/UI.Display.FramePacing.MaxFrameRateInMenus	Menülerde Maksimum Kare Hızı
+UI_General/UI.Display.FramePacing.Nvidia.FrameGeneration	DLSS Kare Üretimi
+UI_General/UI.Display.FramePacing.Nvidia.Reflex	NVIDIA Reflex Düşük Gecikme
+UI_General/UI.Display.FramePacing.Nvidia.Reflex.Mode.Disabled	Devre Dışı
+UI_General/UI.Display.FramePacing.Nvidia.Reflex.Mode.On	Açık
+UI_General/UI.Display.FramePacing.Nvidia.Reflex.Mode.OnPlusBoost	Açık + Boost
+UI_General/UI.Display.FramePacing.TargetFrameRate	Hedef Kare Hızı
+UI_General/UI.Display.FramePacing.VSync	Dikey Eşitleme
+UI_General/UI.Display.Fullscreen	Tam Ekran
+UI_General/UI.Display.Gamma	Gama
+UI_General/UI.Display.Monitor	Monitör
+UI_General/UI.Display.Resolution	Çözünürlük
+UI_General/UI.Display.Sampling	Örnekleme
+UI_General/UI.Display.SuperSampling.DLSS.Mode	DLSS Modu
+UI_General/UI.Display.SuperSampling.DLSS.Mode.Auto	Otomatik
+UI_General/UI.Display.SuperSampling.DLSS.Mode.Balanced	Dengeli
+UI_General/UI.Display.SuperSampling.DLSS.Mode.DLAA	Yerleşik (DLAA)
+UI_General/UI.Display.SuperSampling.DLSS.Mode.Performance	Performans
+UI_General/UI.Display.SuperSampling.DLSS.Mode.Quality	Kalite
+UI_General/UI.Display.SuperSampling.DLSS.Mode.UltraPerformance	Ultra Performans
+UI_General/UI.Display.SuperSampling.DLSS.Mode.UltraQuality	Ultra Kalite
+UI_General/UI.Display.SuperSampling.FSR.Mode	FSR Modu
+UI_General/UI.Display.SuperSampling.FSR.Mode.Balanced	Dengeli
+UI_General/UI.Display.SuperSampling.FSR.Mode.NativeAntialiasing	Yerleşik Kenar Yumuşatma
+UI_General/UI.Display.SuperSampling.FSR.Mode.Performance	Performans
+UI_General/UI.Display.SuperSampling.FSR.Mode.Quality	Kalite
+UI_General/UI.Display.SuperSampling.FSR.Mode.UltraPerformance	Ultra Performans
+UI_General/UI.Display.SuperSampling.Sharpening	Keskinleştirme
+UI_General/UI.Display.SuperSampling.Technique	Teknik
+UI_General/UI.Display.SuperSampling.Technique.DLSS	NVIDIA DLSS
+UI_General/UI.Display.SuperSampling.Technique.FSR	AMD FSR Ölçek Büyütme
+UI_General/UI.Display.SuperSampling.Technique.TSR	TSR
+UI_General/UI.Display.SuperSampling.Technique.XESS	Intel Xess
+UI_General/UI.Display.SuperSampling.TSR.Antialiasing	Kenar yumuşatma
+UI_General/UI.Display.SuperSampling.TSR.Mode	TSR Modu
+UI_General/UI.Display.SuperSampling.TSR.Mode.Balanced	Dengeli
+UI_General/UI.Display.SuperSampling.TSR.Mode.NativeResolution	Yerleşik Kenar Yumuşatma
+UI_General/UI.Display.SuperSampling.TSR.Mode.Performance	Performans
+UI_General/UI.Display.SuperSampling.TSR.Mode.Quality	Kalite
+UI_General/UI.Display.SuperSampling.TSR.Mode.UltraPerformance	Ultra Performans
+UI_General/UI.Display.SuperSampling.TSR.Mode.UltraQuality	Ultra Kalite
+UI_General/UI.Display.SuperSampling.XESS.Mode	XESS Modu
+UI_General/UI.Display.SuperSampling.XESS.Mode.Balanced	Dengeli
+UI_General/UI.Display.SuperSampling.XESS.Mode.NativeAntiAliasing	Yerleşik Kenar Yumuşatma
+UI_General/UI.Display.SuperSampling.XESS.Mode.Performance	Performans
+UI_General/UI.Display.SuperSampling.XESS.Mode.Quality	Kalite
+UI_General/UI.Display.SuperSampling.XESS.Mode.UltraPerformance	Ultra Performans
+UI_General/UI.Display.SuperSampling.XESS.Mode.UltraQuality	Ultra Kalite
+UI_General/UI.Display.SuperSampling.XESS.Mode.UltraQualityPlus	Ultra Kalite Plus
+UI_General/UI.Display.Windowed	Pencereli
+UI_General/UI.Display.WindowedFullscreen	Pencereli Tam Ekran
+UI_General/UI.EarlyExtraction.Description	Maçı Terk Et
+UI_General/UI.EarlyExtraction.NoCreditsDescription	Erken tahliyede Kredi verilmez
+UI_General/UI.EarlyExtraction.ReducedCreditsEarned	Erken tahliyede daha az Kredi verilir
+UI_General/UI.EndGame.Lobby	Lobi
+UI_General/UI.EndGame.LobbyStartGameHint	Oyunu Lobi'den başlat
+UI_General/UI.EndGame.Quit	Çık
+UI_General/UI.EndofMatch.AccountLevelXP	Kazanılan Toplam Hesap XP
+UI_General/UI.EndofMatch.CharacterXP	Kazanılan Toplam Karakter XP

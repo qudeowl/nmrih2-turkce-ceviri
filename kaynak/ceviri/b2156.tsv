@@ -1,0 +1,145 @@
+UI_General/UI.HomeScreen.JoinServer	Sunucuya Katıl
+UI_General/UI.HowToPlay.Compass	Hedefleri görmek için {Key} tuşuna basarak Pusulayı aç
+UI_General/UI.HowToPlay.Flashlight	El feneri için {Key} tuşuna bas
+UI_General/UI.HowToPlay.Inventory	Envanter için {Key} tuşuna bas
+UI_General/UI.HowToPlay.Map	Harita için {Key} tuşuna bas
+UI_General/UI.HowToPlay.Ping	İşaretlemek için {Key} tuşuna bas
+UI_General/UI.HowToPlay.PushToTalk	Bas-Konuş için {Key} tuşuna bas
+UI_General/UI.HowToPlay.Text.01	No More Room in Hell 2 son derece zorlu olacak şekilde tasarlandı: Hayatta kalmak için elindeki her şeyi ortaya koyman gerekecek.
+UI_General/UI.HowToPlay.Text.02	Her görev Müdahaleci'ni kalıcı ölüm riskine sokar. Zamanla daha güçlü Yetenekler açabilmek için onu hayatta tut.
+UI_General/UI.HowToPlay.Text.03	Dikkatli ol. Yalnız ve savunmasız başlıyorsun.
+UI_General/UI.HowToPlay.Text.04	Pusulanı kullan, müttefiklerini bul ve son hedefe ulaşmak için birlikte çalış.
+UI_General/UI.HowToPlay.Text.05	Yapabildiğin sürece zombilerden kaç ve cephaneni idareli kullan. Ölüler üstüne gelmeye devam edecek. Çoğu zaman çatışmaktan kaçınmak daha iyidir.
+UI_General/UI.HowToPlay.Text.06	Çevreyi olabildiğince kullan.
+UI_General/UI.HowToPlay.Text.07	Arkandaki kapıları kapat ve zaman kazanmak için barikat kullan.
+UI_General/UI.HowToPlay.Text.08	Patlayıcı olarak kullanabileceğin Patlayıcı Varil ve Bidonlara dikkat et.
+UI_General/UI.HowToPlay.Text.09	Zombilerin sana ulaşamayacağı yüksek sandık veya konteyner gibi güvenli alanlardan yararlanıp iyileş ya da envanterini yeniden düzenle.
+UI_General/UI.HowToPlay.Text.10	Ekipmanı stratejik biçimde topla.
+UI_General/UI.HowToPlay.Text.11	Envanterini dikkatli yönet. Her şeyi yanında taşıyamayacaksın.
+UI_General/UI.HowToPlay.Text.12	Malzeme eşyaları envanterde yer kaplamaz, karakter XP'si kazandırır ve yeni Yetenekler açmana yardımcı olur.
+UI_General/UI.HowToPlay.Text.13	Birlikte çalışın... ve ziyafetlerinden hâlâ kan içinde olan taze zombilere dikkat edin, onlar öyle kolay ölmüyor!
+UI_General/UI.HowToPlay.Title	Nasıl oynanır
+UI_General/UI.HUD.AbandonAvailable	Erken Tahliye Mümkün
+UI_General/UI.HUD.Abandoning	Terk Ediliyor
+UI_General/UI.HUD.ExtractionArrival	Tahliye Varışı
+UI_General/UI.HUD.ExtractionTimer	Tahliye
+UI_General/UI.HUD.MatchReadyToStart	Maç Hazır
+UI_General/UI.HUD.MatchWaitingToStart	Oyuncular Bekleniyor
+UI_General/UI.HUD.PrepareForRespawn	Yeniden Doğmaya Hazırlan
+UI_General/UI.HUD.ReinforcementsIncoming	Takviye Geliyor
+UI_General/UI.HUD.RespawnDisabled.AlertMessage	Yeniden Doğma Devre Dışı
+UI_General/UI.HUD.RespawnPending	Takım arkadaşların bir ana hedefi tamamladığında yeniden doğacaksın
+UI_General/UI.HUD.RespawnPending.Interval	Kısa bir gecikmenin ardından yeniden doğacaksın
+UI_General/UI.HUD.RespawnPending.NextRespawnTime	{Minutes}d {Seconds}sn içinde yeniden doğuyorsun
+UI_General/UI.InGameMenu.ConfirmRejoinGame	Oyuna Yeniden Katıl
+UI_General/UI.InGameMenu.Credits	Kredi
+UI_General/UI.InGameMenu.CreditsEarned	Kazanılan Kredi
+UI_General/UI.InGameMenu.Feedback	Rapor ve Geri Bildirim
+UI_General/UI.InGameMenu.Options	Seçenekler
+UI_General/UI.InGameMenu.QuitToDesktop	Masaüstüne çıkılsın mı? Tahliye olmadan ayrılırsan karakterini kaybedersin.
+UI_General/UI.InGameMenu.QuitToMainMenu	Ana Menüye dönülsün mü? Tahliye olmadan ayrılırsan karakterini kaybedersin.
+UI_General/UI.InGameMenu.RespawnPending.QuitToConsole	Oyundan çıkılsın mı? Yeniden doğmayı bekliyorsun.
+UI_General/UI.InGameMenu.RespawnPending.QuitToDesktop	Masaüstüne çıkılsın mı? Yeniden doğmayı bekliyorsun.
+UI_General/UI.InGameMenu.RespawnPending.QuitToMainMenu	Ana Menüye dönülsün mü? Yeniden doğmayı bekliyorsun.
+UI_General/UI.InGameMenu.ReturnToGame	Oyuna Dön
+UI_General/UI.InGameMenu.Unstuck	Sıkışmayı Çöz
+UI_General/UI.Interaction.Format.Ammo	x{AmmoCount}
+UI_General/UI.Interaction.Format.AmmoPerkDelta.Negative	(-{AmmoCount})
+UI_General/UI.Interaction.Format.AmmoPerkDelta.Positive	(+{AmmoCount})
+UI_General/UI.Interaction.Format.UseInHandItem	{Item.Name} Kullan
+UI_General/UI.Interface.CloseInventoryOnEquip	Kuşanınca Envanteri Kapat
+UI_General/UI.Interface.Description.AmmoUI	Ekrandaki cephane sayacının görünürlüğünü açar/kapatır.
+UI_General/UI.Interface.Description.ChatUI	Kullanımdayken sohbet arayüzünü gösterir.
+UI_General/UI.Interface.Description.CloseOnEquip	Bir eşya kuşanıldığında envanteri otomatik olarak kapatır.
+UI_General/UI.Interface.Description.Language	Görüntü dilini seç.
+UI_General/UI.Interface.Description.MaintainMovement	Kumandayla envantere erişirken hareket etmeye izin verir.
+UI_General/UI.Interface.Description.NarratorUI	Anlatıcı metinlerinin veya uyarılarının görünürlüğünü açar/kapatır.
+UI_General/UI.Interface.Description.PlayerNames	Karakterlerin üzerindeki oyuncu isimlerinin görünürlüğünü açar/kapatır.
+UI_General/UI.Interface.General.ShowAmmoUI	Cephane Arayüzünü Göster
+UI_General/UI.Interface.General.ShowPlayerNames	Oyuncu İsimleri
+UI_General/UI.Interface.Header	Arayüz
+UI_General/UI.Interface.Language	Dil
+UI_General/UI.Interface.MaintainMovementOnEnteringInventoryWithController	Kumandayla Envantere Girerken Hareketi Sürdür
+UI_General/UI.Interface.ShowChatUI	Sohbeti Göster
+UI_General/UI.Interface.ShowNarratorUI	Anlatıcı Arayüzünü Göster
+UI_General/UI.Inventory.CriticalSupplies.Title	Kritik Malzemeler
+UI_General/UI.Inventory.Flashlight.CantDrop	Bırakılamaz
+UI_General/UI.Inventory.Hotkeys	Bir sayı tuşuna basarak eşyaya kısayol ata
+UI_General/UI.Inventory.HotkeysConsole	Eşyaları hızlıca değiştirmek için <ActionIcon>IA_NextInventoryItem</> kullan
+UI_General/UI.Inventory.ItemReward	Kredi ödülü
+UI_General/UI.Inventory.MatchXP.AccountLevel	Mevcut Hesap Seviyesi: {accountlevel}
+UI_General/UI.Inventory.MatchXP.Title	Maç XP
+UI_General/UI.Inventory.MatchXP.XPGained	XP {matchXP}
+UI_General/UI.Inventory.MatchXP.XPLabel	XP
+UI_General/UI.Inventory.Overlay.AutoSortOn	Otomatik Sıralama Açık
+UI_General/UI.Inventory.RescueBeacon.Active.Description	Müdahalecin ölümden kurtarılacak ama teçhizatını kaybedeceksin.
+UI_General/UI.Inventory.RescueBeacon.Active.Title	Aktif
+UI_General/UI.Inventory.RescueBeacon.NotActive.Description	Öldüğünde müdahalecini kaybetmemek için teçhizatına bir Kurtarma Feneri kuşan.
+UI_General/UI.Inventory.RescueBeacon.NotActive.Title	Aktif Değil
+UI_General/UI.Inventory.Sections.Light&Key	Işık ve Pasif Eşyalar
+UI_General/UI.Inventory.Sections.Pack	Sırt Çantası
+UI_General/UI.Inventory.Sections.Quick	Hızlı Yuvalar
+UI_General/UI.Inventory.Supplies.PlayerContribution	Katkın: {playersupplies}
+UI_General/UI.Inventory.Supplies.PlayerContributionLabel	Katkın:
+UI_General/UI.Inventory.Supplies.Title	Takım Malzemeleri
+UI_General/UI.Inventory.SwitchLightSource	Değiştir
+UI_General/UI.Inventory.Tooltips.NoAmmo	Cephane yok
+UI_General/UI.Inventory.Tooltips.NoEnergy	Enerji yok
+UI_General/UI.Inventory.Tooltips.Uses	Kullanım
+UI_General/UI.Inventory.Weight.General	{CarryWeight}/{CapacityWeight} kg
+UI_General/UI.Inventory.Weight.WeightKg	{Weight} kg
+UI_General/UI.Level.AccountXP.Title	Hesap Deneyimi
+UI_General/UI.Level.AccountXP.Tooltip	Hedefleri tamamlayarak Hesap XP'si, Malzeme toplayarak Kredi, Görevleri tamamlayarak Liyakat kazanırsın.
+UI_General/UI.Level.CharacterXP.Tooltip	Malzemelerle güvenle tahliye olarak Karakter XP'si kazanırsın.
+UI_General/UI.Level.Formatted	Sv. {Level}
+UI_General/UI.Level.Short	Sv.
+UI_General/UI.Level.XPGained	Kazanılan Toplam XP
+UI_General/UI.LoadingScreenHints.01	Zombiler sese duyarlıdır: Yürümek, koşmak, araba alarmları ve silah sesleri onları kendine çeker!
+UI_General/UI.LoadingScreenHints.04	Su ölümcüldür. Yüzmeye kalkışma!
+UI_General/UI.LoadingScreenHints.05	Barikatları tekmeleyerek veya iterek hızlıca yık.
+UI_General/UI.LoadingScreenHints.06	Dayanıklılığın azaldığında zombiler seni daha kolay yakalar.
+UI_General/UI.LoadingScreenHints.07	Zombi darbeleri enfeksiyona yol açabilir. Dikkatli ol ve onları uzakta tut.
+UI_General/UI.LoadingScreenHints.08	Yaralıyken virüsü kapma ihtimalin artar. Yaralarını sar!
+UI_General/UI.LoadingScreenHints.09	Haplar enfeksiyonu bir süre geciktirebilir, gen tedavisi ise iyileştirir. Dolu bir silah ise son çaren olabilir.
+UI_General/UI.LoadingScreenHints.10	Silahında her zaman tek bir mermi bulundur. Hızlı bir kaçış, onlardan biri olmaktan iyidir.
+UI_General/UI.LoadingScreenHints.11	Enfekte olduysan gen tedavisi hayatını kurtarabilir... Ya da bir başkasının hayatını.
+UI_General/UI.LoadingScreenHints.12	Dar bir geçitte yakın dövüş silahı ateşli silahtan daha iyi olabilir, yeter ki kendini yorma.
+UI_General/UI.LoadingScreenHints.13	Bir maça getirmek için eşyaları Teçhizat'a kuşan. Ölürsen onları kaybedersin.
+UI_General/UI.LoadingScreenHints.14	Teçhizatlar karaktere özeldir ve eşyalar müdahaleciler arasında paylaşılamaz.
+UI_General/UI.LoadingScreenHints.15	Toplanan malzemeler tüm oyuncular tahliye olduğunda hesaba katılır. Daha iyi ödüller için diğer müdahalecilere yardım et!
+UI_General/UI.LoadingScreenHints.16	Sivil Toparlanma Teşkilatı, Eylül 2027'de Sağlık ve İnsani Hizmetler Bakanlığı bünyesinde kuruldu.
+UI_General/UI.LoadingScreenHints.17	CRC Müdahaleci Programı, kritik alanlardaki personel açığını kapatmak için özel becerilere sahip gönüllülerden yararlandı.
+UI_General/UI.LoadingScreenHints.18	Sivil Toparlanma Teşkilatı, Soğuk Savaş dönemi sivil savunma ağları örnek alınarak kuruldu.
+UI_General/UI.LoadingScreenHints.19	CRC en alt basamaktaki kurumdur ve süregelen krize karşı verilen daha geniş hükûmet ve küresel müdahalenin kayda değer bir parçası değildir.
+UI_General/UI.LoadingScreenHints.20	Nörotropik Pleistosen Virüsü, İsveç'in Abisko yakınlarındaki bir arkeolojik kazıda donmuş ve enfekte bir Neandertal cesedinin çıkarılmasının ardından serbest kaldı.
+UI_General/UI.LoadingScreenHints.21	NPV ilk olarak, çıktığı Neandertal cesedinin adıyla "Kulon" diye biliniyordu. Ulusal Hastalık Kontrol Enstitüleri ona 732-ZH laboratuvar kodunu verdi.
+UI_General/UI.LoadingScreenHints.22	Pandeminin kaynağı olan "Kulon" adlı Neandertal cesedi, "The Abisko Hunt" adlı gezici serginin bir parçasıydı. Sergide kusursuz durumda bir yünlü mamut cesedi de yer alıyordu.
+UI_General/UI.LoadingScreenHints.23	Virüsün "Lambda" varyantı insan vücuduna uyum sağladı. Sağlıklı bir yetişkini öldürüp cesedini dakikalar içinde canlandırabilir.
+UI_General/UI.LoadingScreenHints.24	NPV, beyinde hızlı iltihaplanmaya yol açan ve sinir sistemini harap eden acımasız bir virüstür. Halüsinasyona neden olduğu söylenir ama bu konu araştırılmamıştır.
+UI_General/UI.LoadingScreenHints.25	Victoria Pierce daha önce ABD Ordusu Yedek Kuvvetleri'nde 25B olarak görev yaptı. Aldığı eğitim onu soğuk gösterse de aynı anda birden fazla ekibi yönetme becerisi kazandırıyor.
+UI_General/UI.LoadingScreenHints.26	Ölüler ayağa kalkmaya başlamadan önce dünya nihayet pandemiyi atlatmaya başlıyor gibiydi. Vakalar düşüyor, hayat yavaş yavaş normale dönüyordu.
+UI_General/UI.LoadingScreenHints.27	NIDC ve DSÖ pandemiyle mücadele için yoğun biçimde çalışıyordu. Antiviral haplardan yenilikçi gen tedavilerine kadar geniş bir tedavi yelpazesi üzerinde uğraşıyorlardı.
+UI_General/UI.LoadingScreenHints.28	NATO pandeminin küresel tehdidini erkenden fark etti. Katı karantinası ve göreli yalıtılmışlığı sayesinde ana operasyonlarını İzlanda'nın Keflavik kentine taşıdı.
+UI_General/UI.LoadingScreenHints.29	13 Eylül 2028: Dünyayı iki yıldır kasıp kavuran NPV pandemisi, bir gecede yaşanan küresel katliamla son biçimine ulaştı. Gün çarşambaydı.
+UI_General/UI.LoadingScreenHints.30	Koşucular, adrenalin dolu, yeni canlanmış cesetlerdir. Seni koşarak geçerler!
+UI_General/UI.LoadingScreenHints.31	Evet, düşersen canın yanar.
+UI_General/UI.LoadingScreenHints.32	Yürüyenler en yaygın zombi türüdür. Büyük gruplar hâlinde ortaya çıkarlar. Seni köşeye sıkıştırmalarına izin verme!
+UI_General/UI.LoadingScreenHints.33	Sendeleyenler yavaş hareket eder ama keskin çığlıkları daha çok ölüyü kendine çeker!
+UI_General/UI.LoadingScreenHints.34	Üstün Zombiler, yakın zamanda bir kurbanı yiyip bitirmiş ölülerdir. Ölümcüldürler ve Canları daha yüksektir.
+UI_General/UI.Loadout.CharacterWarning	Satın alınan ve kuşanılan Teçhizat eşyaları yalnızca mevcut Müdahaleci içindir ve Müdahaleci öldüğünde kaybolur.
+UI_General/UI.Loadout.Equipped	Kuşanılı
+UI_General/UI.Loadout.Owned	Sahip Olunan
+UI_General/UI.Loadout.PreRequitieData	Gereksinimler
+UI_General/UI.MainMenu.LastMatchResult.Defeat	Görev Başarısız!
+UI_General/UI.MainMenu.LastMatchResult.Victory	Görev Başarılı!
+UI_General/UI.MainMenu.Marketing.Discord	Discord
+UI_General/UI.MainMenu.Marketing.Steam	Steam Topluluk Merkezi
+UI_General/UI.MainMenu.OpenTutorial	Atış Poligonu
+UI_General/UI.MainMenu.OpenTutorial.DisabledTooltip.InParty	Bir partideyken eğitim modları kullanılamaz.
+UI_General/UI.MainMenu.OpenTutorial.DisabledTooltip.Matchmaking	Eşleştirme sırasında eğitim modları kullanılamaz.
+UI_General/UI.MainMenu.OpenTutorial.DisabledTooltip.ShaderCompilation	İlk gölgelendirici derlemesi sürerken eğitim modları kullanılamaz.
+UI_General/UI.MainMenu.OpenTutorial.Guided	Öğretici
+UI_General/UI.MainMenu.OpenTutorialDescription	Kendi hızında keşfet
+UI_General/UI.MainMenu.OpenTutorialDescription.Guided	Oynanışın temellerini öğren
+UI_General/UI.MainMenu.QuitToDesktop	Masaüstüne çıkılsın mı?
+UI_General/UI.MainMenu.Toast.AcquiredDLC	Yeni kozmetik eşyalar mevcut!

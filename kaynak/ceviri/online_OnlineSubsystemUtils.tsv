@@ -1,0 +1,17 @@
+EPartyReservationResult/Accepted	Kabul edildi
+EPartyReservationResult/InvalidReservation	Hatalı yer ayırma isteği
+EPartyReservationResult/DuplicateReservation	Yinelenen yer ayırma algılandı
+EPartyReservationResult/FullGame	Oyun dolu
+EPartyReservationResult/ReservationNotFound	Yer ayırma bulunamadı
+EPartyReservationResult/NoResponse	Yanıt yok
+EPartyReservationResult/DeniedResponse	Bağlantı kabul edilmiyor
+EPartyReservationResult/ContainsExistingPlayers	Ekip üyeleri zaten oturumda
+EPartyReservationResult/BannedResponse	Oyuncu yasaklı
+EPartyReservationResult/GeneralError	Bilinmeyen hata
+NetworkErrors/GenericBeaconConnectionFailed	Beacon bağlantısı başarısız.
+NetworkErrors/BeaconSpawnFailureError	Katılma başarısız, beacon oluşturulamadı.
+NetworkErrors/BeaconSpawnClientWorldPackageNameError	Katılma başarısız, ClientWorldPackageName zaten mevcut.
+NetworkErrors/BeaconSpawnExistingActorError	Katılma başarısız, beacon aktörü zaten mevcut.
+NetworkErrors/BeaconSpawnNetGUIDAckError2	Katılma başarısız, NetGUIDAck konumunda aktör yok.
+NetworkErrors/BeaconSpawnNetGUIDAckError1	Katılma başarısız, NetGUIDAck konumunda sunucu nesnesi yok.
+NetworkErrors/BeaconSpawnUnexpectedError	Katılma başarısız, beklenmeyen kontrol mesajı.

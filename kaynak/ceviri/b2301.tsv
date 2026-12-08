@@ -1,0 +1,149 @@
+UI_General/UI.MainMenu.Toast.CharacterAvailable	{CharacterName} görevinden döndü!
+UI_General/UI.MainMenu.Toast.CharacterKilled	{CharacterName} görevde hayatını kaybetti!
+UI_General/UI.MainMenu.Training	Eğitim
+UI_General/UI.Map.MapClose	Haritayı kapatmak için
+UI_General/UI.Map.MapOpen	Haritayı açmak için
+UI_General/UI.MatchReconnect.Popup.Body	Son maçınla bağlantı koptu. Yeniden bağlanmak ister misin?
+UI_General/UI.MatchReconnect.Popup.Confirm	Yeniden Bağlan
+UI_General/UI.MatchReconnect.Popup.Title	Maça Yeniden Bağlanma
+UI_General/UI.Menu.BackButton	MenuConsole
+UI_General/UI.Menu.ShaderPrecompile.Label	Gölgelendiriciler derleniyor...
+UI_General/UI.ModerationPopup.AcknowledgementButton	Anladım
+UI_General/UI.ModerationPopup.BanDescription	Yasaklandın.
+UI_General/UI.ModerationPopup.BanTitle	Yasak
+UI_General/UI.ModerationPopup.Duration.Format	Bu karar {duration} boyunca geçerlidir
+UI_General/UI.ModerationPopup.MuteDescription	Susturuldun.
+UI_General/UI.ModerationPopup.MuteTitle	Susturma
+UI_General/UI.ModerationPopup.ReasonTitle	Sebep:
+UI_General/UI.ModerationPopup.WarningDescription	Bu, yasaklanacağın veya susturulacağın konusunda bir uyarıdır.
+UI_General/UI.ModerationPopup.WarningTitle	Uyarı
+UI_General/UI.Nameplate.Default	Müdahaleci
+UI_General/UI.Nameplate.DefaultShort	MÜ
+UI_General/UI.Narrator.CompassPrompt	Pusula
+UI_General/UI.Narrator.Title	İletişim
+UI_General/UI.Navigation.NextTab	Sonraki Sekme
+UI_General/UI.Navigation.PreviousTab	Önceki Sekme
+UI_General/UI.NewHowToPlay.SubTitle	Son Derece Zorlu
+UI_General/UI.NewHowToPlay.SubTitle.01	Malzeme Topla
+UI_General/UI.NewHowToPlay.SubTitle.02	Diğerlerini Bul
+UI_General/UI.NewHowToPlay.SubTitle.03	Cehennemde Hayatta Kal
+UI_General/UI.NewHowToPlay.Text.01	Unutma: Ölürsen Müdahaleci'ni kaybedersin
+UI_General/UI.NewHowToPlay.Text.02	Saklan, idareli kullan ve bir gün daha yaşa!
+UI_General/UI.NewHowToPlay.Title	Uyarı!
+UI_General/UI.Notification.ItemBreak.Format	{0} x{1} kırıldı
+UI_General/UI.Notification.POICompleted.Format	{0} - Tamamlandı
+UI_General/UI.Notification.Revived.Format	{0} seni ayağa kaldırdı
+UI_General/UI.Objective.Generator	Jeneratör
+UI_General/UI.ObjectiveLog.AreaComplete	Tamamlandı
+UI_General/UI.ObjectiveLog.MainObjectives	Ana Hedefler
+UI_General/UI.ObjectiveLog.MainObjectivesCompleted	Ana Hedefler Tamamlandı
+UI_General/UI.Options.Accessibility	Erişilebilirlik
+UI_General/UI.Options.Audio	Ses
+UI_General/UI.Options.ColorBlind	Renk Körlüğü
+UI_General/UI.Options.ColorBlindDescription	Renk körlüğü ayarını sana uygun olacak şekilde değiştir
+UI_General/UI.Options.ConfirmDisplayOptions	Bu görüntü ayarlarını korumak istiyor musun?
+UI_General/UI.Options.ConfirmQuit	Görevi bırakmak istediğine emin misin?
+UI_General/UI.Options.ConfirmRevertDefaults	Tüm ayarlar varsayılan değerlerine dönecek. Devam edilsin mi?
+UI_General/UI.Options.ConfirmUnsavedChanges	Kaydedilmemiş değişikliklerin var. Uygulamak mı yoksa iptal etmek mi istersin?
+UI_General/UI.Options.Controls	Kontroller
+UI_General/UI.Options.Crosshair01	Nokta
+UI_General/UI.Options.Crosshair02	Artı
+UI_General/UI.Options.Crosshair03	T
+UI_General/UI.Options.Crosshair04	Üçgen
+UI_General/UI.Options.Crosshair05	Daire
+UI_General/UI.Options.CrosshairLength	Nişangâh Uzunluğu
+UI_General/UI.Options.CrosshairLengthDescription	Nişangâh şeklinin uzunluğunu tercihine göre değiştir
+UI_General/UI.Options.CrosshairShape	Nişangâh Şekli
+UI_General/UI.Options.CrosshairShapeDescription	Nişangâh şeklini tercihine göre değiştir
+UI_General/UI.Options.CrosshairThickness	Nişangâh Kalınlığı
+UI_General/UI.Options.CrosshairThicknessDescription	Nişangâh şeklinin kalınlığını tercihine göre değiştir
+UI_General/UI.Options.Display	Görüntü
+UI_General/UI.Options.Gameplay	Oynanış
+UI_General/UI.Options.General	Genel
+UI_General/UI.Options.Graphics	Grafikler
+UI_General/UI.Options.Input	Giriş
+UI_General/UI.Options.Interface	Arayüz
+UI_General/UI.Options.InventoryTitle	Envanter
+UI_General/UI.Options.LargeText	Büyük Metin
+UI_General/UI.Options.Licenses	Lisanslar
+UI_General/UI.Options.MediumText	Orta Metin
+UI_General/UI.Options.PrivateLobby.Difficulty	Zorluk
+UI_General/UI.Options.PrivateLobby.Difficulty.Auto	Otomatik Seç
+UI_General/UI.Options.PrivateLobby.Difficulty.Tooltip	Bu maçta kullanılacak zorluğu seç.
+UI_General/UI.Options.PrivateLobby.DynamicGroupsAtStart	Maç Başlangıcında Dinamik Gruplaşma
+UI_General/UI.Options.PrivateLobby.DynamicGroupsAtStart.Tooltip	Seçilirse ekip, maça baştan dinamik grup hâlinde başlar.
+UI_General/UI.Options.PrivateLobby.Map.Tooltip	Bu maçta oynanacak haritayı seç.
+UI_General/UI.Options.PrivateLobby.UIMode	Arayüz Modu
+UI_General/UI.Options.PrivateLobby.UIMode.Normal	Normal
+UI_General/UI.Options.PrivateLobby.UIMode.Tooltip	Bu maçta kullanılacak arayüz ayarları.
+UI_General/UI.Options.QuickSlot.Description	O Hızlı Yuvaya atanmış envanter yuvasını kuşanır ya da envanter yuvasını o hızlı yuvaya atar.
+UI_General/UI.Options.QuickSlot1	Hızlı Yuva 1
+UI_General/UI.Options.QuickSlot2	Hızlı Yuva 2
+UI_General/UI.Options.QuickSlot3	Hızlı Yuva 3
+UI_General/UI.Options.QuickSlot4	Hızlı Yuva 4
+UI_General/UI.Options.QuickSlot5	Hızlı Yuva 5
+UI_General/UI.Options.QuickSlot6	Hızlı Yuva 6
+UI_General/UI.Options.QuickSlot7	Hızlı Yuva 7
+UI_General/UI.Options.QuickSlot8	Hızlı Yuva 8
+UI_General/UI.Options.QuickSlot9	Hızlı Yuva 9
+UI_General/UI.Options.QuickSlotPreference.Any	Herhangi Biri
+UI_General/UI.Options.QuickSlotPreference.Custom	Özel
+UI_General/UI.Options.QuickSlotPreference.None	Hiçbiri
+UI_General/UI.Options.QuickSlotPreference.Previous	Önceki
+UI_General/UI.Options.QuickSlotPreferences	Hızlı Yuva Tercihleri
+UI_General/UI.Options.QuickSlotPreferenceType.Any	Herhangi Biri
+UI_General/UI.Options.QuickSlotPreferenceType.Deployable	Yerleştirilebilir
+UI_General/UI.Options.QuickSlotPreferenceType.Firearm	Ateşli Silah
+UI_General/UI.Options.QuickSlotPreferenceType.Medical	Tıbbi
+UI_General/UI.Options.QuickSlotPreferenceType.Melee	Yakın Dövüş
+UI_General/UI.Options.QuickSlotPreferenceType.Melee1H	Tek Elli Yakın Dövüş
+UI_General/UI.Options.QuickSlotPreferenceType.Melee2H	Çift Elli Yakın Dövüş
+UI_General/UI.Options.QuickSlotPreferenceType.None	Hiçbiri
+UI_General/UI.Options.QuickSlotPreferenceType.Throwable	Fırlatılabilir
+UI_General/UI.Options.QuickSlotPreferenceType.Utility	Yardımcı
+UI_General/UI.Options.QuitToDesktop	Masaüstüne Çık
+UI_General/UI.Options.QuitToMainMenu	Ana Menüye Dön
+UI_General/UI.Options.Reset	Sıfırla
+UI_General/UI.Options.SmallText	Küçük Metin
+UI_General/UI.Options.TextSize	Metin Boyutu
+UI_General/UI.Options.TextSizeDescription	Metnin bulunduğun mesafeden okunabilir olması için boyutunu ayarla
+UI_General/UI.Options.Title	Seçenekler
+UI_General/UI.Options.UISize	Arayüz Boyutu
+UI_General/UI.Options.UISizeDescription	Arayüz boyutunu tercihine göre ayarla
+UI_General/UI.Popup.NewCharacterUnlocked.Title	Yeni Karakter Açıldı
+UI_General/UI.Popup.RescueBeaconUsed.Body	{CharacterName} için kurtarma feneri etkinleştirildi. Kurtarıldı ama teçhizatı kayboldu.
+UI_General/UI.Popup.RescueBeaconUsed.Title	Kurtarma Feneri Etkinleştirildi
+UI_General/UI.Popups.System.Message.Title	Gelen Mesaj
+UI_General/UI.Popups.System.TimeoutFormat	{0} içinde iptal ediliyor
+UI_General/UI.PopupTitle.System.Alert	Sistem Uyarısı
+UI_General/UI.Requirement.AccountLevel	Hesap Seviyesi
+UI_General/UI.Requirement.CharacterLevel	Karakter Seviyesi
+UI_General/UI.Requirement.NightmareLevel	Kâbus Seviyesi
+UI_General/UI.Respawning.Reinforce	Takviye Çağır
+UI_General/UI.Respawning.Reinforcements	Takviye
+UI_General/UI.Roadmap.0.2.4.CaliberAmmo	Kalibre Tabanlı Cephane
+UI_General/UI.Roadmap.0.2.4.DifficultyRebalancing	Zorluk Yeniden Dengeleme
+UI_General/UI.Roadmap.0.2.4.FirefighterZombie	İtfaiyeci Zombi
+UI_General/UI.Roadmap.0.2.4.NewSkills	3 Yeni Yetenek
+UI_General/UI.Roadmap.0.4.1.GruberMini	Gruber Mini Ranch
+UI_General/UI.Roadmap.0.4.1.Performance	Performans İyileştirmeleri
+UI_General/UI.Roadmap.0.4.1.Quality	Kalite Odaklı Güncelleme
+UI_General/UI.Roadmap.0.4.1.RochesterX12	Rochester X12 Super
+UI_General/UI.Roadmap.0.4.1.Skills	Birçok Yeni Yetenek
+UI_General/UI.Roadmap.0.4.1.Stability	Hata Düzeltme ve Kararlılık Odağı
+UI_General/UI.Roadmap.0.5.0.ComingSoon	discord.gg/nmrih adresini takipte kal
+UI_General/UI.Roadmap.Box01.01	Maddeler değişebilir veya iptal edilebilir
+UI_General/UI.Roadmap.Box01.02	Yeni Müdahaleci Yeniden Doğuşu
+UI_General/UI.Roadmap.Box01.03	Enfeksiyon Sistemi ve Kendini Feda Etme
+UI_General/UI.Roadmap.Box01.04	Yeni Silahlar
+UI_General/UI.Roadmap.Box01.05	Yeni Zombi Temaları (İnşaat İşçisi Zombi ve Çevik Kuvvet)
+UI_General/UI.Roadmap.Box01.06	Performans İyileştirmeleri
+UI_General/UI.Roadmap.Box01.07	Kararlılık İyileştirmeleri ve Hata Düzeltmeleri
+UI_General/UI.Roadmap.Box01.08	Zorluk İyileştirmeleri ve Dengeleme
+UI_General/UI.Roadmap.Box01.09	UX ve Arayüz İyileştirmeleri
+UI_General/UI.Roadmap.Box01.10	Takipte kal!
+UI_General/UI.Roadmap.Box02.01	Maddeler geliştirmeye alınabilir veya alınmayabilir
+UI_General/UI.Roadmap.Box02.02	Yeni Harita: Pottsville
+UI_General/UI.Roadmap.Box02.03	Silah aparatları
+UI_General/UI.Roadmap.Box02.05	Kâbus modu
+UI_General/UI.Roadmap.Box02.06	İkinci Oyun Modu

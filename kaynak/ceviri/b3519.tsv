@@ -1,0 +1,121 @@
+Voice_Callouts/VO.Ping.BarricadeBoards	Barikat için tahtalar.
+Voice_Callouts/VO.Ping.Callout	Kimse var mı?
+Voice_Callouts/VO.Ping.Cancel	Boş ver.
+Voice_Callouts/VO.Ping.Danger	Dikkat et!
+Voice_Callouts/VO.Ping.Defend	Burayı savunun!
+Voice_Callouts/VO.Ping.Deployable.AmmoCrate	Yerleştirilebilir cephane sandığı!
+Voice_Callouts/VO.Ping.Deployable.Generic	Orada yerleştirilebilir bir eşya var.
+Voice_Callouts/VO.Ping.Deployable.IED	Burada bir EYP var.
+Voice_Callouts/VO.Ping.Deployable.MedBox	Yerleştirilebilir tıbbi sandık!
+Voice_Callouts/VO.Ping.Deployable.MineDirectional	Yönlü mayın var.
+Voice_Callouts/VO.Ping.Firearm.Generic	Orada ateşli silah var.
+Voice_Callouts/VO.Ping.Firearm.Handgun	Tabanca var.
+Voice_Callouts/VO.Ping.Firearm.Revolver	Orada revolver var.
+Voice_Callouts/VO.Ping.Firearm.Rifle	Tüfek var.
+Voice_Callouts/VO.Ping.Firearm.Shotgun	Burada pompalı var.
+Voice_Callouts/VO.Ping.HealingNeeded	Tıbbi yardıma ihtiyacım var!
+Voice_Callouts/VO.Ping.Help	Yardıma ihtiyacım var!
+Voice_Callouts/VO.Ping.Item.Adrenaline	Adrenalin takviyesi!
+Voice_Callouts/VO.Ping.Item.Battery	El feneri pilleri.
+Voice_Callouts/VO.Ping.Item.BodyArmor	Çelik yelek!
+Voice_Callouts/VO.Ping.Item.Generic	Orada işe yarar bir eşya var.
+Voice_Callouts/VO.Ping.Item.Glowstick	Burada fosforlu çubuklar var.
+Voice_Callouts/VO.Ping.Item.Nailer	Çivi tabancası!
+Voice_Callouts/VO.Ping.Item.Radio	Yerleştirilebilir telsiz!
+Voice_Callouts/VO.Ping.Item.RangerBoots	Ranger botları!
+Voice_Callouts/VO.Ping.Item.ReviveSyringe	Canlandırma şırıngası!
+Voice_Callouts/VO.Ping.LookHere	Şuna bak.
+Voice_Callouts/VO.Ping.Medical.Bandages	Bandaj!
+Voice_Callouts/VO.Ping.Medical.Generic	Burada tıbbi eşya var.
+Voice_Callouts/VO.Ping.Medical.Medkit	Burada ilk yardım çantası var!
+Voice_Callouts/VO.Ping.Medical.Pills	Antiviral haplar var!
+Voice_Callouts/VO.Ping.Melee.BaseballBat	Beyzbol sopası buldum.
+Voice_Callouts/VO.Ping.Melee.Chainsaw	Motorlu testere var!
+Voice_Callouts/VO.Ping.Melee.Crowbar	Levye var.
+Voice_Callouts/VO.Ping.Melee.FireAxe	Tam şurada yangın baltası var.
+Voice_Callouts/VO.Ping.Melee.Generic	Burada yakın dövüş silahı var.
+Voice_Callouts/VO.Ping.Melee.Hatchet	El baltası buldum.
+Voice_Callouts/VO.Ping.Melee.KnifeKitchen	Mutfak bıçağı buldum.
+Voice_Callouts/VO.Ping.Melee.Rake	Burada tırmık var.
+Voice_Callouts/VO.Ping.Melee.Shovel	Kürek buldum.
+Voice_Callouts/VO.Ping.Melee.Skillet	Tava var.
+Voice_Callouts/VO.Ping.Melee.Sledge	Burada balyoz var.
+Voice_Callouts/VO.Ping.NeedAmmo.Heavy	Ağır tüfek cephanesine ihtiyacım var!
+Voice_Callouts/VO.Ping.NeedAmmo.Light	Hafif tüfek cephanesine ihtiyacım var!
+Voice_Callouts/VO.Ping.NeedAmmo.Magnum	Magnum mermisine ihtiyacım var!
+Voice_Callouts/VO.Ping.NeedAmmo.Pistol	Tabanca cephanesine ihtiyacım var!
+Voice_Callouts/VO.Ping.NeedAmmo.Shotgun	Pompalı fişeğine ihtiyacım var!
+Voice_Callouts/VO.Ping.Objective.CarryPlace	Onu taşımamız gerek.
+Voice_Callouts/VO.Ping.Objective.DBNO.Player	Biri yere düştü!
+Voice_Callouts/VO.Ping.Objective.DBNO.Revive	Biri beni kaldırsın!
+Voice_Callouts/VO.Ping.Objective.DoorLocked	O kapı kilitli.
+Voice_Callouts/VO.Ping.Objective.FuelCan	Tam şurada yakıt bidonu var.
+Voice_Callouts/VO.Ping.Objective.FuelPuddle	Yakıt birikintisi, dikkatli ol.
+Voice_Callouts/VO.Ping.Objective.FusePanel	Orada sigorta paneli var.
+Voice_Callouts/VO.Ping.Objective.GasCloud	Zehirli gaz, dikkatli ol!
+Voice_Callouts/VO.Ping.Objective.Generator	Jeneratör.
+Voice_Callouts/VO.Ping.Objective.Generic	Bu bir hedef.
+Voice_Callouts/VO.Ping.Objective.Helicopter	Helikopter!
+Voice_Callouts/VO.Ping.Objective.ItemConfirmed	Onu alabilir miyim?
+Voice_Callouts/VO.Ping.Objective.Key	Anahtar var.
+Voice_Callouts/VO.Ping.Objective.KeyCard	Tam şurada kartlı anahtar var.
+Voice_Callouts/VO.Ping.Objective.MainPower	Ana elektrik şalteri.
+Voice_Callouts/VO.Ping.Objective.Padlock	Burada asma kilit var.
+Voice_Callouts/VO.Ping.Objective.PropaneTank	Propan tüpü!
+Voice_Callouts/VO.Ping.Objective.Radio	Orada telsiz ekipmanı var.
+Voice_Callouts/VO.Ping.Objective.WireBox	Bağlantı kutusu.
+Voice_Callouts/VO.Ping.Player.Alive	Dost!
+Voice_Callouts/VO.Ping.Player.AliveDistant	Orada müdahaleciler var!
+Voice_Callouts/VO.Ping.Player.Dead	Görevde ölmüş biri var.
+Voice_Callouts/VO.Ping.Reciprocation	Anlaşıldı.
+Voice_Callouts/VO.Ping.Regroup	Toparlanalım.
+Voice_Callouts/VO.Ping.Throwable.Generic	Burada fırlatma silahı var.
+Voice_Callouts/VO.Ping.Throwable.M67	Burada el bombası var.
+Voice_Callouts/VO.Ping.Throwable.Molotov	Burada Molotof kokteyli var.
+Voice_Callouts/VO.Ping.Throwable.PipeBomb	Orada boru bombası var.
+Voice_Callouts/VO.Ping.Throwable.TNT	Orada biraz TNT var.
+Voice_Callouts/VO.Ping.Zombie.Anomaly	Orada anomali var, dikkatli ol!
+Voice_Callouts/VO.Ping.Zombie.Crawler	Sürüngen! Ayağına dikkat et!
+Voice_Callouts/VO.Ping.Zombie.Generic	Zombi!
+Voice_Callouts/VO.Ping.Zombie.Runner	Koşucu görüldü!
+Voice_Callouts/VO.Ping.Zombie.RunnerArmored	Zırhlı koşucu!
+Voice_Callouts/VO.Ping.Zombie.Shambler	Orada bir sendeleyen var.
+Voice_Callouts/VO.Ping.Zombie.Variant	Varyant görüldü.
+Voice_Callouts/VO.Ping.Zombie.Walker	Yürüyen görüldü.
+Voice_Callouts/VO.Ping.Zombie.WalkerArmored	Çelik yelekli yürüyen!
+Voice_General/VO.AmmoCheck.Empty	Cephanem bitti!
+Voice_General/VO.AmmoCheck.Magazine.AlmostFull	Şarjörüm neredeyse dolu!
+Voice_General/VO.AmmoCheck.Magazine.Full	Şarjörüm dolu!
+Voice_General/VO.AmmoCheck.Magazine.HalfFull	Şarjörüm yarı yarıya dolu!
+Voice_General/VO.AmmoCheck.Magazine.OverHalf	Şarjörümün yarısından fazlası var!
+Voice_General/VO.AmmoCheck.Rounds.PlentyLeft	Bol bol mermim var!
+Voice_General/VO.AmmoCheck.Shells.PlentyLeft	Bol bol fişeğim var!
+Voice_General/VO.Command.Label.CheckIn	Durum Sor
+Voice_General/VO.Command.Label.Follow	Takip Et
+Voice_General/VO.Command.Label.Help	Yardım
+Voice_General/VO.Command.Label.Injured	Yaralandım
+Voice_General/VO.Command.Label.Laugh	Kahkaha
+Voice_General/VO.Command.Label.NeedAmmo	Cephane lazım
+Voice_General/VO.Command.Label.No	Hayır
+Voice_General/VO.Command.Label.Quiet	Sessiz Ol
+Voice_General/VO.Command.Label.Stop	Bekle
+Voice_General/VO.Command.Label.Taunt	Alay Et
+Voice_General/VO.Command.Label.Thanks	Teşekkür
+Voice_General/VO.Command.Label.Yes	Evet
+Voice_General/VO.Command.Text.Catchphrase	İfade
+Voice_General/VO.Command.Text.CheckIn	İyi misin?
+Voice_General/VO.Command.Text.Follow	Beni takip et.
+Voice_General/VO.Command.Text.Help	Yardım!
+Voice_General/VO.Command.Text.Injured	Yaralandım!
+Voice_General/VO.Command.Text.NeedAmmo	Daha fazla cephaneye ihtiyacım var!
+Voice_General/VO.Command.Text.No	Hayır.
+Voice_General/VO.Command.Text.Quiet	Sessiz ol...
+Voice_General/VO.Command.Text.Stop	Burada dur.
+Voice_General/VO.Command.Text.Thanks	Sağ ol!
+Voice_General/VO.Command.Text.Yes	Evet.
+Voice_General/VoiceSet.Hooper	Hooper
+Voice_General/VoiceSet.King	King
+Voice_General/VoiceSet.Lynch	Lynch
+Voice_General/VoiceSet.Roje	Roje
+Voice_General/VoiceSet.Romero	Romero
+Voice_General/VoiceSet.Wright	Wright

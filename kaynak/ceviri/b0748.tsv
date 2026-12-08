@@ -1,0 +1,130 @@
+Narrative_General/MapSelect.PowerPlant	Felaket boyutunda bir arızayı önle ve çevredeki ilçelere elektriği geri getir.
+Narrative_General/MapSelect.RavenRock	DTRA Direktörü'nü bir devlet sığınağının derinliklerinden kurtar.
+Narrative_General/MapSelect.RubyLake	Ulusal Muhafızların Camp Ruby Lake yakınlarında hayatta kalanları kurtarmasına yardım et.
+Narrative_General/Mission.Map01.Bar	Barı İncele
+Narrative_General/Mission.Map01.Checkpoint	Karantinayı Kaldır
+Narrative_General/Mission.Map01.Church	Kiliseyi İncele
+Narrative_General/Mission.Map01.Farmhouse	Çiftlik Evini İncele
+Narrative_General/Mission.Map01.FieldHospital	Veri Yüklemesini Tamamla
+Narrative_General/Mission.Map01.GasStation	Elektriği Geri Getir
+Narrative_General/Mission.Map01.LookoutTower	Kuleye Eriş
+Narrative_General/Mission.Map01.PowerPlantEntry	Geçecek Bir Yol Bul
+Narrative_General/Mission.Map01.PowerPlantHQ	Güç Dengesi
+Narrative_General/Mission.Map01.PowerPlantInside	Acil Onarımlar
+Narrative_General/Mission.Map01.PowerPlantLockdown	Güvenlik Karantinasını Kaldır
+Narrative_General/Mission.Map01.RadioStation	Radyo Yayınını Geri Getir
+Narrative_General/Mission.Map01.RangerStation	İletişim Ağını Geri Getir
+Narrative_General/Mission.Map01.SawMill	Kereste Fabrikasına Elektriği Geri Getir
+Narrative_General/Mission.Map01.Scenario2.KeyCard	Cesedi bul ve kartlı anahtarı al
+Narrative_General/Mission.Map01.Scenario2.LiftLockdown	Bakım girişlerindeki karantinayı kaldır
+Narrative_General/Mission.Map01.Scenario2.RadioSignals	Sinyali bulmak için telsizleri kullan
+Narrative_General/Mission.Map01.SluiceGate	Savak Kapaklarını Aç
+Narrative_General/Mission.Map01.TrainStation	Bölgeyi Gazdan Temizle
+Narrative_General/Mission.Map02.BrightsPark	Brights Parkını Ara
+Narrative_General/Mission.Map02.CommunityCenter	Toplum Merkezini İncele
+Narrative_General/Mission.Map02.Downtown	Araştırmayı Bitir
+Narrative_General/Mission.Map02.GreenGrove	Green Grove Evlerini Ara
+Narrative_General/Mission.Map02.Midtown	Geçidi Aç
+Narrative_General/Mission.Map02.PottsvilleS2.CC	Toplum Merkezinden Geç
+Narrative_General/Mission.Map02.PottsvilleS2.Downtown	Sinyal Dizilerini Yeniden Etkinleştir
+Narrative_General/Mission.Map02.PottsvilleS2.Midtown	Ceset Yığınlarını Yok Et
+Narrative_General/Mission.Map02.PottsvilleS2.Neighborhoods	Ceset Yığınlarını Yok Et
+Narrative_General/Mission.Map02.ShadyPines	Shady Pines Evlerini Ara
+Narrative_General/Mission.Map03.Waldoboro.BoatHouse	Tekneyi Tahliyeye Hazırla
+Narrative_General/Mission.Map03.Waldoboro.Catacombs	Erişim Kodunu Bul
+Narrative_General/Mission.Map03.Waldoboro.Chapel	Araştırma Disklerini Bul
+Narrative_General/Mission.Map03.Waldoboro.Church	Araştırma Disklerini Bul
+Narrative_General/Mission.Map03.Waldoboro.ConvenienceStore	İlaçları Bul
+Narrative_General/Mission.Map03.Waldoboro.FoodStorage	Erişim Kodunu Bul
+Narrative_General/Mission.Map03.Waldoboro.HardwareStore	Aletleri Bul
+Narrative_General/Mission.Map03.Waldoboro.Library	Araştırma Disklerini Bul
+Narrative_General/Mission.Map03.Waldoboro.Morgue	Araştırma Disklerini Bul
+Narrative_General/Mission.Map03.Waldoboro.PawnShop	Aletleri Bul
+Narrative_General/Mission.Map03.Waldoboro.Pharmacy	İlaçları Bul
+Narrative_General/Mission.Map03.Waldoboro.SportingStore	Aletleri Bul
+Narrative_General/Mission.Map03.Waldoboro.Trainyard	Treni Tahliyeye Hazırla
+Narrative_General/Mission.Map03.WaldoboroS2.Catacomb	Elektriği Geri Getir
+Narrative_General/Mission.Map03.WaldoboroS2.Chapel	Diziyi Onar
+Narrative_General/Mission.Map03.WaldoboroS2.Church	Diziyi Onar
+Narrative_General/Mission.Map03.WaldoboroS2.FoodStorage	Yıkım İçin Hazırla
+Narrative_General/Mission.Map03.WaldoboroS2.FuneralHome	Diziyi Onar
+Narrative_General/Mission.Map04.Broadway.BroadwayStation	Ulaşım İdaresine İşaret Ver
+Narrative_General/Mission.Map04.Broadway.Courthouse	Kaçış Yolunu Aç
+Narrative_General/Mission.Map04.Broadway.CRCSafeZone	CRC Güvenli Bölgesinden Kaç
+Narrative_General/Mission.Map04.Broadway.DiversityStreet	CRC'ye İşaret Ver
+Narrative_General/Mission.Map04.Broadway.FireHouse	Kaçış Yolunu Aç
+Narrative_General/Mission.Map04.Broadway.Grocery	Kaçış Yolunu Aç
+Narrative_General/Mission.Map04.Broadway.MedicalClinic	Kaçış Yolunu Aç
+Narrative_General/Mission.Map04.Broadway.MovieTheatre	Kaçış Yolunu Aç
+Narrative_General/Mission.Map04.Broadway.Subway	Kaçış Yolunu Aç
+Narrative_General/Mission.Map05.Hospital.Admin	Hasta Dosyalarına Eriş
+Narrative_General/Mission.Map05.Hospital.NorthWing1F	Hasta Dosyalarına Eriş
+Narrative_General/Mission.Map05.Hospital.SouthWing1F	Hasta Dosyalarına Eriş
+Narrative_General/Mission.Tutorial.FiringRange	Atış Poligonu Odasını Tamamla
+Narrative_General/Mission.Tutorial.HUB	Merkez Odasını Tamamla
+Narrative_General/Mission.Tutorial.Infection	Enfeksiyon Odasını Tamamla
+Narrative_General/Mission.Tutorial.MeleePit	Yakın Dövüş Alanı Odasını Tamamla
+Narrative_General/Mission.Tutorial.ObjectiveTypes	Hedef Türleri Odasını Tamamla
+Narrative_General/Mission.Tutorial.Obstacles	Engel Parkuru Odasını Tamamla
+Narrative_General/Mission.Tutorial.ZombieTypes	Zombi Türleri Odasını Tamamla
+Narrative_General/Note.Map02.CommunityCentre.FuseNote	Jerry, sigorta yine attı, hırdavatçıdan biraz daha alacağım. Gelecek hafta ben şehir dışındayken yine olur diye birinci kattaki depo dolabına yedek bırakıyorum
+Narrative_General/Note.Map02.CommunityCentre.RadioNote	Keşiften döndüğümüzde diye telsizler kuruldu, unutma ana üssün kodu...
+Narrative_General/Note.Map03.Boathouse.Note	Dostum, izin günümde işe geldim, telefonum da öldü (yoksa bunu mesaj atardım) ve bir de bakıyorum tekne pompası parçalarını dışarıda bırakmışsın. Pazartesi ilk iş onları içeri taşıyorsun.
+Narrative_General/Note.Map03.Catacomb.Note	Davullar... Derinlerde davullar
+Narrative_General/Note.Map03.FoodStorage.Note	Kaçmam lazım, yemekler bozulmasın diye elektriği açık bıraktım ama buranın hâli berbat. Dondurucudan bir şey lazımsa kilitleri üst kattan geçersiz kılabilirsin. Bol şans
+Narrative_General/Note.Map03.Library.Note	Telefonum öldü, RIP. Ben çıkıyorum. Şu harddiskleri üst kattaki toplantı odalarına dağıtabilir misin, o bilim inekleri istiyor. Görüşürüz
+Narrative_General/Note.Map04.Broadway.CRCSafeZone.Note	Acil durumlarda ana üssün kodunun eğitimde öğrenilen delta kodu olduğunu unutma.
+Narrative_General/Note.Tutorial.Radio.Note	Yemin ederim, siz salaklardan biri bu telsizi yine fazla kurcalayıp düğmesini koparırsa sizi Shelswell ve Wiley'le keşif görevine yollarım! Eğitim amaçlı kod...
+Narrative_General/Objective.Generic.AccessStash	Silah zulasına eriş
+Narrative_General/Objective.Generic.BreakIn	Barikatları kır
+Narrative_General/Objective.Generic.DataUpload	Veri yüklemesini tamamla
+Narrative_General/Objective.Generic.DeconStart	Dekontaminasyonu başlat
+Narrative_General/Objective.Generic.DeconWait	Dekontaminasyon sürecini bekle
+Narrative_General/Objective.Generic.DisableSecurity	Güvenlik sistemini devre dışı bırak
+Narrative_General/Objective.Generic.DisarmTraps	Tuzakları etkisiz hâle getir
+Narrative_General/Objective.Generic.ExtractHelicopter	CRC helikopterine bin
+Narrative_General/Objective.Generic.ExtractionCall	Tahliye Çağır
+Narrative_General/Objective.Generic.ExtractionHoldout	CRC helikopteri için dayan
+Narrative_General/Objective.Generic.FindKey	Anahtarı bul
+Narrative_General/Objective.Generic.FindLockdownCode	Karantina Kodunu Bul
+Narrative_General/Objective.Generic.FindWayInside	İçeri girmenin bir yolunu bul
+Narrative_General/Objective.Generic.FixError	Hatayı düzelt
+Narrative_General/Objective.Generic.FixVents	Havalandırmayı onar
+Narrative_General/Objective.Generic.FuelGenerator	Jeneratöre yakıt koy
+Narrative_General/Objective.Generic.LockdownEnd	Karantinayı sonlandır
+Narrative_General/Objective.Generic.LockdownStart	Karantinayı başlat
+Narrative_General/Objective.Generic.PowerVents	Havalandırma sistemine güç ver
+Narrative_General/Objective.Generic.RebootSubSystems	Alt sistemleri yeniden başlat
+Narrative_General/Objective.Generic.RebootSystem	Ana sistemi yeniden başlat
+Narrative_General/Objective.Generic.RepairWiring	Bağlantı kutusunun kablolarını yeniden bağla
+Narrative_General/Objective.Generic.ReplaceFuse	Sigortayı değiştir
+Narrative_General/Objective.Generic.ReplaceFuses	Sigortaları değiştir
+Narrative_General/Objective.Generic.ResetBreakers	Elektrik şalterlerini indir
+Narrative_General/Objective.Generic.ResetTransformer	Trafoyu sıfırla
+Narrative_General/Objective.Generic.RestorePower	Ana elektriği geri getir
+Narrative_General/Objective.Generic.SealLeaks	Sızıntıları kapat
+Narrative_General/Objective.Generic.SealTanks	Kimyasal tankları kapat
+Narrative_General/Objective.Generic.Searchlights	Işıldakları Etkinleştir
+Narrative_General/Objective.Generic.StartGenerator	Jeneratörü çalıştır
+Narrative_General/Objective.Generic.StashHoldout	Zula açılırken dayan
+Narrative_General/Objective.Generic.UnlockDoor	Kapının kilidini aç
+Narrative_General/Objective.Generic.WiringExterior	Dış mekân kablolarını onar
+Narrative_General/Objective.Generic.WiringInterior	İç mekân kablolarını onar
+Narrative_General/Objective.Map01.EndScenario3.Condensers	Kondansatörleri Onar
+Narrative_General/Objective.Map01.EndScenario3.Ventilators	Havalandırmaları Onar
+Narrative_General/Objective.Map01.EndScenario3.WaterPumps	Su Pompalarını Onar
+Narrative_General/Objective.Map01.Forest.RadioStation.Antenna	Telsiz antenini etkinleştir
+Narrative_General/Objective.Map01.Forest.RadioStation.Broadcast	Acil durum yayınını sıraya al
+Narrative_General/Objective.Map01.Forest.RadioStation.Code	Park korucusunun kodunu gir
+Narrative_General/Objective.Map01.Forest.RadioStation.Rewire	Telsiz ekipmanının kablolarını yeniden bağla
+Narrative_General/Objective.Map01.Forest.RadioStation.Transmitters	Vericilere güç ver
+Narrative_General/Objective.Map01.Forest.RangerStation.Radios	Telsiz ağını geri getir
+Narrative_General/Objective.Map01.Forest.Sawmill.Breaker	Kereste fabrikasının şalterini indir
+Narrative_General/Objective.Map01.Forest.Sawmill.Console	Kereste fabrikası konsolunu kullan
+Narrative_General/Objective.Map01.Forest.Sawmill.Garage	Garajdaki elektriği geri getir
+Narrative_General/Objective.Map01.PowerPlant.AshFarm.Conveyor	Konveyörü yeniden başlat
+Narrative_General/Objective.Map01.PowerPlant.AshFarm.Wiring	Elektrofiltre kontrollerini onar
+Narrative_General/Objective.Map01.PowerPlant.Control.PowerRunning	Elektriği kesintisiz tut
+Narrative_General/Objective.Map01.PowerPlant.CoolingTower.Pumps	Soğutma pompalarını aç
+Narrative_General/Objective.Map01.PowerPlant.CoolingTower.RepairRemote	Uzaktan kumandayı onar
+Narrative_General/Objective.Map01.PowerPlant.CoolingTower.RestartFan	Ana fanı yeniden başlat

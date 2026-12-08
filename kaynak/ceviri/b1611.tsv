@@ -1,0 +1,119 @@
+UI_General/Accept	Kabul Et
+UI_General/Back	Geri
+UI_General/Boot.AccessibilitySettings	Erişilebilirlik Ayarları
+UI_General/Boot.Epilepsy.Text	EPİLEPSİ UYARISI\n\nÇok küçük bir kesim, yanıp sönen ışıklar veya belirli desenler de dâhil olmak üzere bazı görsel uyaranlara maruz kaldığında epileptik nöbet geçirebilir.\n\nBelirtiler arasında sabit bakış, kol ve bacaklarda seğirme, şaşkın ya da dalgın görünme ve hızlı göz kırpma dönemleri sayılabilir, ancak bunlarla sınırlı değildir.\n\nOynarken bu belirtilerden herhangi birini yaşarsan derhal dur ve oynamaya devam etmeden önce doktoruna danış.\n\nSen ya da yakınlarından biri nöbet veya epilepsi geçmişine sahipse, oynamadan önce bir doktora danış.
+UI_General/Boot.Epilepsy.Warning	Uyarı: Oynamadan önce okuyun
+UI_General/Boot.GammaScreen.Brightness	Parlaklık
+UI_General/Boot.GammaScreen.Slider	En koyu sembol zar zor görünür hâle gelene kadar kaydırıcıyı ayarla
+UI_General/Boot.MentalHealth.Text	RUH SAĞLIĞI UYARISI\n\nBu oyun intihar tasvirleri içerir. Bazı oyuncular, özellikle benzer deneyimler yaşamış olanlar, bu tasvirleri rahatsız edici bulabilir.
+UI_General/Boot.Online.FetchingData	Veri Alınıyor
+UI_General/Boot.Online.LoggingIn	Giriş Yapılıyor
+UI_General/Boot.PressToSkip	Atla
+UI_General/Boot.TermsAndPrivacy.Title	Şartlar ve Koşullar Sözleşmesi
+UI_General/Button.Join	Katıl
+UI_General/Campaign.Title	Kampanya
+UI_General/Cancel	İptal
+UI_General/Close	Kapat
+UI_General/Confirm	Onayla
+UI_General/Confirm.MainMenu	Ana Menü
+UI_General/Confirm.Quit	Görevi bırakmak istediğine emin misin?
+UI_General/Confirm.QuitToDesktop	Masaüstüne Çık
+UI_General/Confirm.QuitToLobby	Lobiye dönülsün mü?
+UI_General/Confirm.ReturnToMainMenu	Ana Menüye Dön
+UI_General/Continue	Devam Et
+UI_General/Decline	Reddet
+UI_General/Description	Açıklama
+UI_General/Disable	Devre Dışı Bırak
+UI_General/Dismiss	Kapat
+UI_General/DynamicGroups.SquadInfo.AliveAndSize	Hayattaki ekip üyeleri:
+UI_General/DynamicGroups.SquadInfo.AliveAndSize.Format	{Alive} / {GroupSize}
+UI_General/DynamicGroups.SquadInfo.FindRespondersPrompt	Sahadaki diğer müdahalecileri bul
+UI_General/DynamicGroups.Toast.JoinedAnotherGroup	Başka bir gruba katıldın!
+UI_General/DynamicGroups.Toast.MembersJoinedFormat	{0} üye grubuna katıldı!
+UI_General/DynamicGroups.Toast.SpecificMemberJoinedFormat	{0} grubuna katıldı!
+UI_General/GameMode.Objective.LongDescription	CRC'ye bağlı bir Müdahaleci olarak, ölülere karşı verilen mücadelede üzerine düşeni yapmalısın. Bu, kritik altyapıyı onarıp felaketi önlemek, hayati bilimsel verileri kurtarmak ya da sivillerin kurtarılmasına yardım etmek olabilir. Bazen ise sadece bir gün daha savaşabilmek için canlı çıkmak demektir. Kredi ve deneyim kazanmak için hedefleri tamamla ve canlı tahliye ol.
+UI_General/GameMode.Objective.Name	Hedef
+UI_General/GameMode.Objective.ShortDescription	Hedefleri tamamla ve canlı tahliye ol.
+UI_General/GameMode.Objective.ShortDescription2	Hedefleri tamamla ve canlı tahliye olarak Kredi ve XP kazan!
+UI_General/GameMode.Survival.LongDescription	Bu, insanlığın hayatta kalma mücadelesi. Zombi sürülerini uzağa çekmek için dikkat dağıtarak, hayatta kalanları tahliye eden Ulusal Muhafız Ordusu'na destek olacaksın. Tahliye edilecek üç grup ve püskürtülecek üç ölü dalgası var. Üç dalgayı da başarıyla atlatırsan bonus deneyim kazanırsın.
+UI_General/GameMode.Survival.Name	Hayatta Kalma
+UI_General/GameMode.Survival.ShortDescription	Zombi dalgalarına karşı hayatta kal.
+UI_General/GameMode.Survival.ShortDescription2	Ölülerin 3 dalgasını püskürt ve hayatta kalanları kurtar. Başarırsan Bonus XP kazan!
+UI_General/Generic.Conjunction.AND	{0} ve {1}
+UI_General/Generic.Conjunction.OR	{0} ya da {1}
+UI_General/Generic.Off	Kapalı
+UI_General/Generic.On	Açık
+UI_General/Home.CharacterTab	Karakter
+UI_General/Home.HomeTab	Ana Sayfa
+UI_General/Home.RoadTab	Yol Haritası
+UI_General/Home.TrainingTab	Eğitim
+UI_General/Loading	Yükleniyor
+UI_General/No	Hayır
+UI_General/Ok	Tamam
+UI_General/Play	Oyna
+UI_General/Reset	Sıfırla
+UI_General/RestoreDefault	Varsayılanlara dön
+UI_General/Save	Kaydet
+UI_General/Search	Aranıyor
+UI_General/Settings.ApplyChanges	Değişiklikleri Uygula
+UI_General/Settings.DiscardChanges	Değişiklikleri Yoksay
+UI_General/Settings.Recommended	Önerilen
+UI_General/Settings.RecommendedSampling	Önerilen Örnekleme
+UI_General/UI.Accessibility.Crosshair	Nişangâh
+UI_General/UI.Accessibility.Crosshair.CrosshairOpacity	Nişangâh Opaklığı
+UI_General/UI.Accessibility.Crosshair.ShowCrosshairForConsumables	Sarf Malzemeleri İçin Nişangâh
+UI_General/UI.Accessibility.Crosshair.ShowCrosshairForMelee	Yakın Dövüş Silahları İçin Nişangâh
+UI_General/UI.Accessibility.Crosshair.ShowCrosshairForMisc	Diğer Eşyalar İçin Nişangâh
+UI_General/UI.Accessibility.Crosshair.ShowCrosshairForRanged	Ateşli Silahlar İçin Nişangâh
+UI_General/UI.Accessibility.Description.FloatingDot	Yüzen Noktayı Aç/Kapat.
+UI_General/UI.Accessibility.Description.FloatingDotConsumables	Sarf malzemesi kullanırken Yüzen Noktayı Aç/Kapat.
+UI_General/UI.Accessibility.Description.FloatingDotFirearms	Ateşli silah kullanırken Yüzen Noktayı Aç/Kapat.
+UI_General/UI.Accessibility.Description.FloatingDotMelee	Yakın dövüş silahı kullanırken Yüzen Noktayı Aç/Kapat.
+UI_General/UI.Accessibility.Description.FloatingDotOpacity	Yüzen Nokta için opaklık seviyesini seç.
+UI_General/UI.Accessibility.HUD	HUD
+UI_General/UI.Accessibility.ProximityGroups	Yakınlığa Göre Dinamik Gruplar
+UI_General/UI.Accessibility.ProximityGroups.Description	Tuşa basmak yerine, diğer müdahalecilere yaklaştığında dinamik gruplara otomatik katıl.
+UI_General/UI.Accessibility.ProximityGroups.DescriptionConsole	Düğmeye basmak yerine, diğer müdahalecilere yaklaştığında dinamik gruplara otomatik katıl.
+UI_General/UI.Attachments.AmmoType	Cephane
+UI_General/UI.Attachments.DefaultAttachment	Aparat Yok
+UI_General/UI.Attachments.Description	Açıklama
+UI_General/UI.Attachments.InUse	Kullanımda
+UI_General/UI.Attachments.NonSupportedAttachments	Uyumsuz Aparat
+UI_General/UI.Attachments.SlotMuzzle	Namlu Ağzı
+UI_General/UI.Attachments.SlotRail	Ray
+UI_General/UI.Attachments.SlotSight	Optik
+UI_General/UI.Attachments.SlotUnderbarrel	Namlu Altı
+UI_General/UI.Attachments.SupportedAttachments	Uyumlu Aparatlar
+UI_General/UI.Attachments.WeaponType	Tür
+UI_General/UI.Audio.Description.AmbienceVolume	Dünyadaki ortam ses kaynaklarının seviyesini ayarlar.
+UI_General/UI.Audio.Description.CRCRadioVoume	CRC telsiz yayınlarının seviyesini ayarlar.
+UI_General/UI.Audio.Description.DiegeticVolume	Radyo ve müzik kutusu gibi oyun dünyasındaki müziklerin seviyesini ayarlar.
+UI_General/UI.Audio.Description.DynamicMusicVolume	Oynanışa bağlı olarak değişen müziğin seviyesini ayarlar.
+UI_General/UI.Audio.Description.EffectsVolume	Genel ses efektlerinin seviyesini kontrol eder. (Hareket, Çatışma Sesleri vb.).
+UI_General/UI.Audio.Description.EnableVOIP	Sesli sohbeti açar veya kapatır.
+UI_General/UI.Audio.Description.GameplayMetaSFX	Oynanış ipuçlarının seviyesini ayarlar.
+UI_General/UI.Audio.Description.InputDevice	Mikrofonu veya ses giriş cihazını seçer.
+UI_General/UI.Audio.Description.InputVolume	Gönderdiğin sesin seviyesini/kazancını kontrol eder.
+UI_General/UI.Audio.Description.MasterVolume	Tüm ses kaynaklarının toplam seviyesini kontrol eder.
+UI_General/UI.Audio.Description.MenuMusicVolume	Ana menü ve yükleme ekranlarındaki müziğin seviyesini ayarlar.
+UI_General/UI.Audio.Description.MenuUI	Menü arayüzü seslerinin seviyesini ayarlar.
+UI_General/UI.Audio.Description.MusicCueVolume	Konum keşfi ve hedef tamamlama gibi müzikal ipuçlarının seviyesini ayarlar.
+UI_General/UI.Audio.Description.MusicVolume	Oyun içi müziğin ses seviyesini belirler.
+UI_General/UI.Audio.Description.OutputVolume	Diğerlerini duyarken aldığın sesin seviyesini kontrol eder.
+UI_General/UI.Audio.Description.ReponderSpeechVolume	Dünyadaki müdahalecilerin konuşmalarının seviyesini ayarlar.
+UI_General/UI.Audio.Description.SpeechVolume	Dünyadaki karakterlerin konuşmalarının seviyesini ayarlar.
+UI_General/UI.Audio.Description.UsePPT	Sesli sohbeti etkinleştirmek için bir düğmeye basılmasını gerektirir.
+UI_General/UI.Audio.Description.ZombieSpeechVolume	Dünyadaki zombi seslerinin seviyesini ayarlar.
+UI_General/UI.Audio.Devices.Input	Giriş Cihazı
+UI_General/UI.Audio.Devices.Output	Çıkış Cihazı
+UI_General/UI.Audio.VoiceChat.Enable	Sesli Sohbeti Etkinleştir
+UI_General/UI.Audio.VoiceChat.Header	Sesli Sohbet
+UI_General/UI.Audio.VoiceChat.InputVolume	Giriş Ses Seviyesi
+UI_General/UI.Audio.VoiceChat.OutputVolume	Çıkış Ses Seviyesi
+UI_General/UI.Audio.VoiceChat.UsePTT	Bas-konuş Kullan
+UI_General/UI.Audio.Volume.AmbienceVolume	Ortam Ses Seviyesi
+UI_General/UI.Audio.Volume.CRCRadioVoume	CRC Telsiz Seviyesi
+UI_General/UI.Audio.Volume.DiegeticVolume	Oyun İçi Müzik Seviyesi
+UI_General/UI.Audio.Volume.DynamicMusicVolume	Dinamik Müzik Seviyesi
+UI_General/UI.Audio.Volume.EffectsVolume	Efekt Seviyesi
+UI_General/UI.Audio.Volume.FrontEndMusicVolume	Menü Müziği Seviyesi

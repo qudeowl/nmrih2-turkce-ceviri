@@ -1,0 +1,135 @@
+Narrative_General/Objective.Map01.PowerPlant.EntranceEast	Su Arıtmadan İlerle
+Narrative_General/Objective.Map01.PowerPlant.EntranceNorth	Tren Deposundan İlerle
+Narrative_General/Objective.Map01.PowerPlant.EntranceWest	Trafo Merkezinden İlerle
+Narrative_General/Objective.Map01.PowerPlant.ES3.FindConDensers	Kondansatörleri Bul
+Narrative_General/Objective.Map01.PowerPlant.ES3.FindValve	Vanaları Bul
+Narrative_General/Objective.Map01.PowerPlant.ES3.FindVentilators	Havalandırmaları Bul
+Narrative_General/Objective.Map01.PowerPlant.ES3.RepairValve	Vanaları Onar
+Narrative_General/Objective.Map01.PowerPlant.GettoHQ	Kontrol Merkezine Git
+Narrative_General/Objective.Map01.PowerPlant.GetToPlant	Elektrik Santraline Ulaş
+Narrative_General/Objective.Map01.PowerPlant.OpenGateEast	Su Arıtma geçidini aç
+Narrative_General/Objective.Map01.PowerPlant.OpenGateNorth	Tren Deposu geçidini aç
+Narrative_General/Objective.Map01.PowerPlant.OpenGateWest	Trafo Merkezi geçidini aç
+Narrative_General/Objective.Map01.PowerPlant.Reclaimer.Bucket	Kepçe çarkını yeniden başlat
+Narrative_General/Objective.Map01.PowerPlant.Reclaimer.Wiring	Konveyör bandını yönlendir
+Narrative_General/Objective.Map01.PowerPlant.RepairAsh	Kül Sahasını Onar
+Narrative_General/Objective.Map01.PowerPlant.RepairCooling	Soğutma Kulesini Onar
+Narrative_General/Objective.Map01.PowerPlant.RepairStacker	Yığıcı-Alıcıyı Onar
+Narrative_General/Objective.Map01.PowerPlant.SS2.DeconBar	Barı Dekontamine Et
+Narrative_General/Objective.Map01.PowerPlant.SS2.DeconChurch	Kiliseyi Dekontamine Et
+Narrative_General/Objective.Map01.PowerPlant.SS2.DeconFarm	Çiftlik Evini Dekontamine Et
+Narrative_General/Objective.Map01.PowerPlant.SS2.DeconGas	Benzin İstasyonunu Dekontamine Et
+Narrative_General/Objective.Map01.PowerPlant.SS2.DeconLookout	Gözetleme Kulesini Dekontamine Et
+Narrative_General/Objective.Map01.PowerPlant.SS2.DeconRadio	Radyo İstasyonunu Dekontamine Et
+Narrative_General/Objective.Map01.PowerPlant.SS2.OpenTrailer	Römorku açmak için bölgedeki zula odasına eriş
+Narrative_General/Objective.Map01.PowerPlant.SS2.PPSecurity	Santral Güvenliğini Geçersiz Kıl
+Narrative_General/Objective.Map01.PowerPlant.UnlockCheckpoint	Kontrol Noktasındaki geçit güvenliğini devre dışı bırak
+Narrative_General/Objective.Map01.PowerPlant.UnlockGateEast	Sahra Hastanesi veya Savak Kapağındaki geçit güvenliğini devre dışı bırak
+Narrative_General/Objective.Map01.PowerPlant.UnlockGateNorth	Tren İstasyonu veya Kontrol Noktasındaki geçit güvenliğini devre dışı bırak
+Narrative_General/Objective.Map01.PowerPlant.UnlockGateWest	Kereste Fabrikası veya Korucu İstasyonundaki geçit güvenliğini devre dışı bırak
+Narrative_General/Objective.Map01.PowerPlant.UnlockHERAHospital	Sahra Hastanesindeki geçit güvenliğini devre dışı bırak
+Narrative_General/Objective.Map01.PowerPlant.UnlockRangerStation	Korucu İstasyonundaki geçit güvenliğini devre dışı bırak
+Narrative_General/Objective.Map01.PowerPlant.UnlockSawMill	Kereste Fabrikasındaki geçit güvenliğini devre dışı bırak
+Narrative_General/Objective.Map01.PowerPlant.UnlockSluiceGate	Savak Kapağındaki geçit güvenliğini devre dışı bırak
+Narrative_General/Objective.Map01.PowerPlant.UnlockTrainStation	Tren İstasyonundaki geçit güvenliğini devre dışı bırak
+Narrative_General/Objective.Map01.Transport.Bar.BreakerKitchen	Mutfak şalterini indir
+Narrative_General/Objective.Map01.Transport.Bar.BreakerStorage	Depo odası şalterini indir
+Narrative_General/Objective.Map01.Transport.Bar.DisableDefences	Savunmaların güç kaynaklarını devre dışı bırak
+Narrative_General/Objective.Map01.Transport.GasStation.Console	Dükkân konsolunu kullan
+Narrative_General/Objective.Map01.Transport.GasStation.Pumps	Benzin pompalarını sıfırla
+Narrative_General/Objective.Map01.Wetlands.Church.Console	Vaaz konsolunu kullan
+Narrative_General/Objective.Map01.Wetlands.Church.Decon	Dekontaminasyon duşlarını kapat
+Narrative_General/Objective.Map01.Wetlands.SluiceGate.Gates	Savak kapaklarını aç
+Narrative_General/Objective.Map01.Wetlands.SluiceGate.Pressure	Su basıncını dengele
+Narrative_General/Objective.Map01.Wetlands.SluiceGate.Pumps	Yardımcı pompaları onar
+Narrative_General/Objective.Map01.Wetlands.SluiceGate.Valves	Akış vanalarını hazırla
+Narrative_General/Objective.Map02.BrightsPark.FindHack	Alet için CRC Cesetlerini Ara
+Narrative_General/Objective.Map02.BrightsPark.PowerConduits	Güç Kanallarını Onar
+Narrative_General/Objective.Map02.BrightsPark.RestorePower	Trafoyu Onar
+Narrative_General/Objective.Map02.BrightsPark.TurnonPower	Elektriği Aç
+Narrative_General/Objective.Map02.CommunityCenter.GetInside	Toplum Merkezine Gir
+Narrative_General/Objective.Map02.CommunityCentre.AssitEvac	Hayatta Kalanların Tahliyesine Yardım Et
+Narrative_General/Objective.Map02.CommunityCentre.CallforEvac	Hayatta Kalanlar İçin Tahliye Çağır
+Narrative_General/Objective.Map02.CommunityCentre.FindCallBook	Telsiz Çağrı Defterini Bul
+Narrative_General/Objective.Map02.CommunityCentre.FixWire	Kopuk Kabloları Onar
+Narrative_General/Objective.Map02.CommunityCentre.Listen	Hayatta Kalanları Dinle
+Narrative_General/Objective.Map02.CommunityCentre.MusicOn	Müziği Tekrar Aç
+Narrative_General/Objective.Map02.CommunityCentre.PowerBreaker	Elektrik Şalterini Aç
+Narrative_General/Objective.Map02.CommunityCentre.RestoreFuse	Sigortayı Değiştir
+Narrative_General/Objective.Map02.CommunityCentre.RestorePower	Toplum Merkezine Elektriği Geri Getir
+Narrative_General/Objective.Map02.CommunityCentre.SecureArea	Spor Salonunu Koru
+Narrative_General/Objective.Map02.CommunityCentre.SpeakerDistraction	Hoparlörleri dikkat dağıtmak için kullan
+Narrative_General/Objective.Map02.Downtown.AttennaPower	Anten Elektriğini Geri Getir
+Narrative_General/Objective.Map02.Downtown.CollectData	Araştırma Disklerini Topla
+Narrative_General/Objective.Map02.Downtown.CollectResearch	Araştırmayı Topla
+Narrative_General/Objective.Map02.Downtown.CollectWater	Su Numunelerini Topla
+Narrative_General/Objective.Map02.Downtown.FindScientist	Bilim İnsanı İçin Dükkânları Ara
+Narrative_General/Objective.Map02.Downtown.RoofFuse	Çatıdaki Sigortayı Değiştir
+Narrative_General/Objective.Map02.Downtown.TransmitData	Araştırmayı İlet
+Narrative_General/Objective.Map02.Downtown.UploadData	Veriyi Yükle
+Narrative_General/Objective.Map02.Gauntlet.GateWires	Geçit Kablolarını Onar
+Narrative_General/Objective.Map02.Gauntlet.GetToDowntown	Şehir Meydanına Git
+Narrative_General/Objective.Map02.Gauntlet.HoldoutGates	Geçitler Açılana Kadar Dayan
+Narrative_General/Objective.Map02.Gauntlet.OpenGate	Geçidi Aç
+Narrative_General/Objective.Map02.GreenGrove.FindPliers	Alet için CRC Cesetlerini Ara
+Narrative_General/Objective.Map02.GreenGrove.RestorePower	Trafoyu Onar
+Narrative_General/Objective.Map02.GreenGrove.TurnonPower	Elektriği Aç
+Narrative_General/Objective.Map02.ShadyPines.FindBolt	Alet için CRC Cesetlerini Ara
+Narrative_General/Objective.Map02.ShadyPines.RestorePower	Trafoyu Onar
+Narrative_General/Objective.Map02.ShadyPines.TurnonPower	Elektriği Aç
+Narrative_General/Objective.Map02.Suburban.Search	Mahalleleri Ara
+Narrative_General/Objective.Map03.BoatHouse.AccessGate	Kayıkhane Kapısını Aç
+Narrative_General/Objective.Map03.BoatHouse.AssemblyInstall	Yeni Tekne Su Pompasını Tak
+Narrative_General/Objective.Map03.BoatHouse.BoatEngineHoldout	Tekne Motorunun Çalışmasını Bekle
+Narrative_General/Objective.Map03.BoatHouse.BoatFuelValve	Tekne Yakıt Vanasını Aç
+Narrative_General/Objective.Map03.BoatHouse.HoldoutAssembly	Montajın Bitmesini Bekle
+Narrative_General/Objective.Map03.BoatHouse.OpenGate	Kayıkhane Kapısına Güç Ver
+Narrative_General/Objective.Map03.BoatHouse.RestorePower	Kayıkhaneye Elektriği Geri Getir
+Narrative_General/Objective.Map03.BoatHouse.StartAssembly	Montaj Hattını Başlat
+Narrative_General/Objective.Map03.BoatHouse.StartBoatEngine	Tekne Motorunu Çalıştır
+Narrative_General/Objective.Map03.BoatHouse.StartBoatFuel	Tekne Yakıt İkmalini Başlat
+Narrative_General/Objective.Map03.BoatHouse.Waterpump	Su Pompası Montajını Hazırla
+Narrative_General/Objective.Map03.Catacomb.AccessCodeBoat	Erişim kodu için HERA cesetlerini ara
+Narrative_General/Objective.Map03.Catacomb.AccessCodeTrain	Erişim kodu için HERA cesetlerini ara
+Narrative_General/Objective.Map03.Catacomb.SearchBoat	Yeraltı Mezarını Ara
+Narrative_General/Objective.Map03.Catacomb.SearchTrain	Yeraltı Mezarını Ara
+Narrative_General/Objective.Map03.Chapel.FindResearch	Araştırma diskleri için Şapeli ara
+Narrative_General/Objective.Map03.Chapel.Search	Şapeli Ara
+Narrative_General/Objective.Map03.Church.FindResearch	Araştırma diskleri için Kiliseyi ara
+Narrative_General/Objective.Map03.Church.Search	Kiliseyi Ara
+Narrative_General/Objective.Map03.ConvenienceStore.FindMedicine	İlaç için Bakkalı ara
+Narrative_General/Objective.Map03.ConvenienceStore.Search	Bakkalı Ara
+Narrative_General/Objective.Map03.FoodStorage.AccessCodeBoat	Erişim kodu için HERA cesetlerini ara
+Narrative_General/Objective.Map03.FoodStorage.AccessCodeTrain	Erişim kodu için HERA cesetlerini ara
+Narrative_General/Objective.Map03.FoodStorage.Interact	Dondurucu kilitlerini geçersiz kıl
+Narrative_General/Objective.Map03.FoodStorage.SearchBoat	Gıda Deposunu Ara
+Narrative_General/Objective.Map03.FoodStorage.SearchTrain	Gıda Deposunu Ara
+Narrative_General/Objective.Map03.Hardware.FindTools	Alet için Hırdavatçıyı ara
+Narrative_General/Objective.Map03.Hardware.Search	Hırdavatçıyı Ara
+Narrative_General/Objective.Map03.Library.CollectDecryption	Araştırmayı Al
+Narrative_General/Objective.Map03.Library.FindResearch	Araştırma diskleri için Kütüphaneyi ara
+Narrative_General/Objective.Map03.Library.Search	Kütüphaneyi Ara
+Narrative_General/Objective.Map03.Library.StartDecryption	Şifre Çözmeyi Başlat
+Narrative_General/Objective.Map03.Library.WaitDecryption	Şifre Çözmeyi Bekle
+Narrative_General/Objective.Map03.Morgue.FindResearch	Araştırma diskleri için Cenaze Evini ara
+Narrative_General/Objective.Map03.Morgue.Search	Cenaze Evini Ara
+Narrative_General/Objective.Map03.PawnShop.FindTools	Alet için Rehinciyi ara
+Narrative_General/Objective.Map03.PawnShop.Search	Rehinciyi Ara
+Narrative_General/Objective.Map03.Pharmacy.FindMedicine	İlaç için Eczaneyi ara
+Narrative_General/Objective.Map03.Pharmacy.Search	Eczaneyi Ara
+Narrative_General/Objective.Map03.Pottsville.S2.CC.FindPath	Toplum Merkezinden geçecek bir yol bul
+Narrative_General/Objective.Map03.Pottsville.S2.Downtown.Bank.Repair	Banka Sinyal Dizilerini Hizala
+Narrative_General/Objective.Map03.Pottsville.S2.Downtown.CityHall.Repair	Belediye Binası Sinyal Dizilerini Hizala
+Narrative_General/Objective.Map03.Pottsville.S2.Downtown.Gates	Geçit Güvenliğini Devre Dışı Bırak
+Narrative_General/Objective.Map03.Pottsville.S2.Midtown.Ignite	Ceset Yığınlarını Ateşe Ver
+Narrative_General/Objective.Map03.Pottsville.S2.Neighborhoods.FindPlanks	Ateş için Tahta Bul
+Narrative_General/Objective.Map03.SportingStore.FindTools	Alet için Spor Malzemeleri Mağazasını ara
+Narrative_General/Objective.Map03.SportingStore.Search	Spor Malzemeleri Mağazasını Ara
+Narrative_General/Objective.Map03.Trainyard.AccessGate	Tren Deposu Kapısını Aç
+Narrative_General/Objective.Map03.Trainyard.Extraction	Trenle tahliye ol
+Narrative_General/Objective.Map03.Trainyard.Holdout	Tren Motorunun Hazırlanmasını Bekle
+Narrative_General/Objective.Map03.Trainyard.PrimeEngine	Tren Motorunu Etkinleştir
+Narrative_General/Objective.Map03.Trainyard.RepairTracks	Tren Raylarını Onar
+Narrative_General/Objective.Map03.Trainyard.RestorePower	Yeraltı Elektriğini Geri Getir
+Narrative_General/Objective.Map03.Trainyard.RestorePowerGate	Tren Deposu Kapılarına Elektriği Geri Getir
+Narrative_General/Objective.Map03.Trainyard.StartTrainFuel	Tren Yakıt İkmalini Başlat

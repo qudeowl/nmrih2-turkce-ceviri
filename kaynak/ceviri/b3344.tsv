@@ -1,0 +1,175 @@
+UI_Progression/Skill.MoreAmmoUltimate.Lore	Sırt çantası tabanlı lojistik operasyonlarda sertifikalı bir uzman olarak, büyük miktarda cephaneyi istifleyip yönetebiliyorsun.
+UI_Progression/Skill.MoreAmmoUltimate.Name	Akbaba - Uzman
+UI_Progression/Skill.Mule.Description	Sırt çantası ağırlık kapasitesi artar, canın azalır.
+UI_Progression/Skill.Mule.Lore	İstifleme yeteneğin biraz daha fazla taşımanı sağlıyor. Sırt çantan yol boyunca bulduğun rastgele şeylerden oluşan gerçek bir hazine sandığına dönüşüyor.
+UI_Progression/Skill.Mule.Name	Katır
+UI_Progression/Skill.MuleUltimate.Description	Sırt çantası ağırlık kapasitesi büyük ölçüde artar, canın azalır.
+UI_Progression/Skill.MuleUltimate.Lore	Havaalanında asla bagaj vermeyen birinin becerisiyle, sırt çantan etkileyici bir ekipman yelpazesi taşıyabiliyor. Bu da seni her duruma hazır kılıyor.
+UI_Progression/Skill.MuleUltimate.Name	Katır - Uzman
+UI_Progression/Skill.OneForOne.Description	Hasar aldığında bir miktar dayanıklılık kazanırsın.
+UI_Progression/Skill.OneForOne.Lore	Göze göz, dişe diş.
+UI_Progression/Skill.OneForOne.Name	Bire Bir
+UI_Progression/Skill.OneForOneUltimate.Description	Hasar aldığında dayanıklılık kazanırsın.
+UI_Progression/Skill.OneForOneUltimate.Lore	Sağlam refleksler ve bir hayli kararlılık, dayak yerken pes etmediğin anlamına geliyor.
+UI_Progression/Skill.OneForOneUltimate.Name	Bire Bir - Uzman
+UI_Progression/Skill.OutdoorChamp.Description	Çevresel kaynaklardan alınan hasar azalır.
+UI_Progression/Skill.OutdoorChamp.Lore	Çevrene uyum sağlamayı zor yoldan öğrendin.
+UI_Progression/Skill.OutdoorChamp.Name	Direnç
+UI_Progression/Skill.OutdoorChampUltimate.Description	Çevresel kaynaklardan alınan hasar büyük ölçüde azalır.
+UI_Progression/Skill.OutdoorChampUltimate.Lore	Ölümcül tehlikelerle olan deneyimin sana ciddi yaralanmalardan nasıl kaçınacağını öğretti.
+UI_Progression/Skill.OutdoorChampUltimate.Name	Direnç - Uzman
+UI_Progression/Skill.PistolReload.Description	Tabanca doldurma hızı artar.
+UI_Progression/Skill.PistolReload.Lore	Uygulamalı deneyim ve aşinalık, tabanca doldurmayı içgüdüsel hâle getiriyor.
+UI_Progression/Skill.PistolReload.Name	Tabanca Doldurma
+UI_Progression/Skill.PistolReloadUltimate.Description	Tabanca doldurma hızı büyük ölçüde artar.
+UI_Progression/Skill.PistolReloadUltimate.Lore	Tabancan bedeninin bir uzantısı. Doldurmak da nefes almak kadar doğal.
+UI_Progression/Skill.PistolReloadUltimate.Name	Tabanca Doldurma - Uzman
+UI_Progression/Skill.QuietSteps.Description	Hareketten çıkan ses azalır.
+UI_Progression/Skill.QuietSteps.Lore	Adımların büyük ölçüde fark edilmeyecek kadar sessiz, ama unutma, seni hâlâ görebiliyorlar.
+UI_Progression/Skill.QuietSteps.Name	Sessiz Adımlar
+UI_Progression/Skill.QuietStepsUltimate.Description	Hareketten çıkan ses büyük ölçüde azalır.
+UI_Progression/Skill.QuietStepsUltimate.Lore	Hayalet gibi hareketlerinle en tetikte düşmanlar bile seni duyamıyor. Sessizlik hayatta kalmanın en önemli parçası.
+UI_Progression/Skill.QuietStepsUltimate.Name	Sessiz Adımlar - Uzman
+UI_Progression/Skill.ResidentGenes.Description	Hap kullandığında iyileşirsin.
+UI_Progression/Skill.ResidentGenes.Lore	Şanslı bir gen mutasyonu, bedeninin bazı ilaçları daha verimli biçimde emmesini sağlıyor.
+UI_Progression/Skill.ResidentGenes.Name	Yerleşik Genler
+UI_Progression/Skill.ResidentGenesUltimate.Description	Hap ve gen tedavisi kullandığında iyileşirsin.
+UI_Progression/Skill.ResidentGenesUltimate.Lore	Bazıları DNA piyangosunda şanslı çıkar. Sen büyük ikramiyeyi kazanmışsın gibi görünüyor.
+UI_Progression/Skill.ResidentGenesUltimate.Name	Yerleşik Genler - Uzman
+UI_Progression/Skill.RifleHellfire.Description	Tüfeklerle belden ateşte isabet artar.
+UI_Progression/Skill.RifleHellfire.Lore	Başta havalı göründüğü için yapıyordun ama gerçekten işe yarayınca herkes kadar sen de şaşırdın!
+UI_Progression/Skill.RifleHellfire.Name	Cehennem Ateşi
+UI_Progression/Skill.RifleHellfireUltimate.Description	Tüfeklerle belden ateşte isabet büyük ölçüde artar.
+UI_Progression/Skill.RifleHellfireUltimate.Lore	1980'lerin en iyi aksiyon kahramanları gibi, vurmak için hedefine bakmana bile gerek kalmıyor. Kime lazım o nişangâh?
+UI_Progression/Skill.RifleHellfireUltimate.Name	Cehennem Ateşi - Uzman
+UI_Progression/Skill.RifleQuickReload.Description	Tüfekler daha hızlı dolar.
+UI_Progression/Skill.RifleQuickReload.Lore	Hızlı ellerin ve çalışılmış tekniğin, tüfeğini doldurmayı ve şarjör değiştirmeyi kesintisiz ve hızlı bir harekete dönüştürüyor.
+UI_Progression/Skill.RifleQuickReload.Name	Hızlı Doldurma
+UI_Progression/Skill.RifleQuickReloadUltimate.Description	Tüfekleri çok daha hızlı doldurursun.
+UI_Progression/Skill.RifleQuickReloadUltimate.Lore	Bütün o ileri düzey tüfek talimleri sayesinde doldurma hızın, sıkı eğitiminin ve savaş alanı uzmanlığının kanıtı.
+UI_Progression/Skill.RifleQuickReloadUltimate.Name	Hızlı Doldurma - Uzman
+UI_Progression/Skill.RifleReload.Description	Tüfek ve hafif makineli tabanca doldurma hızı artar.
+UI_Progression/Skill.RifleReload.Lore	İstikrarlı pratik, baskı altında bile şarjör değiştirmeyi akıcı ve verimli bir işleme dönüştürüyor.
+UI_Progression/Skill.RifleReload.Name	Tüfek Doldurma
+UI_Progression/Skill.RifleReloadUltimate.Description	Tüfek ve hafif makineli tabanca doldurma hızı büyük ölçüde artar.
+UI_Progression/Skill.RifleReloadUltimate.Lore	Kas hafızan, uzun namlulu silahlarda çıkarılabilir şarjör değiştirmeyi sıradan bir işe dönüştürüyor.
+UI_Progression/Skill.RifleReloadUltimate.Name	Tüfek Doldurma - Uzman
+UI_Progression/Skill.RifleSteadyLowAngleShot.Description	Tüfek geri tepmesi azalır.
+UI_Progression/Skill.RifleSteadyLowAngleShot.Lore	Diz üstü atış pozisyonunda geçirdiğin onca zaman karşılığını verdi. Tüfeğin üzerinde sağlam bir kontrol kazandın ve ardışık atışların isabetli oluyor.
+UI_Progression/Skill.RifleSteadyLowAngleShot.Name	Sağlam Atış
+UI_Progression/Skill.RifleSteadyLowAngleShotUltimate.Description	Tüfek geri tepmesi büyük ölçüde azalır.
+UI_Progression/Skill.RifleSteadyLowAngleShotUltimate.Lore	Eğilmiş duruşta sürekli isabetli ardışık atışlar yapabiliyorsun. Bedenin geri tepmeyi uzman bir kontrolle emiyor.
+UI_Progression/Skill.RifleSteadyLowAngleShotUltimate.Name	Sağlam Atış - Uzman
+UI_Progression/Skill.ScalesofJustice.Description	Ateşli silahlar daha hafif, yakın dövüş silahları daha ağır olur.
+UI_Progression/Skill.ScalesofJustice.Lore	Anayasada yazdığından epey eminsin.
+UI_Progression/Skill.ScalesofJustice.Name	Adalet Terazisi
+UI_Progression/Skill.ScalesofJusticeUltimate.Description	Ateşli silahlar ve cephane daha hafif, yakın dövüş silahları ve tıbbi eşyalar daha ağır olur.
+UI_Progression/Skill.ScalesofJusticeUltimate.Lore	Özgürlüğün bedeli bu, bebeğim.
+UI_Progression/Skill.ScalesofJusticeUltimate.Name	Adalet Terazisi - Uzman
+UI_Progression/Skill.Scavenger.Description	Yerden alınan cephane miktarı artar.
+UI_Progression/Skill.Scavenger.Lore	Titiz hazırlığın her zaman fazladan cephane bulmanı sağlıyor. Stokların hep dolu kalıyor.
+UI_Progression/Skill.Scavenger.Name	Toplayıcı
+UI_Progression/Skill.ScavengerUltimate.Description	Yerden alınan cephane miktarı büyük ölçüde artar.
+UI_Progression/Skill.ScavengerUltimate.Lore	İşe yarar eşyalara olan keskin gözün belirgin biçimde daha fazla cephane bulup toplamanı sağlıyor. Rezervlerin hep bol kalıyor.
+UI_Progression/Skill.ScavengerUltimate.Name	Toplayıcı - Uzman
+UI_Progression/Skill.ShotgunHardBlow.Description	Pompalı menzili artar.
+UI_Progression/Skill.ShotgunHardBlow.Lore	Herhangi bir pompalıdan saçmayla en fazla menzili nasıl alacağını biliyorsun.
+UI_Progression/Skill.ShotgunHardBlow.Name	İkarus
+UI_Progression/Skill.ShotgunHardBlowUltimate.Description	Pompalı menzili büyük ölçüde artar.
+UI_Progression/Skill.ShotgunHardBlowUltimate.Lore	Sahada pompalılarla edindiğin engin deneyim, etkili menzillerini nasıl azami seviyeye çıkaracağını öğretti.
+UI_Progression/Skill.ShotgunHardBlowUltimate.Name	İkarus - Uzman
+UI_Progression/Skill.ShotgunIncreasedPellets.Description	Pompalılar daha fazla saçma atar.
+UI_Progression/Skill.ShotgunIncreasedPellets.Lore	Saçma fişeklerin fazladan saçmayla dolduruluyor. Her atış daha geniş bir yıkım alanına dönüşüyor.
+UI_Progression/Skill.ShotgunIncreasedPellets.Name	Aşırı Güç
+UI_Progression/Skill.ShotgunIncreasedPelletsUltimate.Description	Pompalılar çok daha fazla saçma atar.
+UI_Progression/Skill.ShotgunIncreasedPelletsUltimate.Lore	Saçma sayısındaki ciddi artışla fişeklerin yoğun ve ölümcül bir kurşun yağmuru salıyor.
+UI_Progression/Skill.ShotgunIncreasedPelletsUltimate.Name	Aşırı Güç - Uzman
+UI_Progression/Skill.ShotgunReload.Description	Pompalı doldurma hızı artar.
+UI_Progression/Skill.ShotgunReload.Lore	Düzenli pompalı talimi, fişek sürmeyi kesintisiz bir işleme dönüştürdü.
+UI_Progression/Skill.ShotgunReload.Name	Pompalı Doldurma
+UI_Progression/Skill.ShotgunReloadUltimate.Description	Pompalı doldurma hızı büyük ölçüde artar.
+UI_Progression/Skill.ShotgunReloadUltimate.Lore	Fişekleri bir müsabaka atıcısının hızı ve hassasiyetiyle sürebiliyorsun.
+UI_Progression/Skill.ShotgunReloadUltimate.Name	Pompalı Doldurma - Uzman
+UI_Progression/Skill.ShotgunTightShot.Description	Pompalı saçmalarının dağılımı azalır.
+UI_Progression/Skill.ShotgunTightShot.Lore	Ayarlanabilir şok tüpleri kullanarak saçmaların dağılımını azaltabiliyorsun.
+UI_Progression/Skill.ShotgunTightShot.Name	Dar Atış
+UI_Progression/Skill.ShotgunTightShotUltimate.Description	Pompalı saçmalarının dağılımı büyük ölçüde azalır.
+UI_Progression/Skill.ShotgunTightShotUltimate.Lore	Pompalının namlu ağzında tam şok tüpü kullanman saçma dağılımını büyük ölçüde azaltıyor.
+UI_Progression/Skill.ShotgunTightShotUltimate.Name	Dar Atış - Uzman
+UI_Progression/Skill.SkilledMedic.Description	Kendini ve başkalarını daha çok iyileştirirsin.
+UI_Progression/Skill.SkilledMedic.Lore	Tıbbi uzmanlığın herkes için daha hızlı iyileşme ve daha iyi sonuçlar sağlıyor.
+UI_Progression/Skill.SkilledMedic.Name	Usta Sıhhiyeci
+UI_Progression/Skill.SkilledMedicUltimate.Description	Kendini ve başkalarını çok daha fazla iyileştirirsin.
+UI_Progression/Skill.SkilledMedicUltimate.Lore	Hızlı ve etkili tıbbi bakımı nasıl uygulayacağını biliyorsun. İyileşme sürelerini çarpıcı biçimde kısaltıp şaşırtıcı sonuçlar alıyorsun.
+UI_Progression/Skill.SkilledMedicUltimate.Name	Usta Sıhhiyeci - Uzman
+UI_Progression/Skill.SniperIronChamber.Description	Ağır tüfekler daha çok hasar verir.
+UI_Progression/Skill.SniperIronChamber.Lore	Büyük kalibreli polimer uçlu mermiler kullanarak Ağır Tüfeklerle yaptığın atışlar yumuşak hedeflere daha çok hasar veriyor.
+UI_Progression/Skill.SniperIronChamber.Name	Çelik Yatak
+UI_Progression/Skill.SniperIronChamberUltimate.Description	Ağır tüfekler çok daha fazla hasar verir.
+UI_Progression/Skill.SniperIronChamberUltimate.Lore	Balistik uçları bırakıp içi boş uçlu mermilere geçince, Ağır Tüfek atışların yumuşak hedeflere kayda değer fiziksel hasar veriyor.
+UI_Progression/Skill.SniperIronChamberUltimate.Name	Çelik Yatak - Uzman
+UI_Progression/Skill.SniperPenetratingShot.Description	Ağır tüfekler daha fazla hedefi deler geçer.
+UI_Progression/Skill.SniperPenetratingShot.Lore	Bağlı çekirdekli FMJ+ mermilerle doldurulmuş şarjörler daha yüksek kinetik enerjiyle daha iyi balistik performans sağlıyor ve birden fazla yumuşak hedefi delip geçiyor.
+UI_Progression/Skill.SniperPenetratingShot.Name	Delici Atış
+UI_Progression/Skill.SniperPenetratingShotUltimate.Description	Ağır tüfekler çok daha fazla hedefi deler geçer.
+UI_Progression/Skill.SniperPenetratingShotUltimate.Lore	Şarjörlerini zırh delici mermilerle doldurmak, atışlarının durmadan önce bütün bir yumuşak hedef kalabalığını delip geçmesi demek.
+UI_Progression/Skill.SniperPenetratingShotUltimate.Name	Delici Atış - Uzman
+UI_Progression/Skill.SniperStableShot.Description	Ağır Tüfeklerde mesafeye bağlı hasar kaybı azalır.
+UI_Progression/Skill.SniperStableShot.Lore	Uzun menzilli atış için büyük kalibre balistiğinde edindiğin kapsamlı deneyim, büyük mesafelerden ölümcül atışlar yapma bilgisini veriyor.
+UI_Progression/Skill.SniperStableShot.Name	Kartal Gözü
+UI_Progression/Skill.SniperStableShotUltimate.Description	Ağır Tüfeklerde mesafeye bağlı hasar kaybı büyük ölçüde azalır.
+UI_Progression/Skill.SniperStableShotUltimate.Lore	Balistik bilgin ve her koşulda nişangâhını kusursuz ayarlama ustalığın, akıl almaz mesafelerden öldürücü atışlar yapmanı sağlıyor.
+UI_Progression/Skill.SniperStableShotUltimate.Name	Kartal Gözü - Uzman
+UI_Progression/Skill.SturdyBody.Description	Saldırılardan alınan hasar azalır.
+UI_Progression/Skill.SturdyBody.Lore	Fiziksel dayanıklılığın ve savunma becerin hasarı emip azaltmanı sağlıyor. Savaşta daha uzun kalıyorsun.
+UI_Progression/Skill.SturdyBody.Name	Sağlam Beden
+UI_Progression/Skill.SturdyBodyUltimate.Description	Saldırılardan alınan hasar büyük ölçüde azalır.
+UI_Progression/Skill.SturdyBodyUltimate.Lore	Çatışma deneyimi ve taktik teçhizatla sertleşmiş olarak ağır darbeleri umursamıyor, saldırılara kayda değer bir metanetle dayanıyorsun.
+UI_Progression/Skill.SturdyBodyUltimate.Name	Sağlam Beden - Uzman
+UI_Progression/Skill.SupplyStack.Description	Daha fazla Malzeme Eşyası istifleyebilirsin.
+UI_Progression/Skill.SupplyStack.Lore	Malzeme Eşyalarını sırt çantana verimli biçimde istifliyorsun. Bu da CRC'ye daha fazla malzeme götürmeni sağlıyor.
+UI_Progression/Skill.SupplyStack.Name	Malzeme İstifi
+UI_Progression/Skill.SupplyStackUltimate.Description	Malzeme Eşyası istif boyutu büyük ölçüde artar.
+UI_Progression/Skill.SupplyStackUltimate.Lore	Üstün istifleme becerinle malzeme istiflerin belirgin biçimde büyüyor. Bu da CRC'nin faaliyetlerinin sürmesine muazzam katkı sağlıyor.
+UI_Progression/Skill.SupplyStackUltimate.Name	Malzeme İstifi - Uzman
+UI_Progression/Skill.TeddyBear.Description	Künt silahlar çok daha fazla denge hasarı ama daha az doğrudan hasar verir.
+UI_Progression/Skill.TeddyBear.Lore	Yerdekine tekme atmaya gerek yok.
+UI_Progression/Skill.TeddyBear.Name	Oyuncak Ayı
+UI_Progression/Skill.TeddyBearUltimate.Description	Künt silahlar kayda değer ölçüde daha fazla denge hasarı ama daha az doğrudan hasar verir.
+UI_Progression/Skill.TeddyBearUltimate.Lore	Öfkeye kapılmıyorsun. Verimliliğin değerini biliyorsun. Onları yere ser ve göreve devam et.
+UI_Progression/Skill.TeddyBearUltimate.Name	Oyuncak Ayı - Uzman
+UI_Progression/Skill.ThickSkin.Description	Maksimum can artar.
+UI_Progression/Skill.ThickSkin.Lore	Sağlam bünyen ciddi acıyı emmeni sağlıyor. Pes etmeden önce daha çok hasara dayanabiliyorsun.
+UI_Progression/Skill.ThickSkin.Name	Kalın Deri
+UI_Progression/Skill.ThickSkinUltimate.Description	Maksimum can kayda değer ölçüde artar.
+UI_Progression/Skill.ThickSkinUltimate.Lore	Sıkı antrenman ve salt kararlılıkla hayatta kalma gücün belirgin biçimde artıyor.
+UI_Progression/Skill.ThickSkinUltimate.Name	Kalın Deri - Uzman
+UI_Progression/Skill.Winged.Description	Hafif makineli tabancaların menzili artar.
+UI_Progression/Skill.Winged.Lore	Düzgün yiv-set, daha uzak mesafelerden atış yapabilmeni sağlıyor.
+UI_Progression/Skill.Winged.Name	Kanatlı
+UI_Progression/Skill.WingedUltimate.Description	Hafif makineli tabancaların menzili büyük ölçüde artar.
+UI_Progression/Skill.WingedUltimate.Lore	Askerî sınıf namlular kilometrelerce ötedeki bir karıncayı vurmanı sağlıyor.
+UI_Progression/Skill.WingedUltimate.Name	Kanatlı - Uzman
+UI_Progression/UI.WeeklyAssignment.ClaimRewards.Title	Görev Ödülleri
+UI_Progression/UI.WeeklyAssignment.DismemberLimbs.Name	Zombi uzuvlarını kopar
+UI_Progression/UI.WeeklyAssignment.Extract.Name	Herhangi bir zorlukta tahliye ol
+UI_Progression/UI.WeeklyAssignment.GatherSupplies.Name	Malzeme eşyası topla
+UI_Progression/UI.WeeklyAssignment.Headshots.Name	Herhangi bir zombiyi kafasından yarala
+UI_Progression/UI.WeeklyAssignment.KickZombies.Name	Zombileri tekmeyle devir
+UI_Progression/UI.WeeklyAssignment.KillZombies.Name	Herhangi bir silahla zombi öldür
+UI_Progression/UI.WeeklyAssignment.KillZombiesBladed.Name	Herhangi bir kesici silahla zombi öldür
+UI_Progression/UI.WeeklyAssignment.KillZombiesBlunt.Name	Herhangi bir künt silahla zombi öldür
+UI_Progression/UI.WeeklyAssignment.KillZombiesExplosive.Name	Herhangi bir patlayıcıyla zombi öldür
+UI_Progression/UI.WeeklyAssignment.KillZombiesPistol.Name	Herhangi bir tabancayla zombi öldür
+UI_Progression/UI.WeeklyAssignment.KillZombiesRifle.Name	Herhangi bir tüfekle zombi öldür
+UI_Progression/UI.WeeklyAssignment.KillZombiesShotgun.Name	Herhangi bir pompalıyla zombi öldür
+UI_Progression/UI.WeeklyAssignment.KillZombiesThrown.Name	Fırlatma silahlarıyla zombi öldür
+UI_Progression/UI.WeeklyAssignment.LastRefreshedMinutes	{Minutes} dk önce güncellendi
+UI_Progression/UI.WeeklyAssignment.LastRefreshedSeconds	{Seconds} sn önce güncellendi
+UI_Progression/UI.WeeklyAssignment.ObjectiveCompletions.Name	Hedefleri tamamla
+UI_Progression/UI.WeeklyAssignment.PlaceBarricades.Name	Herhangi bir kapı veya pencereyi barikatla
+UI_Progression/UI.WeeklyAssignment.PlaceDeployables.Name	Herhangi bir yerleştirilebilir eşya yerleştir
+UI_Progression/UI.WeeklyAssignment.ShoveZombies.Name	Farklı zombileri it
+UI_Progression/UI.WeeklyAssignment.TimeRemainingDays	{Days}g {Hours}s içinde sona erer
+UI_Progression/UI.WeeklyAssignment.TimeRemainingHours	{Hours}s {Minutes}dk içinde sona erer
+UI_Progression/UI.WeeklyAssignment.Title	Haftalık Görevler

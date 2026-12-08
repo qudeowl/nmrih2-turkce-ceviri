@@ -1,0 +1,160 @@
+Items_General/AmmoBox.45ACP.Name	.45 ACP
+Items_General/AmmoBox.556NATO.Description	Ordular ve avcılar tarafından benzer şekilde kullanılan NATO standardı 5.56x45mm fişek. Hafiftir ve boyutuna göre mükemmel balistik sunar.
+Items_General/AmmoBox.556NATO.Name	5.56 NATO
+Items_General/AmmoBox.68mm.Description	ABD Ordusu'nun Ortak Fişeği hiç de sıradan değil. Bu yüksek teknolojili üç kademeli mermi, üstün durdurma gücünü mükemmel balistikle birleştiriyor.
+Items_General/AmmoBox.68mm.Name	6.8x51mm
+Items_General/AmmoBox.762x39.Description	Dünyanın en yaygın tüfek fişeklerinden biri olan 7.62x39mm güçlüdür ve iyi bir balistik performans sunar.
+Items_General/AmmoBox.762x39.Name	7.62 Sovyet
+Items_General/AmmoBox.9mm.Description	9x19mm Luger, dünyanın dört bir yanındaki pek çok silah türünde yaygın olarak kullanılır. Hafiftir ve iyi bir menzille birlikte kayda değer bir vuruş gücü taşır.
+Items_General/AmmoBox.9mm.Name	9mm
+Items_General/AmmoBox.HeavyAmmo.Description	Ağır tüfek cephanesi. Büyük av hayvanı avcılığında ve uzun menzilli atışta kullanılan, inanılmaz kinetik güce sahip tam güçlü fişekler.
+Items_General/AmmoBox.HeavyAmmo.Name	Ağır Tüfek Cephanesi
+Items_General/AmmoBox.MagnumRounds.Description	Magnum mermileri. Silahşorların bambaşka bir çağını hatırlatan güçlü, büyük kalibreli mermiler.
+Items_General/AmmoBox.MagnumRounds.Name	Magnum Mermileri
+Items_General/AmmoBox.PistolAmmo.Description	Tabanca kalibresinde cephane. Öyle popüler kalibreler ki neredeyse her evde bulunur.
+Items_General/AmmoBox.PistolAmmo.Name	Tabanca Cephanesi
+Items_General/AmmoBox.RifleAmmo.Description	Hafif tüfekler ve karabinalar için merkez ateşlemeli cephane. Hem spor hem askerî tüfeklerde yaygın kalibreler.
+Items_General/AmmoBox.RifleAmmo.Name	Hafif Tüfek Cephanesi
+Items_General/AmmoBox.ShotgunShells.Description	12 kalibre pompalı fişekleri. Azami etki için 00 saçmayla doldurulmuş.
+Items_General/AmmoBox.ShotgunShells.Name	12 Kalibre Pompalı Fişeği
+Items_General/Attachment.ACOG.Description	Aydınlatmalı nişan çizgisine sahip askerî tip prizmatik optik.
+Items_General/Attachment.ACOG.Name	Muharebe Optik Nişangâhı
+Items_General/Attachment.ACOG.Pickup	Uzun namlulu silahlarda üstün nişan isabeti.
+Items_General/Attachment.Brake.Large.Description	Geri tepmeyi çarpıcı biçimde azaltan yüksek performanslı namlu freni, ancak ateş ederken çıkan sesi artırarak atıcının üzerine daha çok dikkat çeker.
+Items_General/Attachment.Brake.Large.Name	Tüfek Namlu Freni
+Items_General/Attachment.Brake.Large.Pickup	Tüfeklerde çok daha az geri tepme.
+Items_General/Attachment.Brake.Small.Description	Hissedilen geri tepmeyi çarpıcı biçimde azaltan tabanca namlu freni, ancak silah sesini yükselterek atıcının üzerine daha çok dikkat çeker.
+Items_General/Attachment.Brake.Small.Name	Küçük Namlu Freni
+Items_General/Attachment.Brake.Small.Pickup	Tabancalarda çok daha az geri tepme.
+Items_General/Attachment.BUIS.Description	Dahili nişangâhı olmayan tüfeklerde kullanılan yedek gez-arpacık.
+Items_General/Attachment.BUIS.Name	BUIS
+Items_General/Attachment.CarryHandle.Description	Gez-arpacıklı, M16A4 tarzı çıkarılabilir taşıma kolu.
+Items_General/Attachment.CarryHandle.Name	AR Taşıma Kolu
+Items_General/Attachment.Compensator.Large.Description	Tüfekler için yüksek kaliteli, müsabaka sınıfı kompansatör. Namlu yükselmesini ve geri tepmeyi büyük ölçüde azaltır.
+Items_General/Attachment.Compensator.Large.Name	Tüfek Kompansatörü
+Items_General/Attachment.Compensator.Large.Pickup	Tüfeklerde daha az geri tepme ve saçılma.
+Items_General/Attachment.Compensator.Small.Description	Tabancalar için tasarlanmış. Üstü ve yanları delikli, namlu yükselmesi ile geri tepmeyi dengelemek üzere ağırlıklandırılmış kompansatör.
+Items_General/Attachment.Compensator.Small.Name	Tabanca Kompansatörü
+Items_General/Attachment.Compensator.Small.Pickup	Tabancalarda daha az geri tepme ve saçılma.
+Items_General/Attachment.DefaultSight.Description	Silahın varsayılan gez-arpacığı.
+Items_General/Attachment.DefaultSight.Name	Gez-arpacık
+Items_General/Attachment.ExtendedMag.Large.Description	Şarjör kapasitesini artırmak için tüfek şarjörlerine takılan satış sonrası taban uzatması.
+Items_General/Attachment.ExtendedMag.Large.Name	Tüfek Şarjör Uzatması
+Items_General/Attachment.ExtendedMag.Small.Description	Şarjör kapasitesini artırmak için tabanca şarjörlerine takılan satış sonrası taban uzatması.
+Items_General/Attachment.ExtendedMag.Small.Name	Tabanca Şarjör Uzatması
+Items_General/Attachment.GhostRing.Description	Daha hızlı hedef almaya yardımcı olan, düşük profilli arka delikli gez.
+Items_General/Attachment.GhostRing.Name	Halka Gez
+Items_General/Attachment.Holo.Description	Hızlı hedef alma için aydınlatmalı holografik nişan çizgisine sahip optik.
+Items_General/Attachment.Holo.Name	Holografik Optik
+Items_General/Attachment.Holo.Pickup	Uzun namlulu silahlarda daha iyi nişan isabeti ve geri tepme toparlanması.
+Items_General/Attachment.Laser.Large.Description	Uzun namlulu silahlara takılan sağlam, askerî sınıf lazer nişangâh. Belden ateşte isabeti belirgin biçimde artırır ve hedef almayı iyileştirir.
+Items_General/Attachment.Laser.Large.Name	Büyük Lazer Nişangâh
+Items_General/Attachment.Laser.Large.Pickup	Uzun namlulu silahlarda daha az saçılma.
+Items_General/Attachment.Laser.Small.Description	Tabancalar için Picatinny rayına takılan küçük lazer nişangâh. Belden ateşte isabeti belirgin biçimde artırır ve hedef almayı iyileştirir.
+Items_General/Attachment.Laser.Small.Name	Mikro Lazer Nişangâh
+Items_General/Attachment.Laser.Small.Pickup	Tabancalarda daha az saçılma.
+Items_General/Attachment.Light.Large.Description	Tüfek ve pompalılar için büyük ışık aparatı.
+Items_General/Attachment.Light.Large.Name	Uzun Namlu Feneri
+Items_General/Attachment.Light.Small.Description	Tabancalar için küçük namlu altı ışık aparatı.
+Items_General/Attachment.Light.Small.Name	Tabanca Feneri
+Items_General/Attachment.MicroHolo.Description	Tabancalar için tasarlanmış küçük refleks optik.
+Items_General/Attachment.MicroHolo.Name	Mikro Refleks Nişangâh
+Items_General/Attachment.MicroHolo.Pickup	Tabancalarda daha iyi nişan isabeti ve geri tepme toparlanması.
+Items_General/Attachment.Scope.Description	Avcılıkta kullanılan güçlü, uzun menzilli optik.
+Items_General/Attachment.Scope.Name	Av Dürbünü
+Items_General/Attachment.Scope.Pickup	Uzun namlulu silahlarda daha iyi uzun menzil nişanı.
+Items_General/Attachment.ShotgunChoke.Description	Saçma dağılımını yarıya indiren takılabilir tam şok tüpü. Pompalıları orta menzilde çok daha ölümcül kılar.
+Items_General/Attachment.ShotgunChoke.Name	Pompalı Şok Tüpü
+Items_General/Attachment.Suppressor.Large.Description	Yivli uzun namlulu silahlar için ağır hizmet tipi susturucu.
+Items_General/Attachment.Suppressor.Large.Name	Büyük Susturucu
+Items_General/Attachment.Suppressor.Large.Pickup	Sesi azaltır ve tüfeklerin saçılmasını bir miktar düşürür.
+Items_General/Attachment.Suppressor.Small.Description	Tabanca kalibreleri için ses altı susturucu.
+Items_General/Attachment.Suppressor.Small.Name	Küçük Susturucu
+Items_General/Attachment.Suppressor.Small.Pickup	Sesi azaltır ve tabancaların saçılmasını bir miktar düşürür.
+Items_General/Container.Bin.Waste	Çöp Kutusu
+Items_General/Container.Box.Box	Kutu
+Items_General/Container.Box.FirstAid	İlk Yardım Kutusu
+Items_General/Container.Box.Wood	Ahşap Kutu
+Items_General/Container.Cabinet.Medicine	İlaç Dolabı
+Items_General/Container.Cart.Medical	Tıbbi Araba
+Items_General/Container.Crate.ATACase	ATA Kutusu
+Items_General/Container.Crate.CargoBox	Kargo Kutusu
+Items_General/Container.Crate.Chest	Sandık
+Items_General/Container.Crate.HERASmall	Acil Durum Sandığı
+Items_General/Container.Crate.MilitaryLarge	Mühimmat Sandığı
+Items_General/Container.Crate.MilitaryMedium	Askerî Sandık
+Items_General/Container.Generic	Konteyner
+Items_General/Container.Kitchen.Cabinet	Dolap
+Items_General/Container.Kitchen.Cupboard	Büfe
+Items_General/Container.Kitchen.Drawer	Çekmece
+Items_General/Container.Kitchen.Fridge	Buzdolabı
+Items_General/Container.Kitchen.Island	Mutfak Adası
+Items_General/Container.Locker.Generic	Kilitli Dolap
+Items_General/Container.Safe.Gun	Silah Kasası
+Items_General/Container.Safe.Medium	Kasa
+Items_General/Container.Toolbox.Generic	Alet Çantası
+Items_General/Item.Category.Archery.CompoundBow	Makaralı Yay
+Items_General/Item.Category.Archery.Crossbow	Arbalet
+Items_General/Item.Category.Archery.RecurveBow	Klasik Yay
+Items_General/Item.Category.Communication	İletişim Cihazı
+Items_General/Item.Category.Crafted.Trap	El Yapımı Tuzak
+Items_General/Item.Category.Deployable	Yerleştirilebilir Eşya
+Items_General/Item.Category.Firearm.Handgun	Tabanca
+Items_General/Item.Category.Firearm.Heavy	Ağır Tüfek
+Items_General/Item.Category.Firearm.Rifle	Tüfek
+Items_General/Item.Category.Firearm.Shotgun	Pompalı Tüfek
+Items_General/Item.Category.Firearm.SMG	Hafif Makineli Tabanca
+Items_General/Item.Category.FirearmType.BoltAction	Sürgülü
+Items_General/Item.Category.FirearmType.BreakAction	Kırma
+Items_General/Item.Category.FirearmType.LeverAction	Kollu
+Items_General/Item.Category.FirearmType.PumpAction	Pompalı
+Items_General/Item.Category.FirearmType.SelectFire	Otomatik
+Items_General/Item.Category.FirearmType.SemiAuto	Yarı Otomatik
+Items_General/Item.Category.Gear	Ekipman
+Items_General/Item.Category.LightSource	Işık Kaynağı
+Items_General/Item.Category.Medical	Tıbbi
+Items_General/Item.Category.Melee.CrowdControl	Çift Elli Kalabalık Kontrolü
+Items_General/Item.Category.Melee.OneHandedBlade	Tek Elli Kesici
+Items_General/Item.Category.Melee.OneHandedBlunt	Tek Elli Künt
+Items_General/Item.Category.Melee.TwoHandedBlade	Çift Elli Kesici
+Items_General/Item.Category.Melee.TwoHandedBlunt	Çift Elli Künt
+Items_General/Item.Category.Placed.Explosive	Yerleştirilen Patlayıcı
+Items_General/Item.Category.PowerTool	Elektrikli Alet
+Items_General/Item.Category.Quest	Hedef Eşyası
+Items_General/Item.Category.Supplies	Malzeme
+Items_General/Item.Category.Throwable.Explosive	Fırlatılabilir Patlayıcı
+Items_General/Item.Category.Throwable.Incendiary	Fırlatılabilir Yakıcı
+Items_General/Item.Category.Throwable.NonLethal	Fırlatılabilir Öldürücü Olmayan
+Items_General/Item.Category.Tool	Alet
+Items_General/Item.Deployable.AmmoCrate.Description	Çeşitli silah cephanesi içeren büyük bir sandık, grupla paylaşmak için ideal.
+Items_General/Item.Deployable.AmmoCrate.Name	Cephane Sandığı
+Items_General/Item.Deployable.Barricade.Name	Barikat
+Items_General/Item.Deployable.BarricadeBoard.Description	Giriş noktalarını barikatlamak için kullanılan sağlam 2x6 ahşap tahta.
+Items_General/Item.Deployable.BarricadeBoard.Name	Barikat Tahtası
+Items_General/Item.Deployable.BarricadeStack.Description	Giriş noktalarını barikatlamak için kullanılabilecek ahşap tahta yığını.
+Items_General/Item.Deployable.BarricadeStack.Name	Barikat Tahtası Yığını
+Items_General/Item.Deployable.DirectionalMine.Description	Ordu artığı bir cephane kutusundan yapılmış, patlayıcı ve şarapnelle doldurulmuş el yapımı Claymore mayını.
+Items_General/Item.Deployable.DirectionalMine.Name	Yönlü Mayın
+Items_General/Item.Deployable.IED.Description	Ev kimyasallarından yapılmış, inanılmaz bir vuruş gücü olan yerleştirilebilir el yapımı patlayıcı.
+Items_General/Item.Deployable.IED.Name	Yaklaşım EYP'si
+Items_General/Item.Deployable.Lantern.Description	Modern bir LED kamp feneri. Dayanıklı yapısı ve uzun pil ömrü onu açık havada ve şantiyelerde çok kullanışlı kılıyor.
+Items_General/Item.Deployable.Lantern.Name	Yerleştirilebilir Fener
+Items_General/Item.Deployable.MedicalCrate.Description	HERA tarafından verilen Toplu Yaralanma Kiti, ağır yaralı çok sayıda kişiyi tedavi etmeye yetecek tıbbi malzeme içerir.
+Items_General/Item.Deployable.MedicalCrate.Name	Toplu Yaralanma Kiti
+Items_General/Item.Deployable.Radio.Description	Gürültülü bir dikkat dağıtıcı oluşturmak için yerleştirilebilen taşınabilir AM/FM radyo.
+Items_General/Item.Deployable.Radio.Name	Yerleştirilebilir Radyo
+Items_General/Item.Deployable.WorkLight.Description	En karanlık alanları bile aydınlatabilen, kendi güç kaynağına sahip yerleştirilebilir halojen çalışma lambası.
+Items_General/Item.Deployable.WorkLight.Name	Yerleştirilebilir Çalışma Lambası
+Items_General/Item.Gear.BodyArmor.Description	Pasif Eşya: Balistik korumalı aramid elyaf yelek. Kullanıcının vücudunu hasardan koruyabilir.
+Items_General/Item.Gear.BodyArmor.Name	Çelik Yelek
+Items_General/Item.Gear.FlashlightBattery.Description	Bir paket D tipi pil.
+Items_General/Item.Gear.FlashlightBattery.Name	El Feneri Pilleri
+Items_General/Item.Gear.Lighter.Description	Bu çakmak iyi günde de kötü günde de yanındaydı. Hadi bakalım, gaza basıp ateşi yakma vakti!
+Items_General/Item.Gear.Lighter.Name	Çakmak
+Items_General/Item.Gear.RangerBoots.Description	Pasif Eşya: Her hava koşuluna uygun yüksek kaliteli yürüyüş botu. Hareket ederken çıkardığın sesi azaltır.
+Items_General/Item.Gear.RangerBoots.Name	Ranger Botları
+Items_General/Item.Gear.ReinforcedNails.Description	Pasif Eşya: İnşaatta çakma çivi sürmek için elektrikli çivi tabancası. Barikat kurma süresini kısaltır.
+Items_General/Item.Gear.ReinforcedNails.Name	Çivi Tabancası
+Items_General/Item.Gear.RescueBeacon.Description	Pasif Eşya: Müdahaleci öldüğünde kurtarılır ama teçhizatı kaybolur.
+Items_General/Item.Gear.RescueBeacon.Name	Kurtarma Feneri
+Items_General/Item.Gear.Satchel.Description	Pasif Eşya: Küçük bir çanta. Envanter alanını artırır.

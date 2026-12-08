@@ -1,0 +1,150 @@
+UI_Progression/Progression.Background.SecurityGuard	Güvenlik Görevlisi
+UI_Progression/Progression.Background.SecurityGuard.Description	Keskin gözlem becerilerini ve güvenlik eğitimini eskiden bir köşede dikilirken kullanıyordun. Şimdi aynı becerileri bir hayli koşuşturarak kullanıyorsun.
+UI_Progression/Progression.Background.Server	Garson
+UI_Progression/Progression.Background.Server.Description	Yıllarca mutfakla salon arasında koşturduktan sonra strese ve kaosa gerçekten bağışıklık kazandın. Bahşişler de fena değildi.
+UI_Progression/Progression.Background.Sheriff	Şerif
+UI_Progression/Progression.Background.Sheriff.Description	Şerif seçildiğinde, kararlı adımlar ve stratejiyle şiddet suçlarının üzerine gideceğine söz vermiştin. Bu, aklındakine yakın bile değil...
+UI_Progression/Progression.Background.SocialWorker	Sosyal Hizmet Uzmanı
+UI_Progression/Progression.Background.SocialWorker.Description	İnsan davranışına ve kriz müdahalesine dair derin bir kavrayışla, başkalarına yardım etme adanmışlığın seni kurtarma ve toparlanmanın kilit bir parçası yapıyor.
+UI_Progression/Progression.Background.SousChef	Aşçıbaşı Yardımcısı
+UI_Progression/Progression.Background.SousChef.Description	Profesyonel bir mutfağın hızlı temposuna alışkın olduğun için, organizasyon becerin, el çabukluğun ve soğukkanlılığın seni şaşırtıcı derecede iyi bir Müdahaleci yapıyor.
+UI_Progression/Progression.Background.SpinalSurgeon	Omurga Cerrahı
+UI_Progression/Progression.Background.SpinalSurgeon.Description	Cerrah olarak becerilerin gerçek bir liderin adanmışlığını yansıtıyor. Geçmişteki travma peşini bırakmıyor ama hayat kurtarmana engel olmasına fırsat vermiyorsun.
+UI_Progression/Progression.Background.SwimCaptain	Yüzme Takımı Kaptanı
+UI_Progression/Progression.Background.SwimCaptain.Description	İnanılmaz formun ve fiziksel dayanıklılığınla örnek olarak liderlik ediyorsun. Takımın hedeflerine bağlılığın çevrendeki herkese ilham veriyor.
+UI_Progression/Progression.Background.TrackStar	Atletizm Yıldızı
+UI_Progression/Progression.Background.TrackStar.Description	Pistte keskinleşen hızın ve dayanıklılığınla hem hızlı müdahaleye hem uzun soluklu işlere göre yaratılmışsın. Bu özellikler seni CRC'nin dinamik ve güvenilir bir üyesi yapıyor.
+UI_Progression/Progression.Background.VetTech	Veteriner Teknisyeni
+UI_Progression/Progression.Background.VetTech.Description	Becerilerini hayvanları tedavi ederek geliştirdin. İnsanlar da sonuçta bir tür hayvan ve önemli parçalar aşağı yukarı aynı yerlerde, yani sorun olmaz.
+UI_Progression/Progression.Background.Welder	Kaynakçı
+UI_Progression/Progression.Background.Welder.Description	Metalürji bilginle MIG, TIG ve ark kaynağında ustalaştın. Yapı ve altyapı kurma ile bakımı konusunda uzmansın.
+UI_Progression/Progression.Background.WrestlingChamp	Güreş Şampiyonu
+UI_Progression/Progression.Background.WrestlingChamp.Description	Şampiyona maçının son saniyelerinde O'Toole'u o kusursuz çift dalışla yere serip beşiğe geçirdiğin anı hatırlıyor musun?
+UI_Progression/Progression.Background.YogaInstructor	Yoga Eğitmeni
+UI_Progression/Progression.Background.YogaInstructor.Description	Sakin tavrın ve nefes teknikleri konusundaki uzmanlığın, CRC'ye katıldığından beri birçok hayatta kalanın farkındalık ve meditasyonla stresle başa çıkmasına yardımcı oldu.
+UI_Progression/Progression.Difficulty.Modifiers	Değiştiriciler
+UI_Progression/Progression.DifficultyModifier.BodyDamage	Zombiler daha dayanıklı
+UI_Progression/Progression.DifficultyModifier.CheckpointRespawn	Ölen oyuncular hedefler tamamlanarak yeniden doğabilir
+UI_Progression/Progression.DifficultyModifier.DecreasedInventory	Envanter boyutu azaltıldı
+UI_Progression/Progression.DifficultyModifier.DeepFog	Dünyayı yoğun bir sis kaplıyor (Yalnızca Elektrik Santrali)
+UI_Progression/Progression.DifficultyModifier.DifficultObjectives	Hedeflerin daha zorlu
+UI_Progression/Progression.DifficultyModifier.Downtime	Sakin dönemler kısaldı
+UI_Progression/Progression.DifficultyModifier.FlashlightDeplete	El feneri pilleri tamamen bitebilir
+UI_Progression/Progression.DifficultyModifier.HeadshotDamage	Zombiler kafalarına daha az hasar alır
+UI_Progression/Progression.DifficultyModifier.HealReduced	Tıbbi eşyalar daha az etkili
+UI_Progression/Progression.DifficultyModifier.IncreasedZombies	Tüm zombi türlerinin sayısı arttı
+UI_Progression/Progression.DifficultyModifier.IncreasePrime	Daha güçlü zombi türlerinin sayısı arttı
+UI_Progression/Progression.DifficultyModifier.IncreaseRunner	Koşucuların sayısı arttı
+UI_Progression/Progression.DifficultyModifier.IncreaseStimuli	Hareketlerin ölülerin daha çok dikkatini çekiyor
+UI_Progression/Progression.DifficultyModifier.IncreaseThreat	Dünya daha tehlikeli
+UI_Progression/Progression.DifficultyModifier.LessAmmo	Bulunabilecek cephane daha az
+UI_Progression/Progression.DifficultyModifier.LessDamage	Zombiler daha az hasar verir
+UI_Progression/Progression.DifficultyModifier.LessGunAmmo	Bulunan ateşli silahlarda daha az cephane olabilir
+UI_Progression/Progression.DifficultyModifier.LessGunAmmoNightmare	Bulunan ateşli silahlarda çok daha az cephane olabilir
+UI_Progression/Progression.DifficultyModifier.LessItems	Eşyalar daha kıt
+UI_Progression/Progression.DifficultyModifier.LessThreat	Dünya daha affedici
+UI_Progression/Progression.DifficultyModifier.LessZombieHealth	Zombiler çok daha az dayanıklı
+UI_Progression/Progression.DifficultyModifier.LessZombieHealth2	Zombiler daha az dayanıklı
+UI_Progression/Progression.DifficultyModifier.MoreZombieHealth	Zombiler daha sert
+UI_Progression/Progression.DifficultyModifier.MoreZombieSpeed	Zombiler daha hızlı hareket eder
+UI_Progression/Progression.DifficultyModifier.Nightmare.ReducedUI	Kâbus modunda arayüz azaltıldı
+UI_Progression/Progression.DifficultyModifier.None	Aktif değiştirici yok
+UI_Progression/Progression.DifficultyModifier.PlayerDamage	Zombiler daha çok hasar verir
+UI_Progression/Progression.DifficultyModifier.PrimeZombies.1	Üstün zombi yok
+UI_Progression/Progression.DifficultyModifier.PrimeZombies.2	Bir miktar üstün zombi var
+UI_Progression/Progression.DifficultyModifier.PrimeZombies.3	Daha fazla üstün zombi olacak
+UI_Progression/Progression.DifficultyModifier.PrimeZombies.4	Bol miktarda üstün zombi var
+UI_Progression/Progression.DifficultyModifier.ReducedPickupCount	Yerden alınan ateşli silahların cephanesi azaltıldı
+UI_Progression/Progression.DifficultyModifier.ReducedRespawns	Daha az Takviye Terminali
+UI_Progression/Progression.DifficultyModifier.Respawn	Müdahaleciler belirli aralıklarla yeniden doğabilir
+UI_Progression/Progression.DifficultyModifier.RespawnCheckpoint	Müdahaleciler hedefler tamamlandıktan sonra yeniden doğabilir
+UI_Progression/Progression.DifficultyModifier.StrongZombieLimbs	Zombilerin uzuvları daha çok hasara dayanır
+UI_Progression/Progression.DifficultyModifier.ThemedZombies.1	Kalkanlı veya çelik yelekli zombi yok
+UI_Progression/Progression.DifficultyModifier.ThemedZombies.2	Bir miktar zombi çelik yelek giyiyor veya kalkan taşıyor
+UI_Progression/Progression.DifficultyModifier.ThemedZombies.3	Daha fazla zombi çelik yelek giyiyor veya kalkan taşıyor
+UI_Progression/Progression.DifficultyModifier.ThemedZombies.4	Bol miktarda zombi çelik yelek giyiyor veya kalkan taşıyor
+UI_Progression/Progression.DifficultyModifier.WeakZombieLimbs	Zombilerin uzuvları daha zayıf
+UI_Progression/Progression.Experience.Format	{0} / {1} XP
+UI_Progression/Progression.Experience.Gain	+ {0} XP
+UI_Progression/Progression.Experience.Multiplier	(x{0} XP kazancı)
+UI_Progression/Progression.Level.NextRewardAt	Sonraki ödül {0}. seviyede
+UI_Progression/Progression.NightmareLevel.Tooltip	Başarılı kâbus tahliyelerinin toplam sayısı
+UI_Progression/Progression.RewardsPopup.Title	{Reward}|plural(one={Reward} Ödül, other={Reward} Ödül) Kazanıldı
+UI_Progression/Progression.Skill.Both.TooltipLabel	Yeteneği yeniden çekmek veya yükseltmek için tıkla
+UI_Progression/Progression.Skill.Both.TooltipLabel.Unavailable	Yeniden çekme veya yükseltme öncesinde mevcut yetenekleri seç
+UI_Progression/Progression.Skill.Requirements	Gereksinimler:
+UI_Progression/Progression.Skill.Requirements.AccountLevel	Hesap seviyesi: {0}
+UI_Progression/Progression.Skill.Requirements.Background	Geçmiş: {0}
+UI_Progression/Progression.Skill.Requirements.CharacterLevel	Karakter seviyesi: {0}
+UI_Progression/Progression.Skill.Requirements.Conjunction	veya
+UI_Progression/Progression.Skill.Requirements.NextUnlock01	Sonraki yetenek {0}. seviyede açılır ve hesabının rastgele yetenek havuzuna eklenir.
+UI_Progression/Progression.Skill.Requirements.NotSkill	Şu yeteneğe sahip DEĞİL: {0}
+UI_Progression/Progression.Skill.Requirements.Skill	Şu yeteneğe sahip: {0}
+UI_Progression/Progression.Skill.Reroll.Button	Yeteneği yeniden çek
+UI_Progression/Progression.Skill.Reroll.Description	Bu yeteneği kaldırır ve yerine yenisini seçmene izin verir
+UI_Progression/Progression.Skill.Reroll.TooltipLabel	Yeteneği yeniden çekmek için tıkla
+UI_Progression/Progression.Skill.Upgrade.Button	Uzman yeteneğe yükselt
+UI_Progression/Progression.Skill.Upgrade.Description	Yeteneği uzman sürümüne yükseltir
+UI_Progression/Progression.Skill.Upgrade.NotUnlockedDescription	Uzman yetenek henüz açılmadı
+UI_Progression/Progression.Skill.Upgrade.TooltipLabel	Yeteneği yükseltmek için tıkla
+UI_Progression/Skill.1hMeleeAssasin.Description	Tek elli yakın dövüş saldırıları daha çok dayanıklılık tüketir ama daha çok hasar verir.
+UI_Progression/Skill.1hMeleeAssasin.Lore	Yoğun fiziksel antrenman ve biraz da saha deneyimi, tek elli silahlardaki öldürücülüğünü keskinleştirdi. Yine de biraz daha kardiyo yapmayı düşünebilirsin.
+UI_Progression/Skill.1hMeleeAssasin.Name	Tetikçi
+UI_Progression/Skill.1hMeleeAssasinUltimate.Description	Daha fazla dayanıklılık karşılığında tek elli yakın dövüş hasarı büyük ölçüde artar.
+UI_Progression/Skill.1hMeleeAssasinUltimate.Lore	Tek elli yakın dövüşteki ustalığın, darbelerinin muazzam bir güçle inmesi demek, ama bu çaba enerjini tüketiyor. Cidden, biraz daha kardiyo yap!
+UI_Progression/Skill.1hMeleeAssasinUltimate.Name	Tetikçi - Uzman
+UI_Progression/Skill.2hMeleeHardBlow.Description	Çift elli yakın dövüş saldırıları daha çok sendeletme hasarı verir.
+UI_Progression/Skill.2hMeleeHardBlow.Lore	Çift elli yakın dövüş silahlarının olağanüstü gücünü sonuna kadar kullanarak, o kinetik enerjiyle rakiplerinin dengesini kolayca bozuyorsun.
+UI_Progression/Skill.2hMeleeHardBlow.Name	Sert Darbe
+UI_Progression/Skill.2hMeleeHardBlowUltiamte.Description	Çift elli yakın dövüş saldırıları kayda değer ölçüde sendeletme hasarı verir.
+UI_Progression/Skill.2hMeleeHardBlowUltiamte.Lore	Bir dansçının zarafeti ve yük treninin gücüyle, çift elli darbelerin düşmanları kolayca deviriyor.
+UI_Progression/Skill.2hMeleeHardBlowUltiamte.Name	Sert Darbe - Uzman
+UI_Progression/Skill.2hMeleeHeavyAttackRush.Description	Çift elli ağır yakın dövüş saldırıları daha az dayanıklılık harcar.
+UI_Progression/Skill.2hMeleeHeavyAttackRush.Lore	Hem eski işin hem de bu... durum... sayesinde bedenin çift elli yakın dövüşün tekrarlayan hareketlerine alıştı.
+UI_Progression/Skill.2hMeleeHeavyAttackRush.Name	Hamle
+UI_Progression/Skill.2hMeleeHeavyAttackRushUltimate.Description	Çift elli ağır darbeler çok daha az dayanıklılık harcar.
+UI_Progression/Skill.2hMeleeHeavyAttackRushUltimate.Lore	İster odun kır, ister golf sahasında sopa salla, ister ölü sürüleriyle savaş, kılın bile kıpırdamaz.
+UI_Progression/Skill.2hMeleeHeavyAttackRushUltimate.Name	Hamle - Uzman
+UI_Progression/Skill.AdrenalineRush.Description	Canın kritik seviyedeyken yakın dövüş saldırıların daha az dayanıklılık tüketir.
+UI_Progression/Skill.AdrenalineRush.Lore	En çaresiz anlarda adrenalinle beslenen hayatta kalma içgüdülerin devreye giriyor ve bedelini hissetmeden savaşmaya devam etmeni sağlıyor.
+UI_Progression/Skill.AdrenalineRush.Name	Adrenalin Patlaması
+UI_Progression/Skill.AdrenalineRushUltimate.Description	Canın kritik seviyedeyken yakın dövüş saldırıların çok daha az dayanıklılık tüketir.
+UI_Progression/Skill.AdrenalineRushUltimate.Lore	Tehlikeli biçimde yaralandığında, salt irade gücün ve kararlılığın hayatta kalma mücadelesinde fiziksel sınırlarını aşmanı sağlıyor.
+UI_Progression/Skill.AdrenalineRushUltimate.Name	Adrenalin Patlaması - Uzman
+UI_Progression/Skill.Altruism.Description	Başkalarını iyileştirmede daha hızlı ve daha etkilisin.
+UI_Progression/Skill.Altruism.Lore	Tıbbi eğitimin ve hızlı reflekslerin, yardım uygulamada seni son derece verimli kılıyor. Sahadaki yaralanmaları çabucak tedavi ediyorsun.
+UI_Progression/Skill.Altruism.Name	Özgecilik
+UI_Progression/Skill.AltruismUltimate.Description	Başkalarını iyileştirmede son derece hızlı ve etkilisin.
+UI_Progression/Skill.AltruismUltimate.Lore	Hayat kurtaran tıbbi yardımda ustasın. Senin bakımın altındakiler hızla iyileşiyor.
+UI_Progression/Skill.AltruismUltimate.Name	Özgecilik - Uzman
+UI_Progression/Skill.Athlete.Description	Dayanıklılık artar.
+UI_Progression/Skill.Athlete.Lore	Kardiyo antrenmanı deneyimin fiziksel sınırlarını zorlamanı sağlıyor. Daha uzun süre aktif ve etkili kalıyorsun.
+UI_Progression/Skill.Athlete.Name	Atlet
+UI_Progression/Skill.AthleteUltimate.Description	Dayanıklılık büyük ölçüde artar.
+UI_Progression/Skill.AthleteUltimate.Lore	Zirvedeki kardiyo kondisyonunla dayanıklılık rezervlerin neredeyse tükenmez görünüyor. En çetin zorlukların üstesinden geliyorsun.
+UI_Progression/Skill.AthleteUltimate.Name	Atlet - Uzman
+UI_Progression/Skill.Averaging.Description	Kafa atışları daha az, gövde atışları daha çok hasar verir.
+UI_Progression/Skill.Averaging.Lore	Hele hayatın söz konusuyken hiç risk almıyorsun.
+UI_Progression/Skill.Averaging.Name	Ortalama
+UI_Progression/Skill.AveragingUltimate.Description	Kafa atışları daha az, gövde atışları çok daha fazla hasar verir.
+UI_Progression/Skill.AveragingUltimate.Lore	Beynin olduğu yer olmayabilir ama yeterince ateş edersen her şey er ya da geç yere serilir.
+UI_Progression/Skill.AveragingUltimate.Name	Ortalama - Uzman
+UI_Progression/Skill.Builder.Description	Yardımcı eşyaların ağırlığı azalır.
+UI_Progression/Skill.Builder.Lore	Becerikliliğin hayatını birden fazla kez kurtardı. O yüzden artık her zaman hazırlıklısın.
+UI_Progression/Skill.Builder.Name	İnşaatçı
+UI_Progression/Skill.BuilderUltimate.Description	Yardımcı eşyaların ağırlığı büyük ölçüde azalır.
+UI_Progression/Skill.BuilderUltimate.Lore	Fazladan taşımak için her zaman yer buluyorsun. Hayatta kalmak söz konusu olduğunda fazlası diye bir şey yoktur.
+UI_Progression/Skill.BuilderUltimate.Name	İnşaatçı - Uzman
+UI_Progression/Skill.Butcher.Description	Yakın dövüş silahlarıyla zombileri parçalamak kolaylaşır.
+UI_Progression/Skill.Butcher.Lore	Hassasiyetin ve gücün kemik doğramayı içgüdüsel bir harekete dönüştürüyor. Uzuvları kolayca koparabiliyorsun.
+UI_Progression/Skill.Butcher.Name	Kasap
+UI_Progression/Skill.ButcherUltimate.Description	Yakın dövüş silahlarıyla zombileri büyük kolaylıkla parçalarsın.
+UI_Progression/Skill.ButcherUltimate.Lore	Saldırıların cerrahi bir hassasiyetle iniyor ve rakiplerin uzuvlarını çabucak koparabiliyor. Bu da onların çatışmadaki tehlikesini büyük ölçüde azaltıyor.
+UI_Progression/Skill.ButcherUltimate.Name	Kasap - Uzman
+UI_Progression/Skill.Caravan.Description	Daha fazla ağırlık taşıyabilirsin ama dayanıklılığın azalır.
+UI_Progression/Skill.Caravan.Lore	Doğrudan çatışmanın dışında bir işlev buldun: görevin başarısı için kritik olan her şeyi taşımak.
+UI_Progression/Skill.Caravan.Name	Kervan
+UI_Progression/Skill.CaravanUltimate.Description	Çok daha fazla ağırlık taşıyabilirsin ama dayanıklılığın azalır.
+UI_Progression/Skill.CaravanUltimate.Lore	Daha çok değil, daha akıllı savaş.
+UI_Progression/Skill.CaravanUltimate.Name	Kervan - Uzman
+UI_Progression/Skill.Category	Saldırı

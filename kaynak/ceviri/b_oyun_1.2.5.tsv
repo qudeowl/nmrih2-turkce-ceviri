@@ -1,0 +1,146 @@
+# Oyun surumu 1.2.5.0 (CL 538182, Steam build 26990904) ile gelen yeni arayuz satirlari.
+# Hell Mode (Cehennem Modu) arayuzu 2027'de acilacak ama metinleri bu surumde geldi.
+# Degistirici adlari ve aciklamalari resmi dillerde henuz cevrilmemis (Ingilizce);
+# zararsiz oldugu icin cevrildi.
+# Ayrica: Anma Duvari, gorsel filtreler, grafik ayarlari, National Guard ACU ve
+# Hell Scorched kozmetikleri, Pottsville B senaryosu (bira fabrikasi, mahzen, maden),
+# Hastane'nin yeni kanat senaryolari, PD45, "Ilac lazim" sesli komutu.
+Cosmetics_General/Cosmetic.Compass.NationalGuard	ACU Pusulası
+Cosmetics_General/Cosmetic.Facewear.HellScorched	Cehennem Yanığı İblis Maskesi
+Cosmetics_General/Cosmetic.Facewear.NationalGuard	ACU Balistik Gözlüğü
+Cosmetics_General/Cosmetic.Flashlight.NationalGuard	ACU El Feneri
+Cosmetics_General/Cosmetic.Footwear.HellScorched	Cehennem Yanığı Ayakkabı
+Cosmetics_General/Cosmetic.Footwear.NationalGuard	ACU Botu
+Cosmetics_General/Cosmetic.Gloves.HellScorched	Cehennem Yanığı El Sargısı
+Cosmetics_General/Cosmetic.Gloves.NationalGuard	ACU Balistik Eldiveni
+Cosmetics_General/Cosmetic.Headware.HellScorched	Cehennem Yanığı Baş Sargısı
+Cosmetics_General/Cosmetic.Headware.NationalGuard	ACU Devriye Şapkası
+Cosmetics_General/Cosmetic.Headware.SantaHat	Noel Baba Şapkası
+Cosmetics_General/Cosmetic.Legwear.HellScorched	Cehennem Yanığı Pantolon
+Cosmetics_General/Cosmetic.Legwear.NationalGuard	ACU Pantolonu
+Cosmetics_General/Cosmetic.Logo.HellScorched	Cehennem Yanığı Pentagram
+Cosmetics_General/Cosmetic.Logo.NationalGuard	ACU Amerikan Bayrağı
+Cosmetics_General/Cosmetic.Pattern.HellScorched	Cehennem Yanığı Pentagramlar
+Cosmetics_General/Cosmetic.Torso.HellScorched	Cehennem Yanığı Panço
+Cosmetics_General/Cosmetic.Torso.NationalGuard	ACU FLC Yeleği
+Cosmetics_General/DLC.NationalGuard	Ulusal Muhafız ACU Paketi
+Items_General/Item.SMG.PD45.Description	Kazan & Bergholz GmbH, bu .45 ACP kişisel savunma hafif makineli tabancasını diplomatik ve kişisel güvenlik uzmanlarının ihtiyaçlarını karşılamak için üretti.
+Items_General/Item.SMG.PD45.Name	PD45
+Items_General/ObjectiveItem.Key.SkeletonKey	İskelet Anahtarı
+Narrative_General/Objective.Map02.Brewery.BreweryTall	Binanın İçinden Geç
+Narrative_General/Objective.Map02.Brewery.CryptEnter	Mezar Mahzenine Gir
+Narrative_General/Objective.Map02.Brewery.CryptGateUnlock	Mahzen Kapısının Kilidini Aç
+Narrative_General/Objective.Map02.Brewery.CryptGraveDate	Mezarları Ara ve Tarihleri Gir
+Narrative_General/Objective.Map02.Brewery.CryptSkeletonKey	İskelet Anahtarını Al
+Narrative_General/Objective.Map02.Brewery.EnterMine	Madene Gir
+Narrative_General/Objective.Map02.Brewery.ExitMine	Madenden Çık
+Narrative_General/Objective.Map02.Brewery.GetinsideBrewery	Bira Fabrikasına Gir
+Narrative_General/Objective.Map02.Brewery.InitiateOverload	Aşırı Yüklemeyi Başlat
+Narrative_General/Objective.Map02.Brewery.OpenValves	Vanaları Aç
+Narrative_General/Objective.Map02.Brewery.OverloadVats	Mayalama Kazanlarını Aşırı Yükle
+Narrative_General/Objective.Map02.Brewery.Scientist	Bilim İnsanının Kaydını Bul
+Narrative_General/Objective.Map02.Brewery.UnlockShutter	Depo Kepenklerinin Kilidini Aç
+Narrative_General/Objective.Map05.Hospital.Admin.DisableBothFloors	Birden Fazla Kattaki Güvenlik Düğümlerini Yok Et
+Narrative_General/Objective.Map05.Hospital.North.MachineRoomEntrance	Bakım Odası Kapılarının Mührünü Aç
+Narrative_General/Objective.Map05.Hospital.North.MachineRoomPower	Kuzey Kanadına Elektriği Geri Getir
+Narrative_General/Objective.Map05.Hospital.North.SecurityKey	Güvenlik Anahtarını Al
+Narrative_General/Objective.Map05.Hospital.North.SprinklersOn	Yangının Sönmesini Bekle
+Narrative_General/Objective.Map05.Hospital.North.SprinklerWiring	Yangın Söndürme Sisteminin Kablolarını Onar
+Narrative_General/Objective.Map05.Hospital.South.Circuit1	Acil Kapatma Kodunu Gir
+Narrative_General/Objective.Map05.Hospital.South.Circuit2	Kapıya Güç Vermek İçin Kabloları Baypas Et
+Narrative_General/Objective.Map05.Hospital.South.DownloadPatients	Hasta Dosyalarını Bilgisayar Terminallerinden İndir
+Narrative_General/POI.Map02.Pottsville.Crypt	Mezar Mahzeni
+Narrative_General/POI.Map11.Mall.Location.AppalachiaOutdoors	Appalachia Outdoors
+Narrative_General/POI.Map11.Mall.Location.Cinema	Sinema
+Narrative_General/POI.Map11.Mall.Location.DawnvilleGallery	Dawnville Galerisi
+Narrative_General/POI.Map11.Mall.Location.FoodCourt	Yemek Katı
+Narrative_General/POI.Map11.Mall.Location.PixelPalace	Pixel Palace
+Narrative_General/POI.Map11.Mall.Location.TornBoarder	Torn Boarder
+Narrative_General/POI.Map11.Mall.Location.TransistorLodge	Transistor Lodge
+Online_General/UI.HellMode.CurrentMap	GEÇERLİ HARİTA
+Online_General/UI.HellMode.MapDataNotFound	Harita verisi bulunamadı.
+Online_General/UI.HellMode.ModeName	Cehennem Modu
+Online_General/UI.HellMode.Modifiers	Değiştiriciler
+Online_General/UI.HellMode.NotAllowed.Local	Cehennem Modu gereksinimlerini karşılamıyorsun.
+Online_General/UI.HellMode.NotAllowed.LocalNightmareExtractions	Cehennem Moduna girmek için Kâbus zorluğunda daha fazla tahliye yapman gerekiyor.
+Online_General/UI.HellMode.NotAllowed.LocalRescueBeacon	Cehennem Moduna girmek için Kurtarma Fenerini teçhizatından çıkarmalısın.
+Online_General/UI.HellMode.NotAllowed.LocalResponderLevel	Müdahalecinin seviyesi Cehennem Moduna girmek için çok düşük.
+Online_General/UI.HellMode.NotAllowed.LocalResponderRetirements	Cehennem Moduna girmek için daha fazla müdahaleciyi emekli etmelisin.
+Online_General/UI.HellMode.NotAllowed.PartyMember	Bir ya da daha fazla ekip üyesi Cehennem Modu gereksinimlerini karşılamıyor.
+UI_General/Home.HellModeTab	Cehennem Modu
+UI_General/Home.MemorialWallTab	Anma Duvarı
+UI_General/UI.Audio.Description.HallucinationsVolume	Halüsinasyon efektlerinin ses seviyesini ayarlar.
+UI_General/UI.Audio.Volume.HallucinationsVolume	Halüsinasyon Ses Seviyesi
+UI_General/UI.Graphics.BloodDecalQuantity	Kan Lekesi Miktarı
+UI_General/UI.Graphics.Description.BloodDecalQuantity	İzin verilen kalıcı kan lekesi sayısı. Performansı etkileyebilir.
+UI_General/UI.Graphics.Description.GoreQuantity	İzin verilen kalıcı kan ve doku efekti sayısı. Performansı etkileyebilir.
+UI_General/UI.Graphics.Description.RagdollQuantity	İzin verilen kalıcı ceset sayısı. Performansı etkileyebilir.
+UI_General/UI.Graphics.Description.VisualFilter	Oyun deneyiminin atmosferini değiştirmek için bir görsel filtre seç.
+UI_General/UI.Graphics.General.VisualFilter	Görsel Filtre
+UI_General/UI.Graphics.General.VisualFilter.BlackAndWhite	Siyah Beyaz
+UI_General/UI.Graphics.General.VisualFilter.Default	Varsayılan
+UI_General/UI.Graphics.General.VisualFilter.FoundFootage	VHS
+UI_General/UI.Graphics.GoreQuantity	Kan Efekti Miktarı
+UI_General/UI.Graphics.RagdollQuantity	Ceset Miktarı
+UI_General/UI.HellModeRequirement.CharacterLevel	Karakter Seviyesi {0}
+UI_General/UI.HellModeRequirement.NightmareExtractions	{0} başarılı Kâbus tahliyesi
+UI_General/UI.HellModeRequirement.RescueBeacon	Kurtarma Feneri kuşanılmamış
+UI_General/UI.HellModeRequirement.RetirementCount	En az {Count}|plural(one={Count} karakter,other={Count} karakter) emekli edilmiş
+UI_General/UI.MainMenu.EnterHellMode	Cehenneme Gir
+UI_General/UI.MainMenu.ExitHellMode	Cehennemden Çık
+UI_General/UI.MainMenu.HellModeMMClosed	Herkese açık sıra {Timer} sonra açılıyor
+UI_General/UI.MainMenu.HellModeMMOpen	Herkese açık sıra {Timer} daha açık
+UI_General/UI.MainMenu.HellModeRequirements	Cehennem Modu Gereksinimleri
+UI_General/UI.Shop.Error.TooManyRequests	Bunu çok hızlı yapıyorsun. Lütfen biraz bekle ve tekrar dene.
+UI_General/UI.Shop.HellCurrencyName	Cehennem Jetonu
+UI_General/UI.Shop.PurchaseWithHellTokens	Cehennem Jetonuyla Satın Al
+UI_General/UI.Stats.Extractions.Successful.Hell	Cehennem Tahliyeleri
+UI_General/UI.Stats.Extractions.Successful.Hell.Desc	Cehennem zorluğunda başarılı bir Görevlendirmeden sağ çıkma sayısı
+UI_General/UI.Visibility.Preset.Hell	Cehennem
+UI_General/UI.Visibility.Setting.Hell	Cehennem Modu
+UI_Interactions/InteractionHint.Valve.NeedsValve	Vana Gerekiyor
+UI_Interactions/InteractionHint.Valve.PlaceValve	Vanayı Yerleştir
+UI_Progression/Customization.BlockedWhileMatchmaking	Eşleştirme sürerken karakter özelleştirme kullanılamaz.
+UI_Progression/Difficulty.Title.Hell	Cehennem
+UI_Progression/HellMode.Modifier.DBNODebuff.Description	Ayağa kaldırılmak maksimum canı 34 azaltır. Oyuncular 4 kez yere düştükten sonra kalıcı olarak ölür.
+UI_Progression/HellMode.Modifier.DBNODebuff.Title	Değirmen Taşı
+UI_Progression/HellMode.Modifier.EarlyExtractRules.Description	Erken tahliye ancak oyuncuların yarısı öldükten sonra kullanılabilir hâle gelir.
+UI_Progression/HellMode.Modifier.EarlyExtractRules.Title	Ölüme Terk
+UI_Progression/HellMode.Modifier.FasterZombies.Description	Zombilerin hareket hızı %10 artar
+UI_Progression/HellMode.Modifier.FasterZombies.Title	Daha Hızlı Zombiler
+UI_Progression/HellMode.Modifier.HeadshotOnly.Description	Yakın dövüş ve ateşli silahlar yalnızca kafa atışıyla hasar verebilir.
+UI_Progression/HellMode.Modifier.HeadshotOnly.Title	Ya Kafa Ya Hiç
+UI_Progression/HellMode.Modifier.LessExplosives.Description	Patlayıcıların ortaya çıkma oranı %60 azalır
+UI_Progression/HellMode.Modifier.LessExplosives.Title	Koltuk Değneği Yok
+UI_Progression/HellMode.Modifier.LessItemSpawn.Description	Silahların ortaya çıkma oranı %60, cephanenin %45 azalır
+UI_Progression/HellMode.Modifier.LessItemSpawn.Title	Daha Az Eşya
+UI_Progression/HellMode.Modifier.LessMedkits.Description	İlk yardım çantalarının ortaya çıkma oranı %60 azalır
+UI_Progression/HellMode.Modifier.LessMedkits.Title	Sağlık Kıtlığı
+UI_Progression/HellMode.Modifier.MorePrimes.Description	Üstün zombilerin ortaya çıkma oranı %200 artar
+UI_Progression/HellMode.Modifier.MorePrimes.Title	Daha Çok Üstün
+UI_Progression/HellMode.Modifier.MoreShamblers.Description	Sendeleyenlerin ortaya çıkma oranı %200 artar
+UI_Progression/HellMode.Modifier.MoreShamblers.Title	Daha Çok Sendeleyen
+UI_Progression/HellMode.Modifier.NoMedkits.Description	Haritada ilk yardım çantası yok. Diğer tıbbi eşyalar yine de çıkabilir.
+UI_Progression/HellMode.Modifier.NoMedkits.Title	İlk Yardım Çantası Yok
+UI_Progression/HellMode.Modifier.SelfExplosiveDamage.Description	Patlayıcıların sana daha fazla hasar verir.
+UI_Progression/HellMode.Modifier.SelfExplosiveDamage.Title	Patlayıcılardan Kendine Daha Çok Hasar
+UI_Progression/HellMode.Modifier.ZomDamageIncrease.Description	Zombi saldırıları %75 daha fazla hasar verir
+UI_Progression/HellMode.Modifier.ZomDamageIncrease.Title	Artan Zombi Hasarı
+UI_Progression/Loadout.BlockedWhileMatchmaking	Eşleştirme sürerken teçhizat özelleştirme kullanılamaz.
+UI_Progression/MemorialWall.Header.Level	Seviye
+UI_Progression/MemorialWall.Header.MissionsCompleted	Tamamlanan Görevler
+UI_Progression/MemorialWall.Header.Name	Müdahaleci Adı
+UI_Progression/MemorialWall.Header.NightmareRuns	Kâbus Görevleri
+UI_Progression/MemorialWall.Header.Status	Durum
+UI_Progression/MemorialWall.Header.SuppliesCollected	Toplanan Malzeme
+UI_Progression/MemorialWall.Header.Time	Zaman
+UI_Progression/MemorialWall.Header.ZombiesKilled	Öldürülen Zombiler
+UI_Progression/MemorialWall.Screen.Empty	Kaybedilen ya da emekli edilen müdahaleci yok.
+UI_Progression/MemorialWall.Screen.Error	Anma duvarı yüklenirken bir hata oluştu.
+UI_Progression/MemorialWall.Screen.Title	Anma Duvarı
+UI_Progression/MemorialWall.Status.Deceased	Hayatını Kaybetti
+UI_Progression/MemorialWall.Status.Retired	Emekli
+UI_Progression/Progression.DifficultyModifier.SelfExplosiveDamage.1	Patlayıcıların sana çok az hasar verir.
+UI_Progression/UI.WeeklyAssignment.HellExtract.Name	Cehennem Modunda tahliye ol
+Voice_General/VO.Command.Label.NeedMeds	İlaç lazım
+Voice_General/VO.Command.Text.NeedMeds	İlaca ihtiyacım var!

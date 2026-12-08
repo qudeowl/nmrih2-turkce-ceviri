@@ -1,0 +1,140 @@
+UI_General/UI.EndOfMatch.DifficultyBonus	Zorluk Çarpanı
+UI_General/UI.EndOfMatch.MissionCompleted	Görev Tamamlandı
+UI_General/UI.EndOfMatch.MissionDuration.Format	SÜRE: {Duration}
+UI_General/UI.EndOfMatch.MissionFailed	Görev Başarısız
+UI_General/UI.EndOfMatch.MissionInProgress	Görev Devam Ediyor
+UI_General/UI.EndOfMatch.OperatorResults.CanRespawn	Yeniden Doğacak
+UI_General/UI.EndOfMatch.OperatorResults.Dead	Hayatını Kaybetti
+UI_General/UI.EndOfMatch.OperatorResults.EarlyExtracted	Terk Etti
+UI_General/UI.EndOfMatch.OperatorResults.LeftBehind	Geride Kaldı
+UI_General/UI.EndOfMatch.Progression.Rewards	Ödüller
+UI_General/UI.EndOfMatch.Progression.Rewards.Next	Sonraki Ödül
+UI_General/UI.EndOfMatch.RoundEndCountdown	Tur {seconds} saniye içinde bitiyor...
+UI_General/UI.EndOfMatch.Spectating.Format	{PlayerName} İzleniyor
+UI_General/UI.EndOfMatch.TotalCreditsEarned	Kazanılan Toplam Kredi
+UI_General/UI.EndOfMatch.TotalCriticalSupplies	Ekibin Tahliye Ettiği Toplam Kritik Malzeme
+UI_General/UI.EndofMatch.TotalSupplies	Ekibin Tahliye Ettiği Toplam Malzeme
+UI_General/UI.FeedbackandReport	Hata Bildir/Geri Bildirim
+UI_General/UI.Format.DangerLevel	Sektör Tehlikesi: {DangerLevel}
+UI_General/UI.Format.ObjectiveProgress.Absolute	({Current}/{Maximum})
+UI_General/UI.Format.ObjectiveProgress.Percent	({Current})
+UI_General/UI.GameModePreferences.Description	Eşleştirme, oyun modu tercihlerine öncelik verir. Kısa sürede maç bulunamazsa oyun modu fark etmeksizin herhangi bir maça katılırsın.
+UI_General/UI.GameModePreferences.List	Tercih Edilen Oyun Modu:
+UI_General/UI.GameModePreferences.Title	Oyun Modu Tercihleri
+UI_General/UI.Gameplay.AimAssist.Header	Nişan Yardımı
+UI_General/UI.Gameplay.Camera.CameraStrength	Kamera Hareket Gücü
+UI_General/UI.Gameplay.Camera.CameraStrength.Description	Kameranın eylemleri ne ölçüde takip edeceğini etkiler.
+UI_General/UI.Gameplay.Camera.Header	Kamera
+UI_General/UI.Gameplay.Controller.ControllerAimSensitivity	Nişan Hassasiyeti
+UI_General/UI.Gameplay.Controller.ControllerSensitivity	Hassasiyet
+UI_General/UI.Gameplay.Controller.Header	Kumanda
+UI_General/UI.Gameplay.Description.AimAssist	Kumanda kullanırken Nişan Yardımı'nı etkinleştirir.\nNişan yardımı, düşmanların hayati bölgelerine nişan alırken hassasiyetini yavaşlatır.
+UI_General/UI.Gameplay.Description.AutoRefill	İstiflenebilir eşyalar kullanıldığında otomatik olarak yeniden doldurulur.
+UI_General/UI.Gameplay.Description.AutoSort	Envanterdeki eşyaları otomatik olarak sıralar.
+UI_General/UI.Gameplay.Description.ControllerSensitivity	Kumandanın genel hassasiyetini ayarlar.
+UI_General/UI.Gameplay.Description.EquipPreviousItem	Elin boş olduğunda önceki eşyayı otomatik olarak kuşanır.
+UI_General/UI.Gameplay.Description.MouseAimSensitivity	Nişan alma hassasiyetini ayarlar.
+UI_General/UI.Gameplay.Description.MouseSensitivity	Farenin genel hassasiyetini ayarlar.
+UI_General/UI.Gameplay.Description.MouseSensitivityConsole	Genel hassasiyeti ayarlar.
+UI_General/UI.Gameplay.Description.Quickslot1	Belirli bir eşya türüne atanabilir.
+UI_General/UI.Gameplay.Description.QuickSlot2	Belirli bir eşya türüne atanabilir.
+UI_General/UI.Gameplay.Description.QuickSlot3	Belirli bir eşya türüne atanabilir.
+UI_General/UI.Gameplay.Description.QuickSlot4	Belirli bir eşya türüne atanabilir.
+UI_General/UI.Gameplay.Description.QuickslotPreferences	Hızlı yuva yönetimi ayarlarını yapılandırır.
+UI_General/UI.Gameplay.Description.ToggleAim	Nişan almanın basılı tutmak yerine aç/kapat şeklinde çalışmasını sağlar.
+UI_General/UI.Gameplay.Description.ToggleCompass	Pusulanın basılı tutmak yerine aç/kapat şeklinde çalışmasını sağlar.
+UI_General/UI.Gameplay.Description.ToggleCrouch	Eğilmenin basılı tutmak yerine aç/kapat şeklinde çalışmasını sağlar.
+UI_General/UI.Gameplay.Description.ToggleSprint	Koşmanın basılı tutmak yerine aç/kapat şeklinde çalışmasını sağlar.
+UI_General/UI.Gameplay.EquipPreviousItemOnEmptyHand	El Boşken Önceki Eşyayı Kuşan
+UI_General/UI.Gameplay.General.DoubleTapThreshold	Çift Dokunma Eşiği
+UI_General/UI.Gameplay.General.LongPressThreshold	Uzun Basma Eşiği
+UI_General/UI.Gameplay.General.SelectRegion	Bölge Seç
+UI_General/UI.Gameplay.General.SortBack	Sırt Çantasını Otomatik Sırala
+UI_General/UI.Gameplay.General.ToggleAim	Nişanı Aç/Kapat
+UI_General/UI.Gameplay.General.ToggleCompass	Pusulayı Aç/Kapat
+UI_General/UI.Gameplay.General.ToggleCrouch	Eğilmeyi Aç/Kapat
+UI_General/UI.Gameplay.General.ToggleSprint	Koşmayı Aç/Kapat
+UI_General/UI.Gameplay.Input.Header	Giriş
+UI_General/UI.Gameplay.KBM.Header	Klavye ve Fare
+UI_General/UI.Gameplay.KBM.MouseAimSensitivity	Fare Nişan Hassasiyeti
+UI_General/UI.Gameplay.KBM.MouseInvertYAxis	Bakış Y Eksenini Ters Çevir
+UI_General/UI.Gameplay.KBM.MouseInvertYAxis.Description	Nişan alırken Y eksenini ters çevirir.
+UI_General/UI.Gameplay.KBM.MouseSensitivity	Fare Hassasiyeti
+UI_General/UI.GrabResponse.Mash	HIZLI BAS
+UI_General/UI.Graphics.AnimationQuality	Animasyon Kalitesi
+UI_General/UI.Graphics.AntiAliasQuality	Kenar Yumuşatma Kalitesi
+UI_General/UI.Graphics.Description.AmbientOcclusion	Köşelerdeki gölge derinliğini artırır.
+UI_General/UI.Graphics.Description.AnimationQuality	Animasyonlardaki detayı kontrol eder.
+UI_General/UI.Graphics.Description.Bloom	Parlak nesnelerin etrafındaki ışımayı ayarlar.
+UI_General/UI.Graphics.Description.ChromaticAberration	Sinematik bir etki için nesne kenarlarındaki renk sapmasını taklit eder.
+UI_General/UI.Graphics.Description.DepthOfField	Sinematik etkiler için odak bulanıklığını kontrol eder.
+UI_General/UI.Graphics.Description.EffectQuality	Görsel efektlerin kalitesini ayarlar (patlama, duman vb.).
+UI_General/UI.Graphics.Description.FoliageDensity	Bitki örtüsünün yoğunluğunu ayarlar.
+UI_General/UI.Graphics.Description.GIQuality	Aydınlatma kalitesini ayarlar.
+UI_General/UI.Graphics.Description.GoreQuality	Kan ve doku efektlerindeki detay seviyesini belirler.
+UI_General/UI.Graphics.Description.LensFlares	Parlak kaynaklardan gelen ışık parlamalarını taklit eder.
+UI_General/UI.Graphics.Description.MotionBlur	Hızlı hareket eden nesnelere bulanıklık ekler.
+UI_General/UI.Graphics.Description.PhysicsQuality	Fiziksel etkileşimlerdeki gerçekçiliği ayarlar.
+UI_General/UI.Graphics.Description.PostProcessQuality	Genel son işleme efektlerini etkiler.
+UI_General/UI.Graphics.Description.Quality	Dokular, efektler ve detay seviyeleri dâhil tüm grafik ögelerini kapsayacak şekilde oyunun genel görsel kalitesini belirler.
+UI_General/UI.Graphics.Description.ReflectionQuality	Yüzeylerdeki yansımaların kalitesini kontrol eder.
+UI_General/UI.Graphics.Description.ShaderQuality	Yüzey gölgelendiricilerinin karmaşıklığını etkiler.
+UI_General/UI.Graphics.Description.ShadowQuality	Gölgelerin detayını ve yumuşaklığını belirler.
+UI_General/UI.Graphics.Description.TextureQuality	Yüzey dokularının çözünürlüğünü etkiler.
+UI_General/UI.Graphics.Description.ToneMapperSharpen	Görüntü netliğini ve detayını ayarlar.
+UI_General/UI.Graphics.Description.ViewDistance	Nesnelerin ne kadar uzaktan render edileceğini kontrol eder.
+UI_General/UI.Graphics.Description.Vignette	Ekranın köşelerine vinyet ekler.
+UI_General/UI.Graphics.Description.VolumetricsQuality	Sis ve duman render'ını etkiler.
+UI_General/UI.Graphics.EffectQuality	Efekt Kalitesi
+UI_General/UI.Graphics.FoliageDensity	Bitki Yoğunluğu
+UI_General/UI.Graphics.General.Quality	Grafik Kalitesi
+UI_General/UI.Graphics.General.Quality.Custom	Özel
+UI_General/UI.Graphics.General.Quality.High	Yüksek
+UI_General/UI.Graphics.General.Quality.Low	Düşük
+UI_General/UI.Graphics.General.Quality.Medium	Orta
+UI_General/UI.Graphics.General.Quality.Off	Kapalı
+UI_General/UI.Graphics.General.Quality.Ultra	Ultra
+UI_General/UI.Graphics.General.Quality.VeryHigh	Çok Yüksek
+UI_General/UI.Graphics.GIQuality	Küresel Aydınlatma Kalitesi
+UI_General/UI.Graphics.GoreQuality	Kan Efekti Kalitesi
+UI_General/UI.Graphics.Header	Grafikler
+UI_General/UI.Graphics.PhysicsQuality	Fizik Kalitesi
+UI_General/UI.Graphics.PostProcess.AmbientOcclusion	Ortam Gölgeleme
+UI_General/UI.Graphics.PostProcess.Bloom	Işıma
+UI_General/UI.Graphics.PostProcess.ChromaticAberration	Renk Sapması
+UI_General/UI.Graphics.PostProcess.DepthOfField	Alan Derinliği
+UI_General/UI.Graphics.PostProcess.Header	Son İşleme
+UI_General/UI.Graphics.PostProcess.LensFlares	Lens Parlaması
+UI_General/UI.Graphics.PostProcess.MotionBlur	Hareket Bulanıklığı
+UI_General/UI.Graphics.PostProcess.ToneMapperSharpen	Keskinlik
+UI_General/UI.Graphics.PostProcess.Vignette	Vinyet
+UI_General/UI.Graphics.PostProcessQuality	Son İşleme Kalitesi
+UI_General/UI.Graphics.ReflectionQuality	Yansıma Kalitesi
+UI_General/UI.Graphics.ResolutionScale	Çözünürlük Ölçeği
+UI_General/UI.Graphics.ShaderQuality	Gölgelendirici Kalitesi
+UI_General/UI.Graphics.ShadowQuality	Gölge Kalitesi
+UI_General/UI.Graphics.TextureQuality	Doku Kalitesi
+UI_General/UI.Graphics.ViewDistance	Görüş Mesafesi
+UI_General/UI.Graphics.VolumetricsQuality	Hacimsel Efekt Kalitesi
+UI_General/UI.HintPrompt.DropItem	Eşyayı Bırak
+UI_General/UI.HintPrompt.HealthStatusCheck	Can ve Durum Kontrolü
+UI_General/UI.HintPrompt.InspectWeapon	Silahı İncele
+UI_General/UI.HintPrompt.Kick	Tekmele
+UI_General/UI.HintPrompt.LeftAttack	Sol Saldırı
+UI_General/UI.HintPrompt.OpenInventory	Envanter
+UI_General/UI.HintPrompt.Ping	İşaretle
+UI_General/UI.HintPrompt.QuickAttackFromLeft	Hızlı Saldırı (Sağ)
+UI_General/UI.HintPrompt.Reload	Doldur
+UI_General/UI.HintPrompt.RespawnPending	Takviye için hedefleri tamamla
+UI_General/UI.HintPrompt.RightAttack	Sağ Saldırı
+UI_General/UI.HintPrompt.Scoreboard	Skor Tablosu
+UI_General/UI.HintPrompt.StatusCheck	Cephane Kontrolü
+UI_General/UI.HintPrompt.StrongAttackFromRight	Güçlü Saldırı (Sol)
+UI_General/UI.HintPrompt.Suicide	Kendini Feda Etmeyi Aç/Kapat
+UI_General/UI.HintPrompt.Throw	Fırlat
+UI_General/UI.HintPrompt.ToggleCompass	Hedefler ve İşaretler
+UI_General/UI.HintPrompt.ToggleFlashlight	El Feneri
+UI_General/UI.HintPrompt.ToggleMap	Haritayı Aç
+UI_General/UI.HintPrompt.Unload	Boşalt
+UI_General/UI.HomeScreen.ComingSoon.Description	Pennsylvania CRC, CRC Federal Müdürlüğü'nden gerekli talep yetkisine sahip değil.\n\nYetki talep edildi, yanıt bekleniyor...
+UI_General/UI.HomeScreen.ComingSoon.Title	Yetki Bekleniyor

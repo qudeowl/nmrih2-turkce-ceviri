@@ -1,0 +1,155 @@
+UI_General/UI.SocialMenu.FriendList.Squad	Ekip
+UI_General/UI.SocialMenu.FriendsAndSquad	Arkadaşlar ve Ekip
+UI_General/UI.SocialMenu.InviteList.AddFriend	Arkadaşının kodunu buraya ekle ve İstek Gönder'e bas
+UI_General/UI.SocialMenu.InviteList.Blocked	Engellenen Kullanıcılar
+UI_General/UI.SocialMenu.InviteList.Blocked.Empty	Engellenen Kullanıcı Yok
+UI_General/UI.SocialMenu.InviteList.Blocked.Label	Engellenen kullanıcılar sana arkadaşlık veya ekip daveti gönderemez
+UI_General/UI.SocialMenu.InviteList.Empty	Bekleyen davet yok
+UI_General/UI.SocialMenu.InviteList.Friend.Incoming	Gelen Arkadaşlık İstekleri
+UI_General/UI.SocialMenu.InviteList.Friend.Incoming.Empty	Gelen Arkadaşlık İsteği Yok
+UI_General/UI.SocialMenu.InviteList.Friend.Outgoing	Bekleyen Giden Arkadaşlık İstekleri
+UI_General/UI.SocialMenu.InviteList.Friend.Outgoing.Empty	Bekleyen Giden Arkadaşlık İsteği Yok
+UI_General/UI.SocialMenu.InviteList.RecentPlayer	Son Oynananlar
+UI_General/UI.SocialMenu.InviteList.Squad	Ekip Davetleri
+UI_General/UI.SocialMenu.InviteList.Squad.Empty	Ekip Daveti Yok
+UI_General/UI.SocialMenu.Invites	Bekleyen Davetler
+UI_General/UI.SocialMenu.Phonebook.AddFriend	Arkadaş Ekle
+UI_General/UI.SocialMenu.Phonebook.InviteCode	Arkadaş Kodun
+UI_General/UI.SocialMenu.Phonebook.InviteFriend	Arkadaş Davet Et
+UI_General/UI.SocialMenu.PhonebookAddError	Girilen kod geçersizdi.
+UI_General/UI.SocialMenu.PhonebookSuccess	Oyuncu eklendi! Karşı taraf da seni eklediğinde arkadaş olacaksınız.
+UI_General/UI.SocialMenu.RefreshPhonebookDescription	Yeni bir Arkadaş Kodu oluşturmak mevcut kodunu devre dışı bırakır. Arkadaş Listen bundan etkilenmez ama kimse eski kodunu artık kullanamaz.
+UI_General/UI.SocialMenu.RefreshPhonebookTitle	Yeni Arkadaş Kodu Oluştur
+UI_General/UI.SocialMenu.ReportUI.Checkbox.Cheating	Hile
+UI_General/UI.SocialMenu.ReportUI.Checkbox.Griefing	Oyun Bozma
+UI_General/UI.SocialMenu.ReportUI.Checkbox.Harrassment	Taciz
+UI_General/UI.SocialMenu.ReportUI.Checkbox.OffensiveLanguage	Saldırgan Dil
+UI_General/UI.SocialMenu.ReportUI.Checkbox.OffensiveName	Saldırgan Veya Uygunsuz İsim
+UI_General/UI.SocialMenu.ReportUI.Checkbox.Other	Diğer
+UI_General/UI.SocialMenu.ReportUI.DescriptionHeader	Lütfen buraya bir açıklama yaz. En fazla 360 karakter
+UI_General/UI.SocialMenu.ReportUI.PostReport	Bildirimin için teşekkürler
+UI_General/UI.SocialMenu.ReportUI.ReportFailed.Format	Bildirim gönderilemedi, lütfen tekrar dene. Sebep: {reason}
+UI_General/UI.SocialMenu.ReportUI.Submit	Bildirimi Gönder
+UI_General/UI.SocialMenu.ReportUI.Subtitle	Lütfen birini seç
+UI_General/UI.SocialMenu.ReportUI.Title.Format	{player} Oyuncusunu Bildir
+UI_General/UI.SocialMenu.Squad.EmptySlot.Format	Ekip Yuvası {index}
+UI_General/UI.SoloMode.NoCreditsDescription	Tek Kişilik Antrenmanda Kredi verilmez
+UI_General/UI.SoloMode.NoXPDescription	Tek Kişilik Antrenmanda deneyim verilmez
+UI_General/UI.SoloModePopup.Text.01	Tek Kişilik Antrenmanda oyunu kendi başına deneyimle.
+UI_General/UI.SoloModePopup.Text.02	Tek Kişilik Antrenman, Çevrimiçi ilerleyişine sayılmaz. İstatistiklere veya başarımlara katkıda bulunmaz.
+UI_General/UI.SoloModePopup.Text.03	Ayrıca ölünce veya oyundan çıkınca karakterler kaybolmaz.
+UI_General/UI.SoloModePopup.Title	Tek Kişilik Antrenman
+UI_General/UI.Spectate.Respawn.PointsRemaining	Kalan Yeniden Doğma Hakkı: {0}
+UI_General/UI.Spectator.ChangeViewTarget	Görüş Hedefini Değiştir
+UI_General/UI.Spectator.NextViewType	Sonraki Görüş Türü
+UI_General/UI.Spectator.ShowEndScreen	Bitiş Ekranını Göster
+UI_General/UI.StartGame	Başlatmak için
+UI_General/UI.Stats.Extractions.Successful	Sağ Çıkılan Görevlendirmeler
+UI_General/UI.Stats.Extractions.Successful.Desc	Başarılı bir Görevlendirmeden sağ çıkma sayısı
+UI_General/UI.Stats.Extractions.Successful.Nightmare	Kâbus Tahliyeleri
+UI_General/UI.Stats.Extractions.Successful.Nightmare.Desc	Kâbus zorluğunda başarılı bir Görevlendirmeden sağ çıkma sayısı
+UI_General/UI.Stats.Medal.Bronze	Bronz
+UI_General/UI.Stats.Medal.Gold	Altın
+UI_General/UI.Stats.Medal.Next	{NextTier} kademesine ulaşmak için {Amount} değerine eriş
+UI_General/UI.Stats.Medal.Silver	Gümüş
+UI_General/UI.Stats.Objectives.Completed	Tamamlanan Hedefler
+UI_General/UI.Stats.Objectives.Completed.Desc	Tamamlanan hedef sayısı
+UI_General/UI.Stats.Revives.Given	Ayağa Kaldırılan Müdahaleciler
+UI_General/UI.Stats.Revives.Given.Desc	Ayağa kaldırılan müdahaleci sayısı
+UI_General/UI.Stats.Supplies.Extracted	Kurtarılan Malzemeler
+UI_General/UI.Stats.Supplies.Extracted.Desc	CRC için kurtarılan toplam malzeme
+UI_General/UI.SupplyItemType.Hero	Kahraman Malzeme Eşyası
+UI_General/UI.SupplyItemType.Large	Büyük Malzeme Eşyası
+UI_General/UI.SupplyItemType.Medium	Orta Malzeme Eşyası
+UI_General/UI.SupplyItemType.Small	Küçük Malzeme Eşyası
+UI_General/UI.TitleScreen.Start	Başlamak için {Key} tuşuna bas
+UI_General/UI.ToolTipUnlock	Sonraki uzman yetenek {level}. seviyede açılır ve rastgele yetenek havuzuna eklenir.
+UI_General/UI.Tutorial.QuitToMainMenu	Ana Menüye dönülsün mü?
+UI_General/UI.Unstuck.InProgress	Sıkışma çözülüyor...
+UI_General/UI.Unstuck.Tooltip	Sıkıştıysan müdahalecini son kullanılabilir yeniden doğma noktasına ışınlar.
+UI_General/UI.Unstuck.Unavailable	{CooldownDuration} içinde sıkışma çözme
+UI_General/UI.Visibility.Description.CompassOnly	Uyarı veren çoğu arayüz ögesini yalnızca Pusula açıkken gösterir.
+UI_General/UI.Visibility.Description.CountUpTimer	Maçta geçirilen süreyi takip eder.
+UI_General/UI.Visibility.Description.Custom	Gösterilecek arayüz ögelerinin kullanıcı tarafından seçilmesine izin verir.
+UI_General/UI.Visibility.Description.DefaultUI	Ekranda gösterilen standart kullanıcı arayüzü.
+UI_General/UI.Visibility.Description.DynamicGroup	Grup üyeleri hakkında bilgi gösterir.
+UI_General/UI.Visibility.Description.ExtractionCountdown	Tahliye olayları ve uyarıları için bir sayaç gösterir.
+UI_General/UI.Visibility.Description.ExtractionMarker	Hedef dışı işaretlerin konumunu belirtir (Tahliye ve Malzeme Bırakma).
+UI_General/UI.Visibility.Description.FullUI	Uyarı veren tüm arayüz ögelerini her zaman gösterir.
+UI_General/UI.Visibility.Description.GrabWidget	Yakalanmadan kurtulmak için etkileşim uyarısı gösterir.
+UI_General/UI.Visibility.Description.Healthbar	Oyuncunun can durumunu gösterir.
+UI_General/UI.Visibility.Description.InputGuide	Kullanılabilir eylemleri ilgili tuş bilgisiyle birlikte gösterir.
+UI_General/UI.Visibility.Description.InputGuideConsole	Kullanılabilir eylemleri ilgili düğme bilgisiyle birlikte gösterir.
+UI_General/UI.Visibility.Description.InteractionsUI	Eşyalara ve etkileşimli ögelere nişan alırken bilgileri ve olası etkileşimleri gösterir.
+UI_General/UI.Visibility.Description.InventoryQuickslots	Envanter Hızlı Yuvalarını gösterir.
+UI_General/UI.Visibility.Description.InventorySlots	Bir eşya alındığında veya envanter içeriği değiştiğinde mevcut envanter yuvalarını ve boş alanı gösterir.
+UI_General/UI.Visibility.Description.InWorldPOI	Oyun dünyasındaki ilgi noktası hedeflerinin işaretlerini, onların içindeyken gösterir.
+UI_General/UI.Visibility.Description.LocationUI	Yeni bir alana girildiğinde mevcut konumu gösterir.
+UI_General/UI.Visibility.Description.LootCarousel	Yağma uyarılarını ve ilgi bölgesi tamamlama uyarılarını gösterir.
+UI_General/UI.Visibility.Description.MainObjectiveMarkers	Oyun dünyasındaki ana hedeflerin işaretlerini gösterir.
+UI_General/UI.Visibility.Description.MatchStartDifficulty	Maçın başında zorluk seviyesini gösterir.
+UI_General/UI.Visibility.Description.MinimalistUI	Hem HUD hem Pusuladaki çoğu arayüz ögesini tamamen gizler.
+UI_General/UI.Visibility.Description.Nameplates	Karakterlerin üzerinde oyuncu isimlerini gösterir.
+UI_General/UI.Visibility.Description.NarratorComms	Oyuncunun aldığı CRC (anlatıcı) iletişimleri için arayüz gösterir.
+UI_General/UI.Visibility.Description.NetworkIcon	HUD üzerinde ağ durumunu belirten bir simge gösterir.
+UI_General/UI.Visibility.Description.Objectives	Mevcut hedefleri gösterir.
+UI_General/UI.Visibility.Description.OtherPlayerIcons	Diğer müdahalecilerin konumlarını haritada gösterir.
+UI_General/UI.Visibility.Description.ReloadUI	Doldurma sırasında cephane sayısını gösterir.
+UI_General/UI.Visibility.Description.SelfInteractionsUI	Eşyaları kendi üzerinde kullanırken bilgileri ve olası etkileşimleri gösterir.
+UI_General/UI.Visibility.Description.StaminaBar	Oyuncunun dayanıklılık seviyesini gösterir.
+UI_General/UI.Visibility.Description.StatusCheck	Cephane Kontrolünde silahtaki ve sırt çantasındaki cephane sayısını gösterir.
+UI_General/UI.Visibility.Description.SuppliesCounter	Yeni bir malzeme eşyası alındığında malzeme puanını gösterir.
+UI_General/UI.Visibility.Description.TextChat	Sohbet kaydını gösterir.
+UI_General/UI.Visibility.Description.ToasterAlert	Gelen bildirimleri ekranın sağ üst köşesinde geçici olarak gösterir.
+UI_General/UI.Visibility.Description.TutorialHints	Öğretici uyarılarını nişangâhın yakınında gösterir.
+UI_General/UI.Visibility.Description.VOIPUI	Duyabildiğin konuşmacıların isimlerini HUD'da gösterir.
+UI_General/UI.Visibility.OptionTitle.CountUpTimer	Maç Süre Sayacı
+UI_General/UI.Visibility.OptionTitle.DynamicGroup	Dinamik Grup
+UI_General/UI.Visibility.OptionTitle.ExtractionCountdown	Tahliye Geri Sayımı ve Uyarıları
+UI_General/UI.Visibility.OptionTitle.ExtractionMarker	Hedef Dışı İşaretler
+UI_General/UI.Visibility.OptionTitle.GrabWidget	Yakalanma Uyarısı
+UI_General/UI.Visibility.OptionTitle.Healthbar	Can Çubuğu
+UI_General/UI.Visibility.OptionTitle.InputGuide	Giriş Rehberi
+UI_General/UI.Visibility.OptionTitle.InteractionsUI	Etkileşim Uyarıları
+UI_General/UI.Visibility.OptionTitle.InventoryQuickslots	Envanter Hızlı Yuvaları
+UI_General/UI.Visibility.OptionTitle.InventorySlots	Envanter Yuvaları
+UI_General/UI.Visibility.OptionTitle.InWorldPOI	Dünya İçi İlgi Noktası İşaretleri
+UI_General/UI.Visibility.OptionTitle.LocationUI	Konum Uyarısı
+UI_General/UI.Visibility.OptionTitle.LootCarousel	Yağma ve Tamamlama Uyarıları
+UI_General/UI.Visibility.OptionTitle.MainObjectiveMarkers	Dünya İçi Hedef İşaretleri
+UI_General/UI.Visibility.OptionTitle.MatchStartDifficulty	Maç Başlangıç Zorluğu
+UI_General/UI.Visibility.OptionTitle.Nameplates	İsim Etiketleri
+UI_General/UI.Visibility.OptionTitle.NarratorComms	CRC Anlatıcı İletişimi
+UI_General/UI.Visibility.OptionTitle.NetworkIcon	Ağ Simgeleri
+UI_General/UI.Visibility.OptionTitle.Objectives	Hedef Kaydı
+UI_General/UI.Visibility.OptionTitle.OtherPlayerIcons	Diğer Oyuncu Harita Simgeleri
+UI_General/UI.Visibility.OptionTitle.ReloadUI	Doldurma Arayüzü
+UI_General/UI.Visibility.OptionTitle.SelfInteractionsUI	Kendine Etkileşim Uyarıları
+UI_General/UI.Visibility.OptionTitle.StaminaBar	Dayanıklılık Çubuğu
+UI_General/UI.Visibility.OptionTitle.StatusCheck	Cephane Kontrolü
+UI_General/UI.Visibility.OptionTitle.SuppliesCounter	Malzeme Sayacı
+UI_General/UI.Visibility.OptionTitle.TextChat	Yazılı Sohbet
+UI_General/UI.Visibility.OptionTitle.ToasterAlert	Açılır Bildirimler
+UI_General/UI.Visibility.OptionTitle.TutorialHints	Öğretici İpucu Uyarıları
+UI_General/UI.Visibility.OptionTitle.VOIPUI	Sesli Sohbet Konuşmacıları
+UI_General/UI.Visibility.Preset.CompassOnly	Sadece Pusula
+UI_General/UI.Visibility.Preset.Custom	Özel
+UI_General/UI.Visibility.Preset.DefaultUI	Varsayılan Arayüz
+UI_General/UI.Visibility.Preset.FullUI	Tam Arayüz
+UI_General/UI.Visibility.Preset.MinimalistUI	Minimal Arayüz
+UI_General/UI.Visibility.Preset.Nightmare	Kâbus
+UI_General/UI.Visibility.Setting.AlwaysShow	Her Zaman Göster
+UI_General/UI.Visibility.Setting.HeaderTitle	Oyun Arayüzü Görünürlüğü
+UI_General/UI.Visibility.Setting.NeverShow	Asla Gösterme
+UI_General/UI.Visibility.Setting.Nightmare	Kâbus Modu
+UI_General/UI.Visibility.Setting.PresetDescription	Bir görünürlük hazır ayarı seç ya da özelleştirmek için Özel'i seç.
+UI_General/UI.Visibility.Setting.PresetTitle	Görünürlük Hazır Ayarı
+UI_General/UI.Visibility.Setting.ShowInCompass	Pusula Açıkken Göster
+UI_General/UI.Welcome.01	Erken Erişim'de oynayarak oyunun gelişimine destek verdiğin için teşekkürler!
+UI_General/UI.Welcome.02	1.0 sürümünü birlikte şekillendirme fırsatı bulurken, yakında çıkacak No More Room in Hell 2'ye bu erken bakıştan keyif almanı umuyoruz.
+UI_General/UI.Welcome.03	Erken Erişim'deki No More Room in Hell 2 hâlâ üzerinde çalışılan bir yapımdır. Birçok özellik, içerik ve genel iyileştirme aktif geliştirme aşamasındadır ve kimliğine dair bazı unsurlar henüz mevcut değildir. Geri bildirimlerinin desteğiyle oyunun bu yıl gerçekleşecek 1.0 çıkışına doğru hızla gelişip iyileşmesini dört gözle bekliyoruz.
+UI_General/UI.Welcome.04	Oyunun hikâyesi zamanla açılacak. Her harita, oyunun kapsayıcı hikâyesinde yeni bir bölümü temsil edecek. Güncellemeler hem içerik hem de anlatı bağlamı getirecek. Virüs ve insanlığın ölülere karşı verdiği mücadele hakkında daha fazlasını öğreneceksin.
+UI_General/UI.Welcome.05	Neyin iyileştirilmesini istediğini anlamamıza yardım et! Seninle birlikte destansı ve etkileşimli bir zombi sineması deneyimini inceden inceye şekillendirmeyi dört gözle bekliyoruz.
+UI_General/UI.Welcome.06	CRC'ye katıl ve direnişin parçası ol!
+UI_General/UI.Welcome.07	CRC'ye Katıl
+UI_General/Yes	Evet

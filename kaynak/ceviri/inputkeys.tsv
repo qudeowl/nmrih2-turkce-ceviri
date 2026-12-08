@@ -1,0 +1,29 @@
+InputKeys/AnyKey	Herhangi bir tuş
+InputKeys/SpaceBar	Boşluk Tuşu
+InputKeys/SpaceBarShort	Boşluk
+InputKeys/LeftMouseButton	Sol Fare Tuşu
+InputKeys/RightMouseButton	Sağ Fare Tuşu
+InputKeys/MiddleMouseButton	Orta Fare Tuşu
+InputKeys/ThumbMouseButton	Fare Yan Tuşu
+InputKeys/ThumbMouseButton2	Fare Yan Tuşu 2
+InputKeys/MouseScrollUp	Fare Tekerleği Yukarı
+InputKeys/MouseScrollDown	Fare Tekerleği Aşağı
+InputKeys/MouseWheelAxis	Fare Tekerleği Ekseni
+InputKeys/MouseSubCategory	Fare
+InputKeys/LeftShift	Sol Shift
+InputKeys/RightShift	Sağ Shift
+InputKeys/LeftControl	Sol Ctrl
+InputKeys/RightControl	Sağ Ctrl
+InputKeys/LeftAlt	Sol Alt
+InputKeys/RightAlt	Sağ Alt
+InputKeys/LeftCommand	Sol Cmd
+InputKeys/RightCommand	Sağ Cmd
+InputKeys/Up	Yukarı Ok
+InputKeys/Down	Aşağı Ok
+InputKeys/Left	Sol Ok
+InputKeys/Right	Sağ Ok
+InputKeys/LeftBracket	Sol Köşeli Ayraç
+InputKeys/RightBracket	Sağ Köşeli Ayraç
+InputKeys/RightParantheses	Sağ Parantez
+InputKeys/GamepadSubCategory	Kumanda
+InputKeys/Global_Pause	Genel Duraklat

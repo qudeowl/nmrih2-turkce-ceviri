@@ -1,0 +1,88 @@
+Items_General/Object.Usable.Computer.01	Bilgisayar Klavyesi
+Items_General/Object.Usable.Computer.02	Terminal
+Items_General/Object.Usable.CrankWheel.01	Manivela Çarkı
+Items_General/Object.Usable.CrankWheel.02	Vana Çarkı
+Items_General/Object.Usable.KeycardReader	Kart Okuyucu
+Items_General/Object.Usable.RespawnRadio	CRC Takviye Bağlantısı
+Items_General/Object.Usable.SecurityGateControl	Güvenlik Kapısı Kontrolü
+Items_General/Object.Usable.SecurityPanel	Güvenlik Sistemi Paneli
+Items_General/Object.Usable.Switch.01	Şalter
+Items_General/Object.Window	Pencere
+Items_General/ObjectiveItem.Broadway.Bonfire	Tamamlanmamış Ateş
+Items_General/ObjectiveItem.Broadway.BrokenPanel	Bozuk Panel
+Items_General/ObjectiveItem.Broadway.BrokenValve	Bozuk Vana
+Items_General/ObjectiveItem.Broadway.C4	C4 Patlayıcı
+Items_General/ObjectiveItem.Broadway.Destructible	Yıkılabilir Duvar
+Items_General/ObjectiveItem.Broadway.Wooden Plank	Ağır Ahşap Tahta
+Items_General/ObjectiveItem.BrokenCondenser	Bozuk Kondansatör
+Items_General/ObjectiveItem.BrokenElectricalParts	Bozuk Elektrik Paneli
+Items_General/ObjectiveItem.BrokenValve	Bozuk Su Pompası
+Items_General/ObjectiveItem.Condenser	Kondansatör
+Items_General/ObjectiveItem.Debris	Moloz
+Items_General/ObjectiveItem.ElectricalParts	Elektrik Parçaları
+Items_General/ObjectiveItem.Fuse_Pullout.Description	Elektrik panolarında ve ekipmanlarda kullanılan 100 amperlik buşonlu sigorta.
+Items_General/ObjectiveItem.Fuse_Pullout.Name	Buşonlu Sigorta
+Items_General/ObjectiveItem.GasCan.Description	Jeneratörleri ve diğer makineleri çalıştırmak için kullanılır.
+Items_General/ObjectiveItem.GasCan.Name	Yakıt Bidonu
+Items_General/ObjectiveItem.Hospital.AirFilter	Hava Filtresi
+Items_General/ObjectiveItem.Hospital.MissingFilter	Eksik Hava Filtresi
+Items_General/ObjectiveItem.Hospital.TruckDoor	Kamyon Bölmesi
+Items_General/ObjectiveItem.Key.Modern.Map01.Filtration.Description	Kömür Santraline Su Arıtma girişinin anahtarı.
+Items_General/ObjectiveItem.Key.Modern.Map01.Filtration.Name	Arıtma Giriş Anahtarı
+Items_General/ObjectiveItem.Key.Modern.Map01.GasStation.Description	Benzin İstasyonu ofis kapısının anahtarı
+Items_General/ObjectiveItem.Key.Modern.Map01.GasStation.Name	Benzin İstasyonu Ofis Kapısı
+Items_General/ObjectiveItem.Key.Modern.Map01.Substation.Description	Kömür Santraline Elektrik Trafo Merkezi girişinin anahtarı.
+Items_General/ObjectiveItem.Key.Modern.Map01.Substation.Name	Trafo Merkezi Giriş Anahtarı
+Items_General/ObjectiveItem.Key.Modern.Map01.Trainyard.Description	Kömür Santraline Tren Deposu girişinin anahtarı.
+Items_General/ObjectiveItem.Key.Modern.Map01.Trainyard.Name	Tren Deposu Giriş Anahtarı
+Items_General/ObjectiveItem.LockdownCode	Güvenlik Karantina Kodu
+Items_General/ObjectiveItem.MaintenanceLockdownKeycard	Bakım Kartı
+Items_General/ObjectiveItem.Pottsville.Bolt	Kilit Makası
+Items_General/ObjectiveItem.Pottsville.ElectricalPanel	Elektrik Paneli
+Items_General/ObjectiveItem.Pottsville.Hack	Demir Testeresi
+Items_General/ObjectiveItem.Pottsville.MidtownGate	Midtown Geçidi
+Items_General/ObjectiveItem.Pottsville.Pliers	Kombine Pense
+Items_General/ObjectiveItem.Pottsville.RadioCallBook	CRC Çağrı Defteri
+Items_General/ObjectiveItem.Pottsville.Research	Araştırma Diski
+Items_General/ObjectiveItem.Pottsville.ScientistResearch	Bilim İnsanı Araştırma Diski
+Items_General/ObjectiveItem.Pottsville.WaterSample	Su Numune Alıcı
+Items_General/ObjectiveItem.PowerPlant.BioScanner	Biyo Tarayıcı
+Items_General/ObjectiveItem.Valve	Vana
+Items_General/ObjectiveItem.Waldo.AccessCode	Erişim Kodu
+Items_General/ObjectiveItem.Waldo.BoatWaterPump	Tekne Su Pompası
+Items_General/ObjectiveItem.Waldo.BoatWaterPumpPart	Tekne Su Pompası Parçası
+Items_General/ObjectiveItem.Waldo.BrokenWaterPump	Bozuk Su Pompası
+Items_General/ObjectiveItem.Waldo.ConveyorBelt	Konveyör Bandı
+Items_General/ObjectiveItem.Waldo.Medicine	İlaç
+Items_General/ObjectiveItem.Waldo.MissingRailSpike	Eksik Ray Çivisi
+Items_General/ObjectiveItem.Waldo.MissingRailTie	Eksik Demiryolu Rayı
+Items_General/ObjectiveItem.Waldo.RailSpike	Ray Çivisi
+Items_General/ObjectiveItem.Waldo.RailTie	Demiryolu Rayı
+Items_General/ObjectiveItem.Waldo.Tools	Aletler
+Items_General/ObjectiveItem.Waldoboro.S2.ExplosiveSpot	Yapısal Zayıf Nokta
+Items_General/PropaneTank.Name	Patlayıcı Tüp
+Items_General/Suppiles.Category.Clinical	Klinik Malzemeleri
+Items_General/Suppiles.Category.PP	Bilişim Malzemeleri
+Items_General/Supplies.Camp	CRC için değerli Kamp Malzemeleri
+Items_General/Supplies.Category.Camp	Kamp Malzemeleri
+Items_General/Supplies.Clinical	CRC için değerli Klinik Malzemeleri
+Items_General/Supplies.Computing	CRC için değerli Bilişim Malzemeleri
+Items_General/Supplies.Stack.Hero	Kritik Malzeme Eşyaları
+Items_General/Supplies.Stack.Hero.Description	CRC için son derece değerli, çeşitli Malzeme Eşyalarından oluşan koleksiyon.
+Items_General/Supplies.Stack.Large	Büyük Malzeme Eşyaları
+Items_General/Supplies.Stack.Large.Description	CRC için yüksek değerli, çeşitli Malzeme Eşyalarından oluşan koleksiyon.
+Items_General/Supplies.Stack.Medium	Orta Malzeme Eşyaları
+Items_General/Supplies.Stack.Medium.Description	CRC için ortalama değerli, çeşitli Malzeme Eşyalarından oluşan koleksiyon.
+Items_General/Supplies.Stack.Small	Küçük Malzeme Eşyaları
+Items_General/Supplies.Stack.Small.Description	CRC için düşük değerli, çeşitli Malzeme Eşyalarından oluşan koleksiyon.
+Items_General/Supplies.Value.Hero	Kritik Malzeme Eşyası
+Items_General/Supplies.Value.Large	Büyük Malzeme Eşyası
+Items_General/Supplies.Value.Medium	Orta Malzeme Eşyası
+Items_General/Supplies.Value.Small	Küçük Malzeme Eşyası
+Items_General/Vehicle.Caravan	Karavan
+Items_General/Vehicle.Hatchback	Hatchback
+Items_General/Vehicle.PoliceCar	Polis Arabası
+Items_General/Vehicle.Sedan	Sedan
+Items_General/Vehicle.SUV	Arazi Aracı
+Items_General/Vehicle.Truck	Kamyon
+Items_General/Vehicle.Van	Minibüs

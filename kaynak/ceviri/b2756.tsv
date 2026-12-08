@@ -1,0 +1,133 @@
+UI_Interactions/Clue.NotDiscovered	İPUCU KEŞFEDİLMEDİ
+UI_Interactions/EarlyExtraction	Erken Tahliye
+UI_Interactions/EarlyExtraction.ActivateEarlyExtraction	Erken Tahliyeyi Etkinleştir
+UI_Interactions/EarlyExtraction.CannotBeUsed	Terk Edilemez
+UI_Interactions/FastRope.Interact	Halatla İn
+UI_Interactions/Interaction.Barricade	Barikat Kur
+UI_Interactions/Interaction.Barricade.Barricading	Tahta Ekle
+UI_Interactions/Interaction.Barricade.Pulling	Tahta Sök
+UI_Interactions/Interaction.Carry	Taşı
+UI_Interactions/Interaction.Close	Kapat
+UI_Interactions/Interaction.CollectSample	Numune Al
+UI_Interactions/Interaction.CureReady	Tedavi Hazır
+UI_Interactions/Interaction.Disable	Devre Dışı Bırak
+UI_Interactions/Interaction.Drop	Bırak
+UI_Interactions/Interaction.DropAll	Hepsini Bırak
+UI_Interactions/Interaction.DropOff	Teslim et
+UI_Interactions/Interaction.DynamicGroup.GroupUp	Gruplaş
+UI_Interactions/Interaction.Equip	Kuşan
+UI_Interactions/Interaction.Fill	Doldur
+UI_Interactions/Interaction.Fuel_Puddle	Yakıt Birikintisi
+UI_Interactions/Interaction.Hold	Basılı Tut
+UI_Interactions/Interaction.HoldRemove	Çıkar
+UI_Interactions/Interaction.Insert	Tak
+UI_Interactions/Interaction.Interact	Etkileş
+UI_Interactions/Interaction.Light	Yak
+UI_Interactions/Interaction.Navigate	Gezin
+UI_Interactions/Interaction.Open	Aç
+UI_Interactions/Interaction.Pickup	Al
+UI_Interactions/Interaction.Pickup.Ammo	Cephane Al
+UI_Interactions/Interaction.Pickup.Weapon	Silah Al
+UI_Interactions/Interaction.Place	Yerleştir
+UI_Interactions/Interaction.Press	Bas
+UI_Interactions/Interaction.Read	Oku
+UI_Interactions/Interaction.Restart	Yeniden Başlat
+UI_Interactions/Interaction.Revive	Ayağa Kaldır
+UI_Interactions/Interaction.SearchCorpse	Ara
+UI_Interactions/Interaction.SwapItem	Değiştir
+UI_Interactions/Interaction.SynthesizeCure	Tedavi Sentezle
+UI_Interactions/Interaction.SynthesizingCure	Tedavi Sentezleniyor
+UI_Interactions/Interaction.Take	Al
+UI_Interactions/Interaction.TakeAmmo	Cephane Al
+UI_Interactions/Interaction.TakeAmmoHint	Cephane kalmadı
+UI_Interactions/Interaction.TapInsert	Tak
+UI_Interactions/Interaction.TapInsertHoldRemove	Tak, Çıkarmak İçin Basılı Tut
+UI_Interactions/Interaction.TapInteractHoldPickup	Almak için basılı tut
+UI_Interactions/Interaction.TapPickupHoldStripAmmo	Al, cephane almak için basılı tut
+UI_Interactions/Interaction.Use	Kullan
+UI_Interactions/Interaction.UseGeneTherapy	Gen Tedavisi Kullan
+UI_Interactions/Interaction.UseOnSelf	Kullan (kendine)
+UI_Interactions/Interaction.Widget.Firearm.Ammo	Cephane
+UI_Interactions/Interaction.Widget.StatusMeter.RequestHelp	Yardım İste
+UI_Interactions/InteractionHint.AirFilter.Part	Hava Filtresi Gerekiyor
+UI_Interactions/InteractionHint.Boatpump.Part	Tekne Pompası Parçası Gerekiyor
+UI_Interactions/InteractionHint.C4.Part	C4 Patlayıcı Gerekiyor
+UI_Interactions/InteractionHint.Condendor	Kondansatör Gerekiyor
+UI_Interactions/InteractionHint.Door.Barricaded	Barikatlı
+UI_Interactions/InteractionHint.Door.ObjectiveLocked	Açmak için hedefleri tamamla
+UI_Interactions/InteractionHint.Door.RequiresPower	Kapı için elektrik gerekiyor
+UI_Interactions/InteractionHint.Door.YouNeedAKey	Kilitli
+UI_Interactions/InteractionHint.ElectricalPanel.Part	Elektrik Parçaları Gerekiyor
+UI_Interactions/InteractionHint.Fusebox.RequireFuse	Sigorta gerekiyor
+UI_Interactions/InteractionHint.Generator.NeedFuel	Yakıt Gerekiyor
+UI_Interactions/InteractionHint.Generator.ObjectiveLocked	Önceki adımı tamamla
+UI_Interactions/InteractionHint.InventoryFull	Envanter Dolu
+UI_Interactions/InteractionHint.RailRoadRail.Part	Demiryolu Rayı Gerekiyor
+UI_Interactions/InteractionHint.WaterPump.Valve	Vana Gerekiyor
+UI_Interactions/InteractionHint.WiringMinigame.ObjectiveLocked	Önceki adımı tamamla
+UI_Interactions/Map.Clear	Temizle
+UI_Interactions/Map.ExtractionPoint	Tahliye Noktası
+UI_Interactions/Map.Markers	İşaretler
+UI_Interactions/Map.ObjectiveMarker	Hedef İşareti
+UI_Interactions/Map.Ping	İşaretle
+UI_Interactions/Map.PingUpdate	Bir konum işaretlendi
+UI_Interactions/Map.POIMarker	İlgi Noktası İşareti
+UI_Interactions/Minigame.Broadway.Logbook.DiversityStreet.Delta	Delta Tarafı
+UI_Interactions/Minigame.Broadway.Logbook.DiversityStreet.Omega	Omega Tarafı
+UI_Interactions/Minigame.Broadway.Logbook.MedicalClinic.Friday	Cuma
+UI_Interactions/Minigame.Broadway.Logbook.MedicalClinic.Monday	Pazartesi
+UI_Interactions/Minigame.Broadway.Logbook.MedicalClinic.Office	Ofise Eriş
+UI_Interactions/Minigame.Broadway.Logbook.MedicalClinic.Thursday	Perşembe
+UI_Interactions/Minigame.Broadway.Logbook.MedicalClinic.Tuesday	Salı
+UI_Interactions/Minigame.Broadway.Logbook.MedicalClinic.Wednesday	Çarşamba
+UI_Interactions/Minigame.Bunker.Logbook.Command.Alpha	Alpha
+UI_Interactions/Minigame.Bunker.Logbook.Command.Beta	Beta
+UI_Interactions/Minigame.Bunker.Logbook.Command.Delta	Delta
+UI_Interactions/Minigame.Bunker.Logbook.Command.Epsilon	Epsilon
+UI_Interactions/Minigame.Bunker.Logbook.Command.Gamma	Gamma
+UI_Interactions/Minigame.Bunker.Logbook.Command.Zeta	Zeta
+UI_Interactions/Minigame.Bunker.Logbook.EastGate	Doğu Kapısı
+UI_Interactions/Minigame.Bunker.Logbook.NorthGate	Kuzey Kapısı
+UI_Interactions/Minigame.Bunker.Logbook.SouthGate	Güney Kapısı
+UI_Interactions/Minigame.Bunker.Logbook.WestGate	Batı Kapısı
+UI_Interactions/Minigame.Checkpoint.Logbook.Entry.LiftLockdown	Karantinayı Kaldır
+UI_Interactions/Minigame.Codebook.Title	Şifre Defteri
+UI_Interactions/Minigame.CodeInput.Description	Kodu gir.
+UI_Interactions/Minigame.CodeInput.Title	Kod Girişi
+UI_Interactions/Minigame.ControlPanel.Description	3 panelin de hedef değerine ulaşmak için düğmeleri çevir.
+UI_Interactions/Minigame.ControlPanel.Title	Kontrol Paneli
+UI_Interactions/Minigame.FoodStorage.Logbook.Entry.Freezer	Dondurucuların Kilidini Aç
+UI_Interactions/Minigame.Generator.Description	Doğru anda tıklayarak beyaz imleci yeşil alana getir.
+UI_Interactions/Minigame.Generator.Title	Jeneratör
+UI_Interactions/Minigame.InputConsole.Description	Konsola doğru kodu gir
+UI_Interactions/Minigame.InputConsole.Title	Giriş Konsolu
+UI_Interactions/Minigame.Padlock.Description	Pimleri doğru sırayla ortala.
+UI_Interactions/Minigame.PadLock.Title	Asma Kilit
+UI_Interactions/Minigame.Powerplant.InputMonitor.Complete	Tamamlandı
+UI_Interactions/Minigame.Powerplant.InputMonitor.Initiate.Format	Başlat: [{SequenceTitle}]
+UI_Interactions/Minigame.Powerplant.InputMonitor.InProgress.Format	Devam ediyor: [{SequenceTitle}]
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.AutomateCooling	Soğutmayı Otomatikleştir
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.BootUp	Sistemi Başlat
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.CirculateAirflow	Hava Akışını Döndür
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.DeployGenerator	Jeneratörü Devreye Al
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.DeployRods	Çubukları İndir
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.EnableReactors	Reaktörleri Etkinleştir
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.HydrogenReboot	Hidrojen Yeniden Başlatma
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.LinkRotators	Rotorları Bağla
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.OpenValves	Vanaları Aç
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.SwitchTurbine	Türbini Değiştir
+UI_Interactions/Minigame.Powerplant.Logbook.Entry.WaterSupply	Su Beslemesi
+UI_Interactions/Minigame.Radio.Description	WASD kullanarak mavi ve sarı radyo dalgalarını üst üste gelecek şekilde hizala.
+UI_Interactions/Minigame.Radio.Title	Telsiz
+UI_Interactions/Minigame.RangerStation.Logbook.Entry.Radio12	Telsiz 1 ve 2
+UI_Interactions/Minigame.RangerStation.Logbook.Entry.Radio24	Telsiz 3 ve 4
+UI_Interactions/Minigame.Wiring.Description	SADECE eşleşen kabloları bağla ve şalteri indir. Her kablonun eşi yoktur.
+UI_Interactions/Minigame.Wiring.Title	Kablo Kutusu
+UI_Interactions/Radio.ClueFrequency	[ÇAĞRI DEFTERİ FREKANSI]
+UI_Interactions/Radio.InteractP1	Radyo dalgasını ayarlamak için
+UI_Interactions/Radio.InteractP2	kullan
+UI_Interactions/Radio.SetFrequency	FREKANSI AYARLA:
+UI_Interactions/ResponderRespawn	Müdahaleci Yeniden Doğuşu
+UI_Interactions/ResponderRespawn.CannotBeUsed	Kullanılabilir takviye yok
+UI_Interactions/ResponderRespawn.Offline	Çevrimdışı
+UI_Interactions/ResponderRespawn.RedeployReinforcements	Takviyeleri yeniden gönder

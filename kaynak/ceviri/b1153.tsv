@@ -1,0 +1,140 @@
+Narrative_General/Objective.Map09.Bunker.EnterVIP	VIP Yaşam Alanına Gir
+Narrative_General/Objective.Map09.Bunker.ExitCommand	Merkezi Komutaya Çık
+Narrative_General/Objective.Map09.Bunker.FindBlast	Patlama Kapısını Bul
+Narrative_General/Objective.Map09.Bunker.FindC4	Barikatı Yok Etmek İçin C4 Bul
+Narrative_General/Objective.Map09.Bunker.FindPower	Elektrik Odasını Bul
+Narrative_General/Objective.Map09.Bunker.FollowLight	Kaçış Kapaklarına Giden Işıkları Takip Et
+Narrative_General/Objective.Map09.Bunker.Generators	Jeneratörleri Yeniden Başlat
+Narrative_General/Objective.Map09.Bunker.MoveDeeper	Raven Rock'ın derinlerine ilerle
+Narrative_General/Objective.Map09.Bunker.OpenBlast	Patlama Kapısını Aç
+Narrative_General/Objective.Map09.Bunker.OpenFuel	Yakıt Hatlarını Aç
+Narrative_General/Objective.Map09.Bunker.Powerup	Jeneratörlere Güç Ver
+Narrative_General/Objective.Map09.Bunker.PumpVent	Rezervuarı Açmak İçin Pompaları Yeniden Başlat
+Narrative_General/Objective.Map09.Bunker.ReachSurvivor	Hayatta Kalana Ulaş
+Narrative_General/Objective.Map09.Bunker.RebootCommand	Merkezi Komuta Konsolunu Yeniden Başlat
+Narrative_General/Objective.Map09.Bunker.RebootServer	Sunucuları Yeniden Başlat
+Narrative_General/Objective.Map09.Bunker.RedirectPressure	Basıncı Yönlendirmek İçin Vanaları Kullan
+Narrative_General/Objective.Map09.Bunker.RestartPower	Elektrik Sistemini Yeniden Başlat
+Narrative_General/Objective.Map09.Bunker.RestartVent	Havalandırma Sistemini Yeniden Başlat
+Narrative_General/Objective.Map09.Bunker.RestorePower	Elektriği Geri Getir
+Narrative_General/Objective.Map09.Bunker.RoutePower	Elektriği Raylara Geri Yönlendir
+Narrative_General/Objective.Map09.Bunker.Standback	Patlayıcılardan uzaklaş
+Narrative_General/Objective.Map09.Bunker.TrainHold	Tren Hazır Olana Kadar Dayan
+Narrative_General/Objective.Notification.Generic.GateOpen	Ana Geçit Açık
+Narrative_General/Objective.Notification.Generic.LockdownLifted	Güvenlik Karantinası Sona Erdi
+Narrative_General/Objective.Notification.Generic.LockdownLiftedMaintenance	Bakım Karantinası Kaldırıldı
+Narrative_General/Objective.Notification.Map01.GateOpenEast	Arıtma Geçidi Açık
+Narrative_General/Objective.Notification.Map01.GateOpenNorth	Tren Deposu Geçidi Açık
+Narrative_General/Objective.Notification.Map01.GateOpenWest	Trafo Merkezi Geçidi Açık
+Narrative_General/Objective.Notification.Map01.PowerPlantLockdown	Santral Karantinası Kaldırıldı
+Narrative_General/Objective.Tutorial.CombatMelee.Main	Yakın Dövüş Eğitimini Tamamla
+Narrative_General/Objective.Tutorial.Exit	Hazır Olduğunda Çık
+Narrative_General/Objective.Tutorial.Extract	Öğreticiyi Tamamlamak İçin Halatla İn
+Narrative_General/Objective.Tutorial.Firearms	Atış Poligonunda Zombi Öldür
+Narrative_General/Objective.Tutorial.Melee.FixDoor	Kapıyı Onar
+Narrative_General/Objective.Tutorial.Melee.Instruction	Doug'ın Talimatlarını İzle
+Narrative_General/Objective.Tutorial.Melee.KillZombie	Zombiyi Öldür
+Narrative_General/Objective.Tutorial.Melee.Medical	Bir Tıbbi Eşya Al
+Narrative_General/Objective.Tutorial.ObstacleCourse.HazardElectric	Elektrik Tehlikesini Devre Dışı Bırak
+Narrative_General/Objective.Tutorial.ObstacleCourse.HazardFire	Yangınları Söndür
+Narrative_General/Objective.Tutorial.ObstacleCourse.HazardGas	Zehirli Gazı Kapat
+Narrative_General/Objective.Tutorial.ObstacleCourse.Main	Engel Parkurunu Tamamla
+Narrative_General/Objective.Tutorial.ObstacleCourse.Parkour	Parkur Yolunu Aş
+Narrative_General/Objective.Tutorial.ReadNotes	Tüm Odalardaki Notları Oku
+Narrative_General/Objective.Tutorial.ReadNotesRoom	Notları Oku
+Narrative_General/POI.Map01.Forest.LookoutTower	Gözetleme Kulesi
+Narrative_General/POI.Map01.Forest.RadioStation	Radyo İstasyonu
+Narrative_General/POI.Map01.Forest.RangerStation	Korucu İstasyonu
+Narrative_General/POI.Map01.Forest.Sawmill	Kereste Fabrikası
+Narrative_General/POI.Map01.PowerPlant.AshFarm	Kül Sahası
+Narrative_General/POI.Map01.PowerPlant.Burnout	Yanmış Alan
+Narrative_General/POI.Map01.PowerPlant.Campfire	Kamp Ateşi
+Narrative_General/POI.Map01.PowerPlant.ControlCenter	Kontrol Merkezi
+Narrative_General/POI.Map01.PowerPlant.CoolingTower	Soğutma Kulesi
+Narrative_General/POI.Map01.PowerPlant.Filtration	Arıtma
+Narrative_General/POI.Map01.PowerPlant.Firestorm	Ateş Fırtınası
+Narrative_General/POI.Map01.PowerPlant.Flooded	Su Basmış
+Narrative_General/POI.Map01.PowerPlant.Reclaimer	Yığıcı-Alıcı
+Narrative_General/POI.Map01.PowerPlant.River	Nehir
+Narrative_General/POI.Map01.PowerPlant.RockFace	Kayalık
+Narrative_General/POI.Map01.PowerPlant.SecureLot	Güvenli Otopark
+Narrative_General/POI.Map01.PowerPlant.Substation	Trafo Merkezi
+Narrative_General/POI.Map01.PowerPlant.TrainTracks	Tren Rayları
+Narrative_General/POI.Map01.PowerPlant.Trainyard	Tren Deposu
+Narrative_General/POI.Map01.PowerPlant.Workshop	Atölye
+Narrative_General/POI.Map01.Transport.Bar	Bar
+Narrative_General/POI.Map01.Transport.Checkpoint	Kontrol Noktası
+Narrative_General/POI.Map01.Transport.GasStation	Benzin İstasyonu
+Narrative_General/POI.Map01.Transport.TrainStation	Tren İstasyonu
+Narrative_General/POI.Map01.Wetlands.Church	Kilise
+Narrative_General/POI.Map01.Wetlands.Farmhouse	Çiftlik Evi
+Narrative_General/POI.Map01.Wetlands.FieldHospital	Sahra Hastanesi
+Narrative_General/POI.Map01.Wetlands.SluiceGate	Savak Kapağı
+Narrative_General/POI.Map02.Pottsville.Bank	Banka
+Narrative_General/POI.Map02.Pottsville.Brewery	Bira Fabrikası
+Narrative_General/POI.Map02.Pottsville.BrightsPark	Brights Parkı
+Narrative_General/POI.Map02.Pottsville.Cemetery	Mezarlık
+Narrative_General/POI.Map02.Pottsville.CityHall	Belediye Binası
+Narrative_General/POI.Map02.Pottsville.CommunityCentre	Toplum Merkezi
+Narrative_General/POI.Map02.Pottsville.Construction	Şantiye
+Narrative_General/POI.Map02.Pottsville.Downtown	Şehir Meydanı
+Narrative_General/POI.Map02.Pottsville.GreenGrove	Green Grove
+Narrative_General/POI.Map02.Pottsville.GunStore	Silah Dükkânı
+Narrative_General/POI.Map02.Pottsville.Midtown	Midtown
+Narrative_General/POI.Map02.Pottsville.MidtownGate	Midtown Geçidi
+Narrative_General/POI.Map02.Pottsville.NorthStores	Kuzey Dükkânları
+Narrative_General/POI.Map02.Pottsville.OdlingPark	Oldlings Parkı
+Narrative_General/POI.Map02.Pottsville.ShadyPines	Shady Pines
+Narrative_General/POI.Map02.Pottsville.SouthStores	Güney Dükkânları
+Narrative_General/POI.Map02.Pottsville.WarMemorial	Savaş Anıtı
+Narrative_General/POI.Map03.Waldoboro.BoatHouse	Kayıkhane
+Narrative_General/POI.Map03.Waldoboro.Catacombs	Yeraltı Mezarı
+Narrative_General/POI.Map03.Waldoboro.Chapel	Şapel
+Narrative_General/POI.Map03.Waldoboro.Church	Kilise
+Narrative_General/POI.Map03.Waldoboro.ConstructionStore	İnşaat Hâlindeki Dükkân
+Narrative_General/POI.Map03.Waldoboro.ConvenienceStore	Bakkal
+Narrative_General/POI.Map03.Waldoboro.FoodStorage	Gıda Deposu
+Narrative_General/POI.Map03.Waldoboro.GasStation	Benzin İstasyonu
+Narrative_General/POI.Map03.Waldoboro.HardwareStore	Hırdavatçı
+Narrative_General/POI.Map03.Waldoboro.Hospital	Sahra Hastanesi
+Narrative_General/POI.Map03.Waldoboro.Library	Kütüphane
+Narrative_General/POI.Map03.Waldoboro.Morgue	Cenaze Evi
+Narrative_General/POI.Map03.Waldoboro.PawnShop	Rehinci
+Narrative_General/POI.Map03.Waldoboro.Pharmacy	Eczane
+Narrative_General/POI.Map03.Waldoboro.ReliefCenter	Yardım Merkezi
+Narrative_General/POI.Map03.Waldoboro.SportingStore	Spor Malzemeleri Mağazası
+Narrative_General/POI.Map03.Waldoboro.Trainyard	Tren Deposu
+Narrative_General/POI.Map04.Broadway.BroadwayStation	Broadway İstasyonu
+Narrative_General/POI.Map04.Broadway.Courthouse	Adliye
+Narrative_General/POI.Map04.Broadway.CRCSafeZone	CRC Güvenli Bölgesi
+Narrative_General/POI.Map04.Broadway.Diner	Lokanta
+Narrative_General/POI.Map04.Broadway.DiversityStreet	Diversity Caddesi
+Narrative_General/POI.Map04.Broadway.FireStation	İtfaiye
+Narrative_General/POI.Map04.Broadway.Garage	Tamirhane
+Narrative_General/POI.Map04.Broadway.Grocery	Market
+Narrative_General/POI.Map04.Broadway.MedicalClinic	Klinik
+Narrative_General/POI.Map04.Broadway.MovieTheatre	Sinema
+Narrative_General/POI.Map04.Broadway.NYCTransit	NYC Ulaşım
+Narrative_General/POI.Map04.Broadway.Sewers	Kanalizasyon
+Narrative_General/POI.Map04.Broadway.Subway	Metro
+Narrative_General/POI.Map05.Hospital.Admin	İdari Kanat
+Narrative_General/POI.Map05.Hospital.Courtyard	Avlu
+Narrative_General/POI.Map05.Hospital.ER	Acil Servis Koğuşu
+Narrative_General/POI.Map05.Hospital.ICU	Yoğun Bakım Koğuşu
+Narrative_General/POI.Map05.Hospital.Imaging	Görüntüleme Koğuşu
+Narrative_General/POI.Map05.Hospital.Morgue	Morg Kanadı
+Narrative_General/POI.Map05.Hospital.NorthWing1F	Kuzey Kanat 1. Kat
+Narrative_General/POI.Map05.Hospital.NorthWing2F	Kuzey Kanat 2. Kat
+Narrative_General/POI.Map05.Hospital.Rehab	Rehabilitasyon Koğuşu
+Narrative_General/POI.Map05.Hospital.SouthWing1F	Güney Kanat 1. Kat
+Narrative_General/POI.Map05.Hospital.SouthWing2F	Güney Kanat 2. Kat
+Narrative_General/POI.Map06.NOTLD.Sector	Butler İlçesi
+Narrative_General/POI.Map06.NOTLD.ZoneA	Çiftlik Evi
+Narrative_General/POI.Map06.NOTLD.ZoneB	Misafir Evi
+Narrative_General/POI.Map06.NOTLD.ZoneC	Ahır
+Narrative_General/POI.Map07.Flooded.Sector	Berks İlçesi
+Narrative_General/POI.Map07.Flooded.ZoneA	Kimya Fabrikası
+Narrative_General/POI.Map07.Flooded.ZoneB	Tren Deposu
+Narrative_General/POI.Map07.Flooded.ZoneC	Tamirhane
+Narrative_General/POI.Map08.Lighthouse.Sector	Cape Elizabeth
+Narrative_General/POI.Map08.Lighthouse.ZoneA	Deniz Feneri

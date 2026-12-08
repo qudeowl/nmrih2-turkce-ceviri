@@ -1,0 +1,38 @@
+# Oyun surumu 1.1.0.0 (CL 496569, Steam build 25251509) ile gelen yeni satirlar.
+# Yeni harita (Dawnville Mall), Pottsville ve Broadway icin yeni gorevler,
+# hastanenin daha once HICBIR dilde cevrilmeyen uc gorev satiri ve
+# etkinlik bonusu metinleri.
+Narrative_General/Broadcast.Map02.Downtown.S2AntennaPower	Antene Güç Veriliyor
+Narrative_General/Broadcast.Map04.Broadway.Antenna	Anten Başlatılıyor
+Narrative_General/MapIntro.Date.Mall	22 Eylül 2028
+Narrative_General/MapIntro.DaySince.Mall	9. Gün
+Narrative_General/MapIntro.Location.Mall	Allegheny İlçesi, Pennsylvania
+Narrative_General/MapIntro.Name.Mall	DAWNVILLE ALIŞVERİŞ MERKEZİ
+Narrative_General/MapIntro.Time.Mall	13:31
+Narrative_General/MapSelect.Mall	Ulusal Muhafızların Dawnville Alışveriş Merkezi yakınlarında hayatta kalanları kurtarmasına yardım et.
+Narrative_General/Mission.Map04.Broadway.Garage	Tamirhanenin Kilidini Aç
+Narrative_General/Objective.Map03.GasStation.MainPower	Benzin İstasyonunun Ana Elektriğini Geri Getir
+Narrative_General/Objective.Map03.Park.MainPower	Parkın Ana Elektriğini Geri Getir
+Narrative_General/Objective.Map03.Pottsville.S2.CC.EnterCC	Toplum Merkezine Gir ve Patlayıcıları Yerleştir
+Narrative_General/Objective.Map03.Pottsville.S2.CC.ExitCC	Toplum Merkezinden Çık
+Narrative_General/Objective.Map03.Pottsville.S2.CC.FindExplosives	Patlayıcıları Bul ve Yerleştir
+Narrative_General/Objective.Map03.Pottsville.S2.CC.UnlockCC	Toplum Merkezinin Kilidini Aç
+Narrative_General/Objective.Map03.Pottsville.S2.CC.UnlockFrontDoors	Giriş Kapılarının Kilidini Aç
+Narrative_General/Objective.Map03.Pottsville.S2.Downtown.ActivateAntenna	Anteni Etkinleştir
+Narrative_General/Objective.Map03.Pottsville.S2.Downtown.PowerAntenna	Antene Güç Ver
+Narrative_General/Objective.Map03.Pottsville.S2.Downtown.WaitAntenna	Antene Elektrik Gelmesini Bekle
+Narrative_General/Objective.Map03.Pottsville.S2.Midtown.Gunstore.Alarm	Alarm Sistemini Devre Dışı Bırak
+Narrative_General/Objective.Map03.Pottsville.S2.Midtown.Gunstore.FindBody	Silah Dükkânındaki Cesedi Bul
+Narrative_General/Objective.Map03.Pottsville.S2.Midtown.Gunstore.Keycard	Kartlı Anahtar İçin Cesedi Ara
+Narrative_General/Objective.Map03.Pottsville.S2.Midtown.Gunstore.RestorePower	Silah Dükkânının Elektriğini Geri Getir
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.InitialiseAntenna	Anteni Başlat
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.RestoreAntenna	Anteni Onar
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.WaitAntenna	Antenin Başlatılmasını Bekle
+Narrative_General/Objective.Map05.Hospital.Courtyard.SearchCourtyard	Yedek Filtre İçin Avluyu Ara
+Narrative_General/Objective.Map05.Hospital.EastWing.Lockdown	Güvenlik Karantinasını Sonlandır
+Narrative_General/Objective.Map05.Hospital.Wards.SearchBodies	Numune için cesetleri ara
+UI_General/UI.Customization.PendingChangesWarning	Kaydedilmemiş değişikliklerin var. Bunları iptal etmek istiyor musun?
+UI_General/UI.EndOfMatch.EventBonus	Bonus Etkinlik Çarpanı
+UI_Progression/UI.BonusEvent.AccountXP.Tooltip	Etkinlik Bonusu: {Multiplier}x Hesap XP
+UI_Progression/UI.BonusEvent.CharacterXP.Tooltip	Etkinlik Bonusu: {Multiplier}x Karakter XP
+UI_Progression/UI.BonusEvent.Credits.Tooltip	Etkinlik Bonusu: {Multiplier}x Kredi

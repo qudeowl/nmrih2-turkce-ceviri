@@ -1,0 +1,140 @@
+Narrative_General/Objective.Map03.Trainyard.TrainFuelValve	Tren Yakıt Vanasını Aç
+Narrative_General/Objective.Map03.Waldoboro.S2.Catacomb.ActivatePower	Yeraltı Mezarı Güç Ünitesini Etkinleştir
+Narrative_General/Objective.Map03.Waldoboro.S2.Catacomb.RepairBlue	Mavi Güç Kablolarını Onar
+Narrative_General/Objective.Map03.Waldoboro.S2.Catacomb.RepairCageBlue	Mavi Kafes Kablolarını Onar
+Narrative_General/Objective.Map03.Waldoboro.S2.Catacomb.RepairCageYellow	Sarı Kafes Kablolarını Onar
+Narrative_General/Objective.Map03.Waldoboro.S2.Catacomb.RepairYellow	Sarı Güç Kablolarını Onar
+Narrative_General/Objective.Map03.Waldoboro.S2.Catacomb.RestorePower	Yeraltı Mezarına Elektriği Geri Getir
+Narrative_General/Objective.Map03.Waldoboro.S2.Catacomb.StartBlue	Mavi Jeneratörü Çalıştır
+Narrative_General/Objective.Map03.Waldoboro.S2.Catacomb.StartYellow	Sarı Jeneratörü Çalıştır
+Narrative_General/Objective.Map03.Waldoboro.S2.Chapel.Activate	Şapel Dizisini Etkinleştir
+Narrative_General/Objective.Map03.Waldoboro.S2.Chapel.Clear	Şapel Girişini Temiz Tut
+Narrative_General/Objective.Map03.Waldoboro.S2.Chapel.Reconnect	Şapel Dizisini Yeniden Bağla
+Narrative_General/Objective.Map03.Waldoboro.S2.Church.Activate	Kilise Dizisini Etkinleştir
+Narrative_General/Objective.Map03.Waldoboro.S2.Church.Clear	Kiliseyi Temiz Tut
+Narrative_General/Objective.Map03.Waldoboro.S2.Church.Reconnect	Kilise Dizisini Yeniden Bağla
+Narrative_General/Objective.Map03.Waldoboro.S2.Foodstorage.C4	C4 Topla
+Narrative_General/Objective.Map03.Waldoboro.S2.Foodstorage.PlaceC4	C4'ü Taşıyıcı Kolonlara Yerleştir
+Narrative_General/Objective.Map03.Waldoboro.S2.Foodstorage.RigExplode	Gıda Deposunu Patlayıcıyla Donat
+Narrative_General/Objective.Map03.Waldoboro.S2.Funeral.Activate	Cenaze Evi Dizisini Etkinleştir
+Narrative_General/Objective.Map03.Waldoboro.S2.Funeral.Clear	Cenaze Evini Temiz Tut
+Narrative_General/Objective.Map03.Waldoboro.S2.Funeral.Reconnect	Cenaze Evi Dizisini Yeniden Bağla
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.ClearRail	Rayları Molozdan Temizle
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.Extraction	Tahliye Trenine Bin
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.PrepareExtraction	Tahliye Trenine İşaret Ver
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.RepairRail	Ray Güç Aktarım Ünitelerini Onar
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.RestoreContact	Ulaşım İdaresiyle Teması Yeniden Kur
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.RestorePower	İstasyona Elektriği Geri Getir
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.SearchBus	Güvenlik Anahtarı İçin Otobüsleri Ara
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.Shutter	Kepenk Geçersiz Kılmasını Etkinleştir
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.SwitchPower	Elektriği Raylara Aktar
+Narrative_General/Objective.Map04.Broadway.BroadwayStation.WaitExtraction	Tahliye Trenini Bekle
+Narrative_General/Objective.Map04.Broadway.Checkpoint.PassThrough	Kontrol Noktasından Geç
+Narrative_General/Objective.Map04.Broadway.CourtHouse.Detonate	C4'ü Patlat
+Narrative_General/Objective.Map04.Broadway.CourtHouse.Find1	C4 Bul
+Narrative_General/Objective.Map04.Broadway.CourtHouse.Find2	C4'ü Bul ve Yerleştir
+Narrative_General/Objective.Map04.Broadway.CourtHouse.Place1	C4'ü Adliyeye Yerleştir
+Narrative_General/Objective.Map04.Broadway.CourtHouse.Place2	C4'ü Yerleştir ve Patlat
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.ConfirmUpload	Dosya Yüklemelerini Onayla
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.FindDrives	Sabit Diskler İçin Dükkânları Ara
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.HardDrives	Sabit Diskleri Bul
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.Power	Bölgeye Elektriği Geri Getir
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.RepairTransformers	Trafoları Onar
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.RestoreDiner	Lokantanın İletişimini Yeniden Kur
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.RestoreRadio	Çağrı Defterini Bul ve Telsizi Ayarla
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.UploadFile1	1. Dosyayı Yükle
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.UploadFile2	2. Dosyayı Yükle
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.UploadFile3	3. Dosyayı Yükle
+Narrative_General/Objective.Map04.Broadway.CRCSafeZone.UploadFiles	CRC Dosyalarını Yükle
+Narrative_General/Objective.Map04.Broadway.DiversityStreet.Extraction	CRC Helikopterine Bin
+Narrative_General/Objective.Map04.Broadway.DiversityStreet.Ignite	Ateşi Patlayıcıyla Tutuştur
+Narrative_General/Objective.Map04.Broadway.DiversityStreet.OverrideSecurity	Sokak Güvenliğini Geçersiz Kıl
+Narrative_General/Objective.Map04.Broadway.DiversityStreet.PrepareExtraction	Tahliye Helikopterine İşaret Ver
+Narrative_General/Objective.Map04.Broadway.DiversityStreet.StokeBonfire	Ateşi Harla
+Narrative_General/Objective.Map04.Broadway.DiversityStreet.WaitExtraction	Tahliye Helikopterini Bekle
+Narrative_General/Objective.Map04.Broadway.FireStation.ClearZombies	Zombileri Temizle
+Narrative_General/Objective.Map04.Broadway.fireStation.Exit	2. Kat Kapısından Çık
+Narrative_General/Objective.Map04.Broadway.FireStation.RestorePower	İstasyon Elektriğini Geri Getir
+Narrative_General/Objective.Map04.Broadway.FireStation.SealDoors	1. Kat Kapılarını Kapat
+Narrative_General/Objective.Map04.Broadway.FireStation.SealWindows	1. Kat Pencerelerini Kapat
+Narrative_General/Objective.Map04.Broadway.FireStation.Secure	İtfaiyeyi Güvenceye Al
+Narrative_General/Objective.Map04.Broadway.Garage.Extinguish	Yangını Söndür
+Narrative_General/Objective.Map04.Broadway.Garage.PassThrough	Tamirhaneden Geç
+Narrative_General/Objective.Map04.Broadway.Garage.UnlockDoor	Arka Kapının Kilidini Aç
+Narrative_General/Objective.Map04.Broadway.GroceryStore.ClearZombies	Zombileri Temizle
+Narrative_General/Objective.Map04.Broadway.GroceryStore.Exit	Çatı Kapısından Çık
+Narrative_General/Objective.Map04.Broadway.GroceryStore.RestorePower	Mağaza Elektriğini Geri Getir
+Narrative_General/Objective.Map04.Broadway.GroceryStore.SealDoors	1. Kat Kapılarını Kapat
+Narrative_General/Objective.Map04.Broadway.GroceryStore.SealWindows	1. Kat Pencerelerini Kapat
+Narrative_General/Objective.Map04.Broadway.GroceryStore.Secure	Marketi Güvenceye Al
+Narrative_General/Objective.Map04.Broadway.MedicalClinic.ClearZombies	Zombileri Temizle
+Narrative_General/Objective.Map04.Broadway.MedicalClinic.DisableSecurity	Klinik Güvenliğini Devre Dışı Bırak
+Narrative_General/Objective.Map04.Broadway.MedicalClinic.EnterCode	Şifre Defterini Bul ve Kodu Gir
+Narrative_General/Objective.Map04.Broadway.MedicalClinic.Exit	2. Kat Kapısından Çık
+Narrative_General/Objective.Map04.Broadway.MedicalClinic.RestorePower	Klinik Elektriğini Geri Getir
+Narrative_General/Objective.Map04.Broadway.MedicalClinic.SealDoors	1. Kat Kapılarını Kapat
+Narrative_General/Objective.Map04.Broadway.MedicalClinic.SealWindows	1. Kat Pencerelerini Kapat
+Narrative_General/Objective.Map04.Broadway.MedicalClinic.Secure	Kliniği Güvenceye Al
+Narrative_General/Objective.Map04.Broadway.MovieTheatre.Detonate	C4'ü Patlat
+Narrative_General/Objective.Map04.Broadway.MovieTheatre.Find1	C4 Bul
+Narrative_General/Objective.Map04.Broadway.MovieTheatre.Find2	C4'ü Bul ve Yerleştir
+Narrative_General/Objective.Map04.Broadway.MovieTheatre.Place1	C4'ü Sinemaya Yerleştir
+Narrative_General/Objective.Map04.Broadway.MovieTheatre.Place2	C4'ü Yerleştir ve Patlat
+Narrative_General/Objective.Map04.Broadway.MovieTheatre.Security	Güvenlik Panellerini Yok Et
+Narrative_General/Objective.Map04.Broadway.MovieTheatre.Theater1	1. Salonun Çıkış Kapısını Aç
+Narrative_General/Objective.Map04.Broadway.MovieTheatre.Theater2	2. Salonun Çıkış Kapısını Aç
+Narrative_General/Objective.Map04.Broadway.Sewer.PassThrough	Kanalizasyondan Geç
+Narrative_General/Objective.Map04.Broadway.Subway.BreakDoor	Kapıyı Kır
+Narrative_General/Objective.Map04.Broadway.Subway.DestroyPower	Elektrik Kutusunu Yok Et
+Narrative_General/Objective.Map04.Broadway.Subway.OpenGate	Metro Kapısını Aç
+Narrative_General/Objective.Map04.Broadway.Subway.PassThrough	Metro Tünellerinden Geç
+Narrative_General/Objective.Map04.Broadway.Subway.TrackPower	Ray Elektriğini Kapat
+Narrative_General/Objective.Map05.Hospital.Admin.Disable	Güvenlik Düğümlerini Yok Et
+Narrative_General/Objective.Map05.Hospital.Admin.Office	Ofise Gir
+Narrative_General/Objective.Map05.Hospital.Admin.PatientFiles	İdari Kanat Hasta Dosyalarına Eriş
+Narrative_General/Objective.Map05.Hospital.Admin.Reach	Üst Balkona Ulaş
+Narrative_General/Objective.Map05.Hospital.Courtyard.Extract	Avluda Tahliye Ol
+Narrative_General/Objective.Map05.Hospital.Courtyard.Search	Yedek Filtre İçin İkinci Katları Ara
+Narrative_General/Objective.Map05.Hospital.Courtyard.Ventilation	Havalandırma Sistemini Başlat
+Narrative_General/Objective.Map05.Hospital.ER.Samples	Numune İçin Acil Servis Koğuşunu (1) Ara
+Narrative_General/Objective.Map05.Hospital.ICU.Samples	Numune İçin Yoğun Bakım Koğuşunu (2) Ara
+Narrative_General/Objective.Map05.Hospital.Imaging.Samples	Numune İçin Görüntüleme Koğuşunu (3) Ara
+Narrative_General/Objective.Map05.Hospital.Morgue.AutopsyBio	Otopsi Odası Biyo Tarayıcısını Başlat
+Narrative_General/Objective.Map05.Hospital.Morgue.AutopsyClear	Otopsi Odasını Temiz Tut
+Narrative_General/Objective.Map05.Hospital.Morgue.AutopsyPickup	Otopsi Odası Numunesini Al
+Narrative_General/Objective.Map05.Hospital.Morgue.BeginSystem	Sentezleme Sürecini Başlat
+Narrative_General/Objective.Map05.Hospital.Morgue.ColdBio	Soğuk Oda Biyo Tarayıcısını Başlat
+Narrative_General/Objective.Map05.Hospital.Morgue.ColdClear	Soğuk Odayı Temiz Tut
+Narrative_General/Objective.Map05.Hospital.Morgue.ColdPickup	Soğuk Oda Numunesini Al
+Narrative_General/Objective.Map05.Hospital.Morgue.Enter	Morgun Kilidini Aç
+Narrative_General/Objective.Map05.Hospital.Morgue.Extract	Morg Kanadının Çatısında Tahliye Ol
+Narrative_General/Objective.Map05.Hospital.Morgue.LabBio	Laboratuvar Biyo Tarayıcısını Başlat
+Narrative_General/Objective.Map05.Hospital.Morgue.LabClear	Laboratuvarı Temiz Tut
+Narrative_General/Objective.Map05.Hospital.Morgue.LabPickup	Laboratuvar Numunesini Al
+Narrative_General/Objective.Map05.Hospital.Morgue.Search	İlerlemeyi Hızlandırmak İçin Cesetlerde Numune Ara
+Narrative_General/Objective.Map05.Hospital.Morgue.SystemRunning	Numunenin Sentezlenmesini Bekle
+Narrative_General/Objective.Map05.Hospital.Morgue.VentRunning	Havalandırmanın Tamamlanmasını Bekle
+Narrative_General/Objective.Map05.Hospital.North.Deactivate	Güvenlik Panelini Devre Dışı Bırak
+Narrative_General/Objective.Map05.Hospital.North.Disable	Güvenlik Düğümlerini Yok Et
+Narrative_General/Objective.Map05.Hospital.North.Office	Ofise Gir
+Narrative_General/Objective.Map05.Hospital.North.PatientFiles	Kuzey Kanat Hasta Dosyalarına Eriş
+Narrative_General/Objective.Map05.Hospital.Rehab.Samples	Numune İçin Rehabilitasyon Koğuşunu (4) Ara
+Narrative_General/Objective.Map05.Hospital.South.Deactivate	Güvenlik Panelini Devre Dışı Bırak
+Narrative_General/Objective.Map05.Hospital.South.Disable	Güvenlik Düğümlerini Yok Et
+Narrative_General/Objective.Map05.Hospital.South.Office	Ofise Gir
+Narrative_General/Objective.Map05.Hospital.South.PatientFiles	Güney Kanat Hasta Dosyalarına Eriş
+Narrative_General/Objective.Map09.Bunker.ActivatePower	Güç İstasyonunu Etkinleştir
+Narrative_General/Objective.Map09.Bunker.ActivateSprinkler	Yangın Söndürme Sistemini Etkinleştir
+Narrative_General/Objective.Map09.Bunker.ActiveAntenna	Anteni Etkinleştir
+Narrative_General/Objective.Map09.Bunker.BackupPower	Yedek Gücü Aç
+Narrative_General/Objective.Map09.Bunker.BlownFuse	Atan Sigortaları Değiştir
+Narrative_General/Objective.Map09.Bunker.BypassCode	Atlatma Kodunu Gir
+Narrative_General/Objective.Map09.Bunker.ClearBlock	Tıkanmış Fanları Temizle
+Narrative_General/Objective.Map09.Bunker.ClearDebris	Rayları Molozdan Temizle
+Narrative_General/Objective.Map09.Bunker.Detonate	Patlayıcıları Patlat
+Narrative_General/Objective.Map09.Bunker.ElevatorPower	Asansörlerin Elektriğini Yeniden Etkinleştir
+Narrative_General/Objective.Map09.Bunker.EndLock	Karantinayı Sonlandır
+Narrative_General/Objective.Map09.Bunker.Enter	Raven Rock'a Gir
+Narrative_General/Objective.Map09.Bunker.EnterCode	Genişleme Tüneli Erişim Kodunu Gir
+Narrative_General/Objective.Map09.Bunker.EnterCommand	Merkezi Komutaya Gir
+Narrative_General/Objective.Map09.Bunker.EnterTunnel	Genişleme Tüneline Gir

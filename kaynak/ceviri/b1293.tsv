@@ -1,0 +1,145 @@
+Narrative_General/POI.Map08.Lighthouse.ZoneB	Evler
+Narrative_General/POI.Map08.Lighthouse.ZoneC	Kale
+Narrative_General/POI.Map09.Bunker.Command	Merkezi Komuta
+Narrative_General/POI.Map09.Bunker.EastGate	Raven Rock Doğu Kapısı
+Narrative_General/POI.Map09.Bunker.Elevator	Asansör Odası
+Narrative_General/POI.Map09.Bunker.Entrance	Raven Rock Girişi
+Narrative_General/POI.Map09.Bunker.Escape	Kaçış Kapağı
+Narrative_General/POI.Map09.Bunker.ExspanTunnel	Genişleme Tüneli
+Narrative_General/POI.Map09.Bunker.LivingQuart	VIP Yaşam Alanı
+Narrative_General/POI.Map09.Bunker.NorthGate	Raven Rock Kuzey Kapısı
+Narrative_General/POI.Map09.Bunker.PowerRoom	Güç İstasyonu
+Narrative_General/POI.Map09.Bunker.ResiTunnel	Rezervuar Tüneli
+Narrative_General/POI.Map09.Bunker.Sector	Raven Rock
+Narrative_General/POI.Map09.Bunker.SouthGate	Raven Rock Güney Kapısı
+Narrative_General/POI.Map09.Bunker.VentSystem	Havalandırma Sistemi
+Narrative_General/POI.Map09.Bunker.WeatherStation	Nexrad İstasyonu NWCX
+Narrative_General/POI.Map09.Bunker.WestGate	Raven Rock Batı Kapısı
+Narrative_General/POI.Tutorial.FiringRange	Atış Poligonu
+Narrative_General/POI.Tutorial.HUB	Merkez
+Narrative_General/POI.Tutorial.Infection	Enfeksiyon
+Narrative_General/POI.Tutorial.MeleePit	Yakın Dövüş Alanı
+Narrative_General/POI.Tutorial.ObjectiveTypes	Hedef Türleri
+Narrative_General/POI.Tutorial.Obstacles	Engel Parkuru
+Narrative_General/POI.Tutorial.ZombieTypes	Zombi Türleri
+Narrative_General/RadioComm.Transmission	Gelen Yayın...
+Narrative_General/Sector.Map01.Forest.BirdSanctuary	Kuş Cenneti
+Narrative_General/Sector.Map01.Forest.BirdWatch	Kuş Gözlemevi
+Narrative_General/Sector.Map01.Forest.Bunker	2. Dünya Savaşı Sığınağı
+Narrative_General/Sector.Map01.Forest.Campsite	Kamp Alanı
+Narrative_General/Sector.Map01.Forest.LoggingPath	Kesim Yolu
+Narrative_General/Sector.Map01.Forest.LoggingZone	Kesim Bölgesi
+Narrative_General/Sector.Map01.Forest.NoldeTrails	Nolde Patikaları
+Narrative_General/Sector.Map01.Forest.RadioHill	Radyo Tepesi
+Narrative_General/Sector.Map01.Forest.StatePark	Eyalet Parkı
+Narrative_General/Sector.Map01.PowerPlant.CoalPlant	Kömür Santrali
+Narrative_General/Sector.Map01.PowerPlant.EEntrance	Doğu Girişi
+Narrative_General/Sector.Map01.PowerPlant.NEntrance	Kuzey Girişi
+Narrative_General/Sector.Map01.PowerPlant.PowerPlant	Kömür Santrali
+Narrative_General/Sector.Map01.PowerPlant.WEntrance	Batı Girişi
+Narrative_General/Sector.Map01.Transport.Commercial	Ticari Bölge
+Narrative_General/Sector.Map01.Transport.Mineshaft	Maden Kuyusu
+Narrative_General/Sector.Map01.Transport.ServiceArea	Servis Alanı
+Narrative_General/Sector.Map01.Transport.TrainTunnel	Tren Tüneli
+Narrative_General/Sector.Map01.Transport.TransportHub	Ulaşım Merkezi
+Narrative_General/Sector.Map01.Transport.Turnpike	Paralı Yol
+Narrative_General/Sector.Map01.Transport.Underpass	Alt Geçit
+Narrative_General/Sector.Map01.Transport.Warehouse	Depo
+Narrative_General/Sector.Map01.Transport.Worksite	Şantiye
+Narrative_General/Sector.Map01.Wetlands.Barn	Ahır
+Narrative_General/Sector.Map01.Wetlands.Cemetery	Cedar Mezarlığı
+Narrative_General/Sector.Map01.Wetlands.Farm	Kircher Çiftliği
+Narrative_General/Sector.Map01.Wetlands.FishingSpot	Balık Tutma Yeri
+Narrative_General/Sector.Map01.Wetlands.Fountain	Çeşme
+Narrative_General/Sector.Map01.Wetlands.ProduceStand	Manav Tezgâhı
+Narrative_General/Sector.Map01.Wetlands.Ridgewood	Ridgewood
+Narrative_General/Sector.Map01.Wetlands.RiverValley	Nehir Vadisi
+Narrative_General/Sector.Map01.Wetlands.Washout	Sel Yarığı
+Narrative_General/Sector.Map02.Pottsville.CommunityCentre	Toplum Merkezi
+Narrative_General/Sector.Map02.Pottsville.Midtown	Midtown
+Narrative_General/Sector.Map02.Pottsville.Outskirts	Şehir Dışı
+Narrative_General/Sector.Map02.Pottsville.Suburbs	Banliyö
+Narrative_General/Sector.Map03.Waldoboro.BoatHouse	Kayıkhane
+Narrative_General/Sector.Map03.Waldoboro.Trainyard	Tren Deposu
+Narrative_General/Sector.Map03.Waldoboro.Waldo	Lewiston
+Narrative_General/Sector.Map04.Broadway.75thStreet	75. Cadde
+Narrative_General/Sector.Map04.Broadway.76thStreet	76. Cadde
+Narrative_General/Sector.Map04.Broadway.Broadway	Broadway
+Narrative_General/Sector.Map04.Broadway.CRCSafeZone	CRC Güvenli Bölgesi
+Narrative_General/Sector.Map05.Hospital	Beaulieu Hastanesi
+Narrative_General/Survival.Banner.Complete	Dalga Tamamlandı
+Narrative_General/Survival.Banner.Failed	Dalga Başarısız
+Narrative_General/Survival.Banner.Prepare	Hazırlan
+Narrative_General/Survival.Banner.Wave1	1. Dalga
+Narrative_General/Survival.Banner.Wave2	2. Dalga
+Narrative_General/Survival.Banner.Wave3	3. Dalga
+Narrative_General/Survival.Fail	Operasyon Başarısız Oldu
+Narrative_General/Survival.Prep1	Bölgeyi 1. Dalgaya Hazırla
+Narrative_General/Survival.Prep2	Bölgeyi 2. Dalgaya Hazırla
+Narrative_General/Survival.Prep3	Bölgeyi 3. Dalgaya Hazırla
+Narrative_General/Survival.Protect1	Hoparlörü 1. Dalgadan Koru
+Narrative_General/Survival.Protect2	Hoparlörü 2. Dalgadan Koru
+Narrative_General/Survival.Protect3	Hoparlörü 3. Dalgadan Koru
+Narrative_General/Survival.Success	Operasyon Başarılı Oldu
+Narrative_General/Tutorial.AdvancedMeleeShortDescription	Yakın dövüş silahları şekillerine göre iki tür hasar verir: <Aqua>Künt</> ve <Red>Kesici</>. \n\n<Aqua>Künt</> silahlar güvenli hasar vermede ve zombileri sersemletmede uzmandır. Sana ve müttefiklerine daha güçlü saldırılar için fırsat yaratır.\n\n<Red>Kesici</> silahlar daha yüksek hasar vermede ve zombilerin uzuvlarını koparmada uzmandır. Bu da onların bazı yeteneklerini elinden alır.
+Narrative_General/Tutorial.AdvancedMeleeTitle	Yakın Dövüş Silahı Türleri
+Narrative_General/Tutorial.AlarmShortDescription	Birçok binada alarm sistemi vardır. Oyuncular binaya girdikten belirli bir süre sonra alarm çalar. Alarm çalarken zombiler, alarm devre dışı bırakılana kadar oraya çekilir.\n\nAlarmlar etkileşime girip kapatılarak veya silahla yok edilerek devre dışı bırakılabilir.
+Narrative_General/Tutorial.AlarmShortDescription2	Bazı binalarda alarm sistemi vardır ve belirli bir süre sonra çalar. Zombiler sese çekileceği için onları devre dışı bırakman veya yok etmen gerekir. \n\nAlarmı devre dışı bırakmak için <ActionIcon>IA_Use</> tuşuna bas
+Narrative_General/Tutorial.AlarmShortTitle	Alarm Sistemi Hedefi
+Narrative_General/Tutorial.AmmoShortDescription	.357 Magnum, 9x19mm, 12 Kalibre Fişek, .308 Win, .45 ACP, 6.8x51mm, 5.56x45mm NATO ve .22LR dâhil bulunabilecek pek çok cephane kalibresi var.\n\n<ActionIcon>IA_Reload</> tuşuna basmak silahını doldurur. <ActionIcon>IA_Unload</> tuşuna basmak silahını boşaltır.\n\n<ActionIcon>IA_AmmoCheck</> tuşunu basılı tutmak silahındaki ve envanterindeki toplam cephaneyi gösterir.\n\nCephane kontrolü ve doldurma aynı zamanda silahın kalibresini de belirler.
+Narrative_General/Tutorial.AmmoShortDescription2	Ateşli silahını doldurmak için <ActionIcon>IA_Reload</> tuşuna bas. Bir ateşli silahı boşaltmak için <ActionIcon>IA_Unload</> tuşuna bas. <ActionIcon>IA_Unload</> tuşunu basılı tutmak, yerdeki bir ateşli silahı almadan boşaltır.\n\nCephane Kontrolü yapmak için <ActionIcon>IA_AmmoCheck</> tuşunu basılı tut. Silahında ve envanterinde toplam ne kadar cephane olduğunu gösterir.\n\nCephane kontrolü ve doldurma, ateşli silahın kalibresini de belirler.
+Narrative_General/Tutorial.AmmoTitle	Cephane
+Narrative_General/Tutorial.AttachmentsShortDescription	<ActionIcon>IA_InspectItem</> tuşuna basmak, uyumlu silah aparatları dâhil her ateşli silah hakkında temel bilgileri gösteren İnceleme Görünümünü açar.\n\n\nSilah aparatları silahın çeşitli bölgelerine takılabilir: Namlu Ağzı, Raylar ve Optikler.\n\nHer silah aparatlarla uyumlu değildir, bu yüzden en iyi seçenekleri bulmak için keşfetmeye devam et.
+Narrative_General/Tutorial.AttachmentsShortDescription2	Bir ateşli silahı incelemek, temel bilgilerini ve aparat yuvalarını görmek için <ActionIcon>IA_InspectItem</> tuşunu basılı tut.\n\nAparat yuvaları namlu ağzı, ray ve nişangâh seçeneklerini içerir. Bazı aparatlar <Yellow>Tabanca</>, <Green>Tüfek</> ve <Red>Pompalı</> için renkli kutularda gelir.\n\nHer ateşli silah aparatlarla uyumlu değildir, bu yüzden en iyi seçenekleri bulmak için keşfetmeye devam et.
+Narrative_General/Tutorial.AttachmentsTitle	Ateşli Silah İnceleme ve Aparatlar
+Narrative_General/Tutorial.BarricadingShortDescription	Barikat tahtaları bütün haritalarda bulunabilir.\n\nBarikat aldıktan sonra, Güçlü Pencereler ve Kırılmaz Kapılar dışındaki tüm kapı ve pencerelerle etkileşime girip 5 adede kadar barikat tahtası yerleştirebilirsin.\n\nBir kapıya veya pencereye barikat yerleştirildiğinde, barikatlar orada durduğu sürece zombilerin geçmesini engeller.
+Narrative_General/Tutorial.BarricadingShortDescription2	Kapı ve pencereleri geçici olarak kapatıp zombilerin geçmesini geciktirmek için barikat tahtası kullan. Her kapı ve pencereye barikat kurulamaz.\n\nBir pencereye veya kapıya barikat kurmak için <ActionIcon>IA_Use</> tuşunu basılı tut.\n\nBarikat tahtaları sökülebilir veya yok edilebilir, o yüzden tetikte ol ve zombilere dikkat et.
+Narrative_General/Tutorial.BarricadingTitle	Barikat Kurma
+Narrative_General/Tutorial.BioScannerShortDescription	Biyo Tarayıcı hedefleri, taranmak için lazer ızgarasının içinde durmanı gerektirir. Tarayıcı tamamen enfekte bir taşıyıcı algılarsa ilerlemeyi durdurur ve enfekte taşıyıcı lazer ızgarasından çıkarılana kadar devam etmez. Lazer ızgarasında aynı anda ne kadar çok sağlıklı taşıyıcı durursa tarama o kadar hızlanır.\n\n\n Biyo Tarayıcılar genellikle elektronik cihazlara veya kapılara bağlıdır ve tamamlandığında bağlı cihazı etkinleştirir.
+Narrative_General/Tutorial.BioScannerShortDescription2	<Yellow>Biyo Tarayıcılar</> elektronik cihazlara veya kapılara bağlıdır ve tamamlandığında bağlı cihazı etkinleştirir.\n\nTaranmak için lazer ızgarasının içinde durman gerekir. Bu zaman alır.\n\nTarayıcı <Red>enfekte bir taşıyıcı</> algılarsa ilerleme durur.\n\nLazer ızgarasındaki sağlıklı taşıyıcı sayısı arttıkça tarama hızlanır.
+Narrative_General/Tutorial.BioScannerShortTitle	Biyo Tarayıcı Hedefi
+Narrative_General/Tutorial.Carry1HShortDescription	Tek Elle Taşı ve Yerleştir hedefleri, belirli bir nesneyi bulup karşılık gelen noktaya bırakmanı gerektirir.\n\nBu eşyayı taşırken her zamanki gibi yürüyüp koşabilir, ayrıca el fenerini kullanabilirsin.
+Narrative_General/Tutorial.Carry1HTitle	Tek Elle Taşı ve Yerleştir Hedefi
+Narrative_General/Tutorial.Carry2HShortDescription	Çift Elle Taşı ve Yerleştir hedefleri, bir nesneyi bulup karşılık gelen noktaya bırakmanı gerektirir.\n\nBu eşyayı taşırken yavaşlarsın ve koşamazsın. Eşyayı taşırken ellerin dolu olduğu için aynı anda el fenerini de kullanamazsın.\n\nBu büyük eşyalar hareket kabiliyetini kısıtladığından, bu hedefleri yaparken koruma için diğer oyunculara yakın durman önerilir.
+Narrative_General/Tutorial.Carry2HTitle	Çift Elle Taşı ve Yerleştir Hedefi
+Narrative_General/Tutorial.CodeShortDescription	Kod Girişi hedefleri, karşılık gelen şifre defterini bulmanı gerektirir.\n\nŞifre defteri gereken kodu içerir ve bu kod Giriş Monitörüne girilmelidir.\n\nKodu ezberlemen ya da başkalarıyla ekip olarak çalışman gerekecek.
+Narrative_General/Tutorial.CodeShortDescription2	<Yellow>Şifre Defteri</>'nde bulunacak kodu bul. Hedefi tamamlamak için bu <Yellow>Kodu</> monitöre gir.\n\n<ActionIcon>IA_MoveForward</> Gezin\n\n<ActionIcon>IA_Use</> Etkileş\n\nHata yaparsan bulmaca baştan başlar.
+Narrative_General/Tutorial.CodeTitle	Kod Girişi Hedefi
+Narrative_General/Tutorial.CompassandMapShortDescription	<ActionIcon>IA_Compass</> tuşunu basılı tutmak pusulayı açar, <ActionIcon>IA_Map</> tuşuna basmak haritayı açar.\n\nPusulayı kullanmak, aktif hedefleri hem pusulanın kendisinde hem HUD'da görmeni sağlar.\n\nHaritayı kullanmak, hangi görev bölgelerinin aktif veya tamamlanmış olduğunu kuş bakışı görmeni sağlar.
+Narrative_General/Tutorial.CompassandMapShortDescription2	Pusulanı açmak için <ActionIcon>IA_Compass</> tuşunu basılı tut. Bu, aktif <Red>Hedeflerini</> ve önemli <Yellow>İlgi Noktalarını</> gösterir. \n\n	<img id="RedMarker"/> Hedef İşareti \n\n	<img id="YellowMarker"/> İlgi Noktası İşareti\n\nHaritanı açmak için <ActionIcon>IA_Map</> tuşuna bas.
+Narrative_General/Tutorial.CompassandMapTitle	Pusula ve Harita
+Narrative_General/Tutorial.DestructionShortDescription 	Yok Etme hedefleri, belirli bir hedefi veya nesneyi yakın dövüş, ateşli silah, patlayıcı ya da elindeki başka herhangi bir yolla yok etmeni gerektirir.
+Narrative_General/Tutorial.DestructionTitle	Yok Etme Hedefi
+Narrative_General/Tutorial.ElectricityShortDescription	<Yellow>Elektrik</> tehlikeleri, üzerlerinde durduğun sürece hasar verir.\n\nKendine ve başkalarına zarar gelmemesi için her zaman elektriği kesecek bir yol ara.
+Narrative_General/Tutorial.ElectricityTitle	Elektrik Tehlikesi
+Narrative_General/Tutorial.FireShortDescription	<Red>Yangın tehlikeleri</>, oyuncu içlerinde durduğu sürece hasar almasına neden olur.\n\n\nYangın tehlikeleri bazen söndürülebilir, bazen ise sadece çevrenin bir parçasıdır. O yüzden uzak dur!
+Narrative_General/Tutorial.FireTitle	Yangın Tehlikesi
+Narrative_General/Tutorial.FlashlightShortDescription	El fenerini çıkarmak için <ActionIcon>IA_OffhandAction</> tuşuna bas.\n\nEl feneri karanlık ortamlarda görmene yardım eder ama dikkatli ol. Pili kullandıkça tükenir.\n\nÇevrede bulunan El Feneri Pilleri kuşanılıp <ActionIcon>IA_PrimaryItemAction</> tuşuna basılarak feneri şarj etmek için kullanılabilir.
+Narrative_General/Tutorial.FlashlightTitle	El Feneri
+Narrative_General/Tutorial.GeneratorShortDescription	Jeneratör önce yakıt sağlamak için bir benzin bidonu bulup jeneratöre boşaltmanı gerektirir.\n\nYakıt konduktan sonra, etkileşime girip hareket eden beyaz göstergeyi üst üste üç kez yeşil bölgeye getirerek çalıştırılmalıdır. Başarısız olursan bulmaca baştan başlar.
+Narrative_General/Tutorial.GeneratorShortDescription2	Jeneratörün çalışması için içine bir <Yellow>Yakıt Bidonu</> yerleştirilmesi gerekir.\n\nJeneratörü çalıştırmaya başlamak için <ActionIcon>IA_Use</> tuşuna bas \n\nBeyaz imleci üst üste 3 kez <Aqua>Hedef Bölgeye</> getir. Başarısız olursan bulmaca baştan başlar.
+Narrative_General/Tutorial.GeneratorTitle	Jeneratör Hedefi
+Narrative_General/Tutorial.GeneTherapyShortDescription	Gen tedavisi seni enfeksiyona karşı bağışık yapar ama iki aşamalı bir süreçtir. Önce tedaviyi sentezlemek için kendi kanından bir numune almalı, sonra hazır olduğunda tedaviyi enjekte etmelisin. \n\nEnvanterinden Deneysel Gen Tedavisi Enjektörünü kuşan. \n\nTedaviyi sentezlemek için <ActionIcon>IA_PrimaryItemAction</> tuşuna bas. Bu yaklaşık 25 saniye sürer. \n\nTedaviyi uygulamak için <ActionIcon>IA_PrimaryItemAction</> tuşuna tekrar bas.
+Narrative_General/Tutorial.GeneTherapyShortTitle	Deneysel Gen Tedavisi
+Narrative_General/Tutorial.GunsShortDescription	Tabanca, tüfek, pompalı ve hafif makineli tabanca dâhil geniş bir ateşli silah yelpazesi bulunabilir.\n\nKuşanıldığında ateşli silahlar <ActionIcon>IA_PrimaryItemAction</> tuşuna basılarak ateşlenir. İsabeti artırmak için <ActionIcon>IA_SecondaryItemAction</> tuşuna basarak nişan alabilirsin. \n\nBazı silahlarda (MP5 ve M7A1 gibi) <ActionIcon>IA_CycleFiremode</> tuşuna basmak atış modunu değiştirir.
+Narrative_General/Tutorial.GunsShortDescription2	Ateş etmek için <ActionIcon>IA_PrimaryItemAction</> tuşuna bas. \n\nNişan almak için <ActionIcon>IA_SecondaryItemAction</> tuşuna bas. \n\nMP5 ve M7A1 gibi bazı ateşli silahlar farklı <Aqua>Atış Modları</> sunar. Bunlar arasında <ActionIcon>IA_SecondaryItemAction</> + <ActionIcon>IA_CycleFiremode</> tuşlarına basarak geçiş yapabilirsin.
+Narrative_General/Tutorial.GunsTitle	Ateşli Silahlar
+Narrative_General/Tutorial.HealingShortDescription	Bandaj ve ilk yardım çantası gibi tıbbi eşyalarla iyileşebilirsin.\n\nElinde bir tıbbi eşya kuşanılıyken <ActionIcon>IA_PrimaryItemAction</> tuşuna basmak iyileşme sürecini başlatır.\n\nMevcut canını <ActionIcon>IA_Compass</> tuşuna basarak görebilirsin.\n\nDiğer oyuncuların canını isim etiketlerine bakarak görebilirsin. Kuşanılı bir tıbbi eşyayla yaralı bir oyuncuyu iyileştirebilirsin.
+Narrative_General/Tutorial.HealingShortDescription2	<Aqua>Bandaj</> ve <Aqua>İlk Yardım Çantası</> seni iyileştirir ama <Red>enfeksiyonu</> durdurmaz!\n\nBir tıbbi eşyayı elindeyken kullanmak için <ActionIcon>IA_PrimaryItemAction</> tuşuna bas.\n\nDiğer oyunculara bakarken <ActionIcon>IA_Use</> tuşunu basılı tutarak bu eşyaları onlar üzerinde de kullanabilirsin.\n\nPusulanı <ActionIcon>IA_Compass</> kontrol ettiğinde canın ekranın altına yakın bir yerde görünür.
+Narrative_General/Tutorial.HealingTitle	Tıbbi Eşyalar
+Narrative_General/Tutorial.IndestrutibleDoorShortDescription	Kırılmaz Kapılar hiçbir şekilde yok edilemez.\n\nGenellikle <Blue>mavi</> renklerinden tanınabilirler.
+Narrative_General/Tutorial.IndestrutibleDoorTitle	Kırılmaz Kapılar
+Narrative_General/Tutorial.InfectedBanner	Enfekte oldun! Bununla başa çıkmak için 5 dakikan var!
+Narrative_General/Tutorial.InfectedShortDescription	Enfekte oldun!\n\nEnfeksiyonun yayılmasını durdurmak için hemen Phalanx Hapları veya Gen Tedavisi bul.
+Narrative_General/Tutorial.InfectedShortDescription2	<Red>Enfekte</> oldun! Bulanık görme ve baş dönmesi gibi belirtiler ortaya çıkmaya başlayacak.\n\nEnfeksiyonun yayılmasını durdurmak için hemen <img id="Pills"/> <Aqua>Phalanx Hapları</> veya <img id="GeneTherapy"/> <Aqua>Gen Tedavisi</> bul.
+Narrative_General/Tutorial.InfectedTitle	Enfekte
+Narrative_General/Tutorial.InfectionShortDescription	Yaralıyken, bir zombi sana her vurduğunda enfekte olma ihtimalin vardır. Canın azaldıkça bu ihtimal artar.\n\nBelirli bir süre sonra belirtiler ortaya çıkmaya başlar.\n\nHaplar enfeksiyonu sıfırlar ama iyileştirmez. Gen Tedavisi ise enfeksiyonu iyileştirir ve seni bağışık yapar.\n\nEnfeksiyonu durduramamak ölüm ve yeniden canlanmayla sonuçlanır.
+Narrative_General/Tutorial.InfectionShortDescription2	Yaralıyken bir zombi sana vurursa <Red>enfekte</> olma ihtimalin vardır. Canın azaldıkça enfeksiyon ihtimali artar.\n\n<img id="Pills"/> <Aqua>Phalanx Hapları</> enfeksiyonu geçici olarak en erken evresine geriletir. \n\n<img id="GeneTherapy"/> <Aqua>Gen Tedavisi</> enfeksiyonu iyileştirir ve bağışıklık kazandırır \n\nEnfeksiyonu durduramamak ölüm ve yeniden canlanmayla sonuçlanır.
+Narrative_General/Tutorial.InfectionTitle	Enfeksiyon
+Narrative_General/Tutorial.InventoryShortDescription	<ActionIcon>IA_InventoryWheel</> tuşunu basılı tutmak envanterini açar.\n\nBu, karakterinde bulunan tüm eşyaları ve taşıyabileceğin maksimum eşya miktarını gösterir.\n\nKarakterinin kg cinsinden ölçülen bir maksimum taşıma kapasitesi vardır ve Malzeme Eşyaları dışındaki tüm eşyaların ağırlığı vardır. Bu kapasiteye ulaşıldığında, bir şey bırakmadan başka eşya taşıyamazsın.\n\nKuşanılı eşyalar <ActionIcon>IA_DropItem</> tuşuna basılarak bırakılabilir.
+Narrative_General/Tutorial.InventoryShortDescription2	Envanterini açmak ve kısayol tuşlarını yeniden atamak için <ActionIcon>IA_InventoryWheel</> tuşunu basılı tut.\n\nKarakterinin <img id="Weight"/> kg cinsinden ölçülen maksimum bir <Yellow>kapasitesi</> vardır. Eşya bırakmak için <ActionIcon>IA_DropItem</> tuşuna bas.\n\nNormal <img id="Supplies"/> <Aqua>Malzeme Eşyaları</> envanterde yer kaplamaz.
+Narrative_General/Tutorial.InventoryTitle	Envanter
+Narrative_General/Tutorial.LockpickShortDescription	Asma kilitler kapılara ve konteynerlere erişimi engeller.\n\nPimlere doğru sırayla tıklayarak asma kilidi açabilirsin. Hata yaparsan pimler sıfırlanır.\n\nAsma kilidi ateşli silahla da yok edebilirsin ama bu zombilerin dikkatini çeker.
+Narrative_General/Tutorial.LockpickShortDescription2	Pimlere doğru sırayla tıklayarak asma kilidi aç. Hata yaparsan pimler sıfırlanır.\n\n<ActionIcon>IA_</> Gezin\n\n<ActionIcon>IA_Use</> Etkileş\n\nAsma kilitleri ateşli silahla da yok edebilirsin ama bu zombilerin dikkatini çeker.
+Narrative_General/Tutorial.LockpickTitle	Asma Kilit Hedefi
+Narrative_General/Tutorial.MeleeShortDescription	Yakın dövüş silahı tutarken <ActionIcon>IA_PrimaryItemAction</> tuşuna basmak silahı sola savurur.\n\n<ActionIcon>IA_SecondaryItemAction</> tuşuna basmak silahı sağa savurur.\n\n<ActionIcon>IA_Shove</> tuşuna basmak itmeni sağlar, zombileri geriye iter.\n\n<ActionIcon>IA_Shove</> tuşunu basılı tutmak tekme atmanı sağlar. Zombileri sendeletir ve bazen yere düşürür.\n\nHer yakın dövüş savurması, itiş ve tekme dayanıklılık tüketir.\n\nYakın dövüş silahları 3 kalite kademesinde gelir. Bunları alırken Yıldız Simgesinden görebilirsin. 1 en düşük, 3 en yüksek kalitedir.

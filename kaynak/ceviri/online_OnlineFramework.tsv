@@ -1,0 +1,25 @@
+AllChatChannelNS/AllChatChannelKey	Tümü
+MMRegion/DevRegion	Geliştirme
+NetworkErrors/KickedPlayerFromParty	Ekipten atıldı.
+PartyInteractions/AcceptPartyInvite	Kabul Et
+PartyInteractions/InviteToParty	Ekibe Davet Et
+PartyInteractions/JoinParty	Ekibe Katıl
+PartyInteractions/KickPartyMember	At
+PartyInteractions/LeaveParty	Ekipten Ayrıl
+PartyInteractions/PromoteToPartyLeader	Lider Yap
+PartyInteractions/RejectPartyInvite	Reddet
+SocialChatRoom/SocialChatRoomFoundersTab	Kurucular
+SocialChatRoom/SocialChatRoomGeneralTab	Genel
+SocialChatRoom/SocialChatRoomPartyTab	Ekip
+SocialChatRoom/SocialChatRoomSystemTab	Sistem
+SocialChatRoom/SocialChatRoomTeamTab	Takım
+SocialChatRoomChannel/SocialChatRoom_MemberJoined	{0} katıldı.
+SocialChatRoomChannel/SocialChatRoom_MemberExit	{0} ayrıldı.
+UserInteractions/AcceptFriendInvite	Kabul Et
+UserInteractions/AddFriend	Arkadaş Ekle
+UserInteractions/BlockUser	Engelle
+UserInteractions/RejectFriendInvite	Reddet
+UserInteractions/RemoveFriend	Arkadaşlıktan Çıkar
+UserInteractions/UnblockUser	Engeli Kaldır
+UserInteractions/ShowPlatformProfile	Profili Görüntüle
+UserInteractions/SendPrivateMessage	Özel Mesaj

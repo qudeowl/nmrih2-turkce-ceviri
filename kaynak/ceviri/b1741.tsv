@@ -1,0 +1,135 @@
+UI_General/UI.Audio.Volume.GameplayMetaSFX	Oynanış İpucu Seviyesi
+UI_General/UI.Audio.Volume.Header	Ses Seviyesi
+UI_General/UI.Audio.Volume.MasterVolume	Ana Ses Seviyesi
+UI_General/UI.Audio.Volume.MenuUI	Menü Arayüz Seviyesi
+UI_General/UI.Audio.Volume.MusicCueVolume	Müzik İpucu Seviyesi
+UI_General/UI.Audio.Volume.MusicVolume	Müzik Seviyesi
+UI_General/UI.Audio.Volume.ReponderSpeechVolume	Müdahaleci Konuşma Seviyesi
+UI_General/UI.Audio.Volume.SpeechVolume	Konuşma Seviyesi
+UI_General/UI.Audio.Volume.ZombieSpeechVolume	Zombi Ses Seviyesi
+UI_General/UI.CharacterScreen.CharacterUnavailable	{CharacterName} şu anda bir görevde.
+UI_General/UI.CharacterScreen.Consumables	Başlangıç Sarf Malzemeleri
+UI_General/UI.CharacterScreen.LevelLockedReason	Sv.{0}
+UI_General/UI.CharacterScreen.Loadout	TEÇHİZAT
+UI_General/UI.CharacterScreen.Outfit	Kıyafet
+UI_General/UI.CharacterScreen.RandomizeCustomization	Kıyafet stillerini ve renklerini rastgele seç
+UI_General/UI.CharacterScreen.RerollCharacters	Karakterleri Yeniden Çek
+UI_General/UI.CharacterScreen.Skills	Yetenekler
+UI_General/UI.CharacterScreen.WeaponAndTools	Silahlar + Aletler
+UI_General/UI.CharacterSelection.NewCharacterPopup.Description	Müdahaleci görevde hayatını kaybetti, sevkiyata hazır başka bir Müdahaleci var.
+UI_General/UI.CharacterSelection.NewCharacterPopup.RequestCharacter	Müdahaleci sevkiyata hazırlanıyor
+UI_General/UI.CharacterSelection.NewCharacterPopup.Title	Müdahaleci Seç
+UI_General/UI.Controls.Aim	Nişan Al
+UI_General/UI.Controls.AlreadyBound	Bu tuş zaten atanmış. Yine de atamak istiyor musun?
+UI_General/UI.Controls.AlreadyBoundConsole	Bu düğme zaten atanmış. Yine de atamak istiyor musun?
+UI_General/UI.Controls.Attachments	Aparatlar
+UI_General/UI.Controls.Attachments.Equip	Aparat Tak
+UI_General/UI.Controls.Attachments.Next	Sonraki Aparat
+UI_General/UI.Controls.Attachments.Prev	Önceki Aparat
+UI_General/UI.Controls.Attachments.Select	Aparat Seç
+UI_General/UI.Controls.AttachmentsUnload	Aparatlar/Boşalt
+UI_General/UI.Controls.Common.Compass	Pusula
+UI_General/UI.Controls.Common.Map	Harita
+UI_General/UI.Controls.Common.Ping	İşaret/Ses Çarkı
+UI_General/UI.Controls.Common.PushToTalk	Bas-konuş
+UI_General/UI.Controls.Common.StartChat	Sohbet
+UI_General/UI.Controls.Common.ToggleInGameMenu	Oyun İçi Menüyü Aç/Kapat
+UI_General/UI.Controls.Common.ToggleMenu	Menüyü Aç
+UI_General/UI.Controls.Common.Use	Kullan
+UI_General/UI.Controls.Description.Chat	Yazılı sohbete başlamak için bas
+UI_General/UI.Controls.Description.Compass	Pusulayı aç/kapat
+UI_General/UI.Controls.Description.Crouch	Eğil
+UI_General/UI.Controls.Description.DropCurrentItem	Seçili eşyayı bırakmak için tuşa bas. Fırlatmak için tuşu basılı tut.
+UI_General/UI.Controls.Description.DropCurrentItemConsole	Seçili eşyayı bırakmak için düğmeye bas. Fırlatmak için düğmeyi basılı tut.
+UI_General/UI.Controls.Description.FireMode	Kuşandığın silahın atış modunu değiştirir (varsa)
+UI_General/UI.Controls.Description.FireWeapon	Kuşanılı silahı ateşler.
+UI_General/UI.Controls.Description.Flashlight	El fenerini aç/kapat
+UI_General/UI.Controls.Description.HealthStatusCheck	Karakterinin mevcut can ve enfeksiyon durumunu kontrol et
+UI_General/UI.Controls.Description.InventoryToggle	Envanteri aç/kapat.
+UI_General/UI.Controls.Description.Ironsight	Nişan alma modunu açar/kapatır.
+UI_General/UI.Controls.Description.Jump	Zıpla
+UI_General/UI.Controls.Description.Map	Haritayı aç/kapat
+UI_General/UI.Controls.Description.ModifyAttachments	Kuşanılı silahın aparatlarını değiştirmek için bas.
+UI_General/UI.Controls.Description.NextItem	Envanterdeki sonraki eşyaya geç.
+UI_General/UI.Controls.Description.Ping	Diğer oyunculara konum veya eşya işaretlemek için bas, ses çarkı için basılı tut.
+UI_General/UI.Controls.Description.PreviousItem	Envanterdeki önceki eşyaya geç.
+UI_General/UI.Controls.Description.PushToTalk	Sesli sohbet için basılı tut
+UI_General/UI.Controls.Description.ReloadWeapon	Kuşanılı silahı doldurmak için tuşa bas. Silahta kalan cephaneyi kontrol etmek için tuşu basılı tut.
+UI_General/UI.Controls.Description.ReloadWeaponConsole	Kuşanılı silahı doldurmak için düğmeye bas. Silahta kalan cephaneyi kontrol etmek için düğmeyi basılı tut.
+UI_General/UI.Controls.Description.Shove	Zombileri itmek için tuşa bas. Tekmelemek için tuşu basılı tut.
+UI_General/UI.Controls.Description.ShoveConsole	Zombileri itmek için düğmeye bas. Tekmelemek için düğmeyi basılı tut.
+UI_General/UI.Controls.Description.Sprint	Koş
+UI_General/UI.Controls.Description.StrafeLeft	Karakterini dönmeden sola hareket ettir
+UI_General/UI.Controls.Description.StrafeRight	Karakterini dönmeden sağa hareket ettir
+UI_General/UI.Controls.Description.UnloadWeapon	Silahı boşalt. Hem kuşanılı hem kuşanılı olmayan silahlarda çalışır.
+UI_General/UI.Controls.Description.Use	Kullan/Etkileşim
+UI_General/UI.Controls.Description.WalkBackward	Karakterini geriye hareket ettir
+UI_General/UI.Controls.Description.WalkForward	Karakterini ileriye hareket ettir
+UI_General/UI.Controls.DropThrow	Bırak/Fırlat
+UI_General/UI.Controls.EndScreen.ReturnToMenu	Menüye Dön
+UI_General/UI.Controls.EndScreen.ToggleScoreboard	Skor Tablosunu Aç/Kapat
+UI_General/UI.Controls.Firearms.CycleFireMode	Atış Modunu Değiştir
+UI_General/UI.Controls.Firearms.Fire	Silahı Ateşle
+UI_General/UI.Controls.Firearms.Ironsight	Gez-arpacık
+UI_General/UI.Controls.Firearms.Reload	Silah Doldur/Cephane Kontrolü
+UI_General/UI.Controls.Firearms.Unload	Silahı Boşalt
+UI_General/UI.Controls.FireLeftSwing	Ateş/Sol Savurma
+UI_General/UI.Controls.FireMode	Atış Modu
+UI_General/UI.Controls.FireModeAttachments	Atış Modu/Aparatlar
+UI_General/UI.Controls.Hold	Basılı Tut
+UI_General/UI.Controls.Inventory.DropAll	Hepsini Bırak
+UI_General/UI.Controls.Inventory.DropCurrentItem	Bırak/Fırlat
+UI_General/UI.Controls.Inventory.EquipCurrentItem	Kuşan
+UI_General/UI.Controls.Inventory.InventoryToggle	Envanteri Aç/Kapat
+UI_General/UI.Controls.Inventory.NextItem	Sonraki Eşya
+UI_General/UI.Controls.Inventory.PreviousItem	Önceki Eşya
+UI_General/UI.Controls.Items.EquipOffHandItem	İkincil El Eşyasını Kuşan
+UI_General/UI.Controls.Items.HeavyAttack	Yüklü Saldırı
+UI_General/UI.Controls.Items.InspectItem	Eşyayı İncele
+UI_General/UI.Controls.Items.PrimaryItemAction	Birincil Eşya Eylemi
+UI_General/UI.Controls.Items.QuickSwap	Hızlı Değiştir
+UI_General/UI.Controls.Items.SecondaryItemAction	İkincil Eşya Eylemi
+UI_General/UI.Controls.KeybindingsHeader	Tuş Atamaları
+UI_General/UI.Controls.KeybindingsHeaderConsole	Kontroller
+UI_General/UI.Controls.Menu	Menü
+UI_General/UI.Controls.Move	Hareket
+UI_General/UI.Controls.Movement.Crouch	Eğil
+UI_General/UI.Controls.Movement.Jump	Zıpla
+UI_General/UI.Controls.Movement.MoveBackward	Geri Yürü
+UI_General/UI.Controls.Movement.MoveForward	İleri Yürü
+UI_General/UI.Controls.Movement.MoveLeft	Sola Kay
+UI_General/UI.Controls.Movement.MoveRight	Sağa Kay
+UI_General/UI.Controls.Movement.Run	Koş
+UI_General/UI.Controls.Movement.Shove	İt/Tekmele
+UI_General/UI.Controls.PingVOWheel	İşaret/Ses Çarkı
+UI_General/UI.Controls.Radial.OpenVoiceCommandRadial	Sesli Komut Çarkı
+UI_General/UI.Controls.ReloadAmmoCheck	Doldur/Cephane Kontrolü
+UI_General/UI.Controls.Scheme1	Düzen 1
+UI_General/UI.Controls.Scheme2	Düzen 2
+UI_General/UI.Controls.ScopeRightSwing	Dürbün/Sağ Savurma
+UI_General/UI.Controls.Self.HealthStatusCheck	Can ve Durum Kontrolü
+UI_General/UI.Controls.ShoveKick	İt/Tekmele
+UI_General/UI.Controls.Spectator.NextPlayer	Sonraki
+UI_General/UI.Controls.Spectator.PrevPlayer	Önceki
+UI_General/UI.Controls.Spectator.ToggleSpectatorUI	Arayüzü Aç/Kapat
+UI_General/UI.Controls.Title.Common	Genel
+UI_General/UI.Controls.Title.Inventory	Envanter
+UI_General/UI.Controls.Title.Items	Eşyalar
+UI_General/UI.Controls.Title.Movement	Hareket
+UI_General/UI.Controls.Title.Radial	Çark
+UI_General/UI.Controls.Title.Spectator	İzleyici
+UI_General/UI.Controls.Title.Weapons	Silahlar
+UI_General/UI.Controls.UnloadFireMode	Boşalt/Atış Modu
+UI_General/UI.Controls.Weapons.ModifyAttachments	Aparatları Değiştir
+UI_General/UI.Controls.Weapons.SelfSacrifice	Kendini Feda Et
+UI_General/UI.Controls.Weapons.SelfSacrifice.Description	Kendini feda etmeyi aç/kapat
+UI_General/UI.Credits.Header	Emeği Geçenler
+UI_General/UI.Crossplay	Çapraz Oyun
+UI_General/UI.Customization.Avatar.ApplyChanges	Özelleştirmeyi Uygula
+UI_General/UI.Customization.Avatar.Category.Eyes	Göz Rengi
+UI_General/UI.Customization.Avatar.Category.Hair	Saç
+UI_General/UI.Customization.Avatar.Category.Head	Kafa
+UI_General/UI.Customization.Avatar.Category.Skintone	Ten Rengi
+UI_General/UI.Customization.Avatar.Category.Voice	Ses
+UI_General/UI.Customization.Avatar.EditButton	Karakteri Özelleştir
+UI_General/UI.Customization.Logos.Glow	Parlama

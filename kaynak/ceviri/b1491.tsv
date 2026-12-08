@@ -1,0 +1,120 @@
+Online_General/AdminMute	Susturuldu
+Online_General/DefaultMapText	Varsayılan
+Online_General/EMatchmakingState::Cancelling	İptal ediliyor
+Online_General/EMatchmakingState::ClientInitiated	Başlatılıyor
+Online_General/EMatchmakingState::MatchmakingError	Eşleştirme Hatası
+Online_General/EMatchmakingState::MatchReady	Maç Hazır
+Online_General/EMatchmakingState::NotMatchmaking	Eşleştirme Yok
+Online_General/EMatchmakingState::WaitingForMatch	Maç Bekleniyor
+Online_General/EMatchmakingState::WaitingForServer	Sunucu Bekleniyor
+Online_General/Login.Error.Banned	Hesap yasaklandı.
+Online_General/Login.Error.Generic	Giriş yapılmaya çalışılırken bilinmeyen bir hata oluştu.
+Online_General/Login.Error.GenericAuthError	Şu anda sunuculara giriş yapılamıyor. İnternet bağlantını kontrol edip tekrar dene.
+Online_General/Login.Error.OSSAuthError	Şu anda sunuculara giriş yapılamıyor. İnternet bağlantını kontrol edip tekrar dene.
+Online_General/Login.Error.PlayfabAuthError	Şu anda sunuculara giriş yapılamıyor. İnternet bağlantını kontrol edip tekrar dene.
+Online_General/Login.Error.PlayfabAuthErrorPS5	Şu anda sunuculara giriş yapılamıyor veya PlayStation®Plus üyeliğin yok. İnternet bağlantını kontrol edip tekrar dene.
+Online_General/Login.Error.PlayfabAuthErrorXSX	Şu anda sunuculara giriş yapılamıyor veya Xbox Game Pass üyeliğin yok. İnternet bağlantını kontrol edip tekrar dene.
+Online_General/Login.Error.Restart	Giriş sırasında bir ağ sorunu oluştu. Lütfen oyunu yeniden başlat.
+Online_General/Login.Error.TempBanned	Hesap şu süreyle yasaklandı:
+Online_General/Login.Error.Title	HATA
+Online_General/Matchmaking Time Elapsed	Geçen Eşleştirme Süresi:
+Online_General/Matchmaking.Error.CharacterStatusDead	Seçtiğin karakter öldü, otomatik olarak başka bir karakter seçilmeye çalışılıyor
+Online_General/Matchmaking.Error.CharacterStatusPartyMember	Ekibindeki birinin karakter durumu geçersiz. Sorunu çözmesini bekleyip tekrar dene
+Online_General/Matchmaking.Error.CharacterStatusRequestFailed	Bir şeyler ters gitti, karakter durumu alınamadı, lütfen tekrar dene
+Online_General/Matchmaking.Error.CharacterStatusUnavailable	Karakter durumu kullanılamıyor. Lütfen başka bir karakter seç ya da 30 saniye bekleyip aynı karakterle tekrar dene
+Online_General/Matchmaking.Error.CheckInternet	Lütfen internet bağlantını kontrol et
+Online_General/Matchmaking.Error.FullError	{0}: {1}.
+Online_General/Matchmaking.Error.Generic	Eşleştirme başarısız oldu
+Online_General/Matchmaking.Error.InvalidIP	Eşleştirme sunucusunun IP adresi alınamadı
+Online_General/Matchmaking.Error.MatchmakingServiceDown	Eşleştirme hizmeti çalışmıyor, daha sonra tekrar dene
+Online_General/Matchmaking.Error.PrivateServerPartySizeTooSmall	Özel sunucu talep edilemedi - ekip boyutu çok küçük. Sunucudan güncel değer alınıyor...
+Online_General/Matchmaking.Error.QosFailure	QoS belirlenemedi, eşleştirme ciddi biçimde aksıyor
+Online_General/Matchmaking.Error.RateLimited	Arka arkaya çok fazla eşleştirme denemesi yapıldı, sonraki denemeden önce bir dakika bekle
+Online_General/Matchmaking.Error.ServerProvisioningFailed	Sunucu hazırlama başarısız oldu
+Online_General/Matchmaking.Error.Unexpected	Beklenmeyen bir hata oluştu
+Online_General/MatchmakingCancel	İptal
+Online_General/MatchmakingDeploy	Göreve Çık
+Online_General/MatchmakingMap	Eşleştirme Haritası:
+Online_General/MatchmakingStatus	Eşleştirme Durumu:
+Online_General/Online.Disconnected.Reboot	Sunucularla bağlantın kesildi.\nYeniden bağlanıp tekrar göreve çıkmak için lütfen oyunu yeniden başlat.
+Online_General/Online.JoinSessionFailed	Oturuma katılma başarısız oldu.
+Online_General/Online.JoinSessionFailedReasonFmt	Oturuma katılma başarısız:\n{0}
+Online_General/Online.LostConnectionToHost	Sunucuyla Bağlantı Koptu
+Online_General/Online.MustBeSignedIn	Şu anda giriş yapmış değilsin.\nHesap bilgilerini doğrulayıp tekrar dene.
+Online_General/ServerProvisioningFailed	Sunucu hazırlama başarısız
+Online_General/UI.console.net.Permission_Check_SignedOut_Content	Çevrimiçi içeriğe erişmek için giriş yapmalısın
+Online_General/UI.console.net.Permission_Check_SignedOut_PS	Çevrimiçi içeriğe erişmek için bir PlayStation™Network hesabıyla giriş yapmalısın.
+Online_General/UI.GameMode.SoloDeploy	Tek Başına Çık
+Online_General/UI.GameMode.SoloMode.OptionName	Tek Başına Oyna
+Online_General/UI.GameMode.SoloMode.Tooltip	Tek Kişilik Oyunda oyunu kendi başına deneyimle. Tek Kişilik Oyun, Çevrimiçi ilerleyişine sayılmaz. İstatistiklere veya başarımlara katkıda bulunmaz.
+Online_General/UI.Matchmaking.GamePrivacy	Maç Gizliliği
+Online_General/UI.Matchmaking.GamePrivacy.FillSquad	Ekibi Doldur
+Online_General/UI.Matchmaking.GamePrivacy.Party	Sadece Ekip
+Online_General/UI.MatchMaking.GamePrivacy.PrivateMatch	Özel Maç
+Online_General/UI.Matchmaking.GamePrivacy.Public	Herkese Açık
+Online_General/UI.Matchmaking.GamePrivacy.Solo	Özel
+Online_General/UI.Matchmaking.GamePrivacy.Tooltip.NonLeader	Maç Gizliliği ayarını yalnızca Ekip lideri değiştirebilir
+Online_General/UI.Matchmaking.GamePrivacy.Tooltip.PartyTooSmall	Özel Lobi başlatmak için {0} Ekip Üyesi gerekir
+Online_General/UI.Matchmaking.TooLong.ChangeParameters	Eşleştirme çok uzun sürüyor. Eşleştirme ayarlarını değiştirmeyi düşünebilirsin
+Online_General/UI.PhoneBook.Add	Ekle
+Online_General/UI.PhoneBook.Close	Kapat
+Online_General/UI.Phonebook.DeclinePending	Bekleyen tüm gelen arkadaşlık isteklerini reddet.
+Online_General/UI.PhoneBook.Description	Arkadaşının kodunu buraya ekle ve İstek Gönder'e bas
+Online_General/UI.PhoneBook.InviteCodeHeader	Arkadaşının Davet Kodunu Gir
+Online_General/UI.PhoneBook.InviteCodeHeader2	Arkadaş Ekle
+Online_General/UI.PhoneBook.SendRequest	Arkadaşlık İsteği Gönder
+Online_General/UI.PhoneBook.SendRequest2	İstek Gönder
+Online_General/UI.PhoneBook.TypeCode	Arkadaş Kodunu Yaz
+Online_General/UI.PlayerInvite.AcceptFriend	Arkadaşlık Davetini Kabul Et
+Online_General/UI.PlayerInvite.AcceptParty	Ekip Davetini Kabul Et
+Online_General/UI.PlayerInvite.AcceptSoloMode	Bu daveti kabul etmek seni ana menüye döndürecek. Devam edilsin mi?
+Online_General/UI.PlayerInvite.DeclineFriend	Arkadaşlık Davetini Reddet
+Online_General/UI.PlayerInvite.DeclineParty	Ekip Davetini Reddet
+Online_General/UI.PlayerInvite.InviteParty	Ekibe Davet Et
+Online_General/UI.PlayerInvite.SendFriend	Arkadaşlık Daveti Gönder
+Online_General/UI.PlayerInvite.Unfriend	Arkadaşlıktan Çıkar
+Online_General/UI.PlayerReporting.Block	Kullanıcıyı Engelle
+Online_General/UI.PlayerReporting.Kick	At
+Online_General/UI.PlayerReporting.LeaveParty	Ekipten Ayrıl
+Online_General/UI.PlayerReporting.Mute	Sustur
+Online_General/UI.PlayerReporting.Profile	Profili Görüntüle
+Online_General/UI.PlayerReporting.Promote	Lider Yap
+Online_General/UI.PlayerReporting.Report	Bildir
+Online_General/UI.PlayerReporting.Unblock	Kullanıcının Engelini Kaldır
+Online_General/UI.PlayerReporting.Unmute	Susturmayı Kaldır
+Online_General/UI.SocialMenu.Blocked	Engel
+Online_General/UI.SocialMenu.Copy	Kopyala
+Online_General/UI.SocialMenu.FriendInviteAccepted	Arkadaşlık daveti kabul edildi!
+Online_General/UI.SocialMenu.FriendInviteReceived	{0} kişisinden arkadaşlık daveti
+Online_General/UI.SocialMenu.FriendInviteSentFail	Arkadaşlık daveti gönderilemedi...
+Online_General/UI.SocialMenu.FriendInviteSentSuccess	Arkadaşlık daveti başarıyla gönderildi!
+Online_General/UI.SocialMenu.Friends	Arkadaş
+Online_General/UI.SocialMenu.InGameStatus.InLobby	Lobide
+Online_General/UI.SocialMenu.InGameStatus.InMainMenu	Ana Menüde
+Online_General/UI.SocialMenu.InGameStatus.InTutorial	Öğreticide
+Online_General/UI.SocialMenu.InGameStatus.PlayingGame	Oyunda
+Online_General/UI.SocialMenu.Offline	Çevrimdışı
+Online_General/UI.SocialMenu.Online	Çevrimiçi
+Online_General/UI.SocialMenu.PartyDisbanded	Ekip dağıldı!
+Online_General/UI.SocialMenu.PartyInviteReceived	{0} seni bir ekibe davet etti!
+Online_General/UI.SocialMenu.PartyInviteRejected	Ekip daveti reddedildi...
+Online_General/UI.SocialMenu.PartyInviteRejectedAlreadyPartied	Ekip daveti başarısız. Alıcı zaten bir ekipte.
+Online_General/UI.SocialMenu.PartyInviteRejectedBlocked	Ekip daveti başarısız. Alıcı sosyal etkileşimleri engellemiş.
+Online_General/UI.SocialMenu.PartyInviteRejectedBuildMismatch	İstemci sürümü uyuşmazlığı nedeniyle ekip daveti başarısız oldu.
+Online_General/UI.SocialMenu.PartyInviteRejectedError	Ekip daveti hatası.
+Online_General/UI.SocialMenu.PartyInviteRejectedExpired	Ekip daveti başarısız. Davetin süresi doldu.
+Online_General/UI.SocialMenu.PartyInviteRejectedNoCharacter	Ekip daveti başarısız. Alıcının aktif karakteri yok.
+Online_General/UI.SocialMenu.PartyInviteRejectedUnableToReceive	Ekip daveti başarısız. Alıcı davet alamıyor.
+Online_General/UI.SocialMenu.PartyInviteSentFail	Ekip daveti gönderilemedi...
+Online_General/UI.SocialMenu.PartyInviteSentSuccess	Ekip daveti gönderildi!
+Online_General/UI.SocialMenu.PartyJoined	Bir ekibe katıldın!
+Online_General/UI.SocialMenu.PartyJoinFail	Ekibe katılınamadı...
+Online_General/UI.SocialMenu.PartyLeader	Lider
+Online_General/UI.SocialMenu.PartyLeaderChanged	Artık ekip lideri {0}!
+Online_General/UI.SocialMenu.PartyMemberJoined	{0} ekibe katıldı!
+Online_General/UI.SocialMenu.PartyMemberLeft	{0} ekipten ayrıldı...
+Online_General/UI.SocialMenu.Recent	Geçmiş
+Online_General/UI.SocialMenu.Refresh	Yenile
+Online_General/UI.SocialMenu.Requests	İstek
+Online_General/UI.SoloMode.SoloOff	Tek Kişilik: Kapalı
+Online_General/UI.SoloMode.SoloOn	Tek Kişilik: Açık
