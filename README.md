@@ -39,7 +39,7 @@ Depodaki `kaynak` klasörü çevirinin kaynak dosyalarıdır, kurulum için gere
 Tarafımdan yapay zekâ desteğiyle hazırlanmış, oyun içinde kontrol edilmiş bir çeviridir.
 Teşekkürler! :)
 
-[Virüs Total](https://www.virustotal.com/gui/file/ba619ffea906bacfda641fee396d09b1ea046577a112d4689633264d4465b25f)
+[Virüs Total](https://www.virustotal.com/gui/file/5f251e3f7116e8ee98038b76cca7922d8fefc2e7674b9fea01f714407ad7a93c)
 
 © 2026 Qude. Çeviri dosyalarının izinsiz olarak başka bir yerde yayınlanması yasaktır. Paylaşmak için bu sayfanın bağlantısını kullanın. Ayrıntılar: [Lisans](LICENSE.md)
 
