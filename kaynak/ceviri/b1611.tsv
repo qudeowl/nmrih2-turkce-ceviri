@@ -52,11 +52,11 @@ UI_General/No	Hayır
 UI_General/Ok	Tamam
 UI_General/Play	Oyna
 UI_General/Reset	Sıfırla
-UI_General/RestoreDefault	Varsayılanlara dön
+UI_General/RestoreDefault	Varsayılana Dön
 UI_General/Save	Kaydet
 UI_General/Search	Aranıyor
-UI_General/Settings.ApplyChanges	Değişiklikleri Uygula
-UI_General/Settings.DiscardChanges	Değişiklikleri Yoksay
+UI_General/Settings.ApplyChanges	Uygula
+UI_General/Settings.DiscardChanges	Geri Al
 UI_General/Settings.Recommended	Önerilen
 UI_General/Settings.RecommendedSampling	Önerilen Örnekleme
 UI_General/UI.Accessibility.Crosshair	Nişangâh
