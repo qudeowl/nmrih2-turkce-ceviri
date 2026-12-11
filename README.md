@@ -37,7 +37,7 @@ Depodaki `kaynak` klasörü çevirinin kaynak dosyalarıdır, kurulum için gere
 ## Emeği Geçenler
 
 Tarafımdan yapay zekâ desteğiyle hazırlanmış, oyun içinde kontrol edilmiş bir çeviridir.
-Teşekkürler! :)
+Desteğiniz için teşekkürler! Geri bildirimlerinizi ve sorunlarınızı buradan veya Technopat üzerinden iletebilirsiniz. Keyifli oyunlar!
 
 [Technopat](https://www.technopat.net/sosyal/konu/no-more-room-in-hell-2-turkce-yama.4216920/)
 
