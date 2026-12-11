@@ -40,7 +40,6 @@ Tarafımdan yapay zekâ desteğiyle hazırlanmış, oyun içinde kontrol edilmi�
 Desteğiniz için teşekkürler! Geri bildirimlerinizi ve sorunlarınızı buradan veya Technopat üzerinden iletebilirsiniz. Keyifli oyunlar!
 
 [Technopat](https://www.technopat.net/sosyal/konu/no-more-room-in-hell-2-turkce-yama.4216920/)
-
 [Virüs Total](https://www.virustotal.com/gui/file/5f251e3f7116e8ee98038b76cca7922d8fefc2e7674b9fea01f714407ad7a93c)
 
 © 2026 Qude. Çeviri dosyalarının izinsiz olarak başka bir yerde yayınlanması yasaktır. Paylaşmak için bu sayfanın bağlantısını kullanın. Ayrıntılar: [Lisans](LICENSE.md)
