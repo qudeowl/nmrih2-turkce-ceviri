@@ -6,18 +6,18 @@ UI_General/UI.HowToPlay.Map	Harita için {Key} tuşuna bas
 UI_General/UI.HowToPlay.Ping	İşaretlemek için {Key} tuşuna bas
 UI_General/UI.HowToPlay.PushToTalk	Bas-Konuş için {Key} tuşuna bas
 UI_General/UI.HowToPlay.Text.01	No More Room in Hell 2 son derece zorlu olacak şekilde tasarlandı: Hayatta kalmak için elindeki her şeyi ortaya koyman gerekecek.
-UI_General/UI.HowToPlay.Text.02	Her görev Müdahaleci'ni kalıcı ölüm riskine sokar. Zamanla daha güçlü Yetenekler açabilmek için onu hayatta tut.
+UI_General/UI.HowToPlay.Text.02	Her görev Müdahalecini kalıcı ölüm riskine sokar. Zamanla daha güçlü Yetenekler açabilmek için onu hayatta tut.
 UI_General/UI.HowToPlay.Text.03	Dikkatli ol. Yalnız ve savunmasız başlıyorsun.
 UI_General/UI.HowToPlay.Text.04	Pusulanı kullan, müttefiklerini bul ve son hedefe ulaşmak için birlikte çalış.
 UI_General/UI.HowToPlay.Text.05	Yapabildiğin sürece zombilerden kaç ve cephaneni idareli kullan. Ölüler üstüne gelmeye devam edecek. Çoğu zaman çatışmaktan kaçınmak daha iyidir.
 UI_General/UI.HowToPlay.Text.06	Çevreyi olabildiğince kullan.
 UI_General/UI.HowToPlay.Text.07	Arkandaki kapıları kapat ve zaman kazanmak için barikat kullan.
-UI_General/UI.HowToPlay.Text.08	Patlayıcı olarak kullanabileceğin Patlayıcı Varil ve Bidonlara dikkat et.
+UI_General/UI.HowToPlay.Text.08	Silah olarak kullanabileceğin Patlayıcı Varillere ve Bidonlara dikkat et.
 UI_General/UI.HowToPlay.Text.09	Zombilerin sana ulaşamayacağı yüksek sandık veya konteyner gibi güvenli alanlardan yararlanıp iyileş ya da envanterini yeniden düzenle.
 UI_General/UI.HowToPlay.Text.10	Ekipmanı stratejik biçimde topla.
 UI_General/UI.HowToPlay.Text.11	Envanterini dikkatli yönet. Her şeyi yanında taşıyamayacaksın.
 UI_General/UI.HowToPlay.Text.12	Malzeme eşyaları envanterde yer kaplamaz, karakter XP'si kazandırır ve yeni Yetenekler açmana yardımcı olur.
-UI_General/UI.HowToPlay.Text.13	Birlikte çalışın... ve ziyafetlerinden hâlâ kan içinde olan taze zombilere dikkat edin, onlar öyle kolay ölmüyor!
+UI_General/UI.HowToPlay.Text.13	Birlikte çalış... ve ziyafetlerinden hâlâ kan içinde olan taze zombilere dikkat et, onlar öyle kolay ölmüyor!
 UI_General/UI.HowToPlay.Title	Nasıl oynanır
 UI_General/UI.HUD.AbandonAvailable	Erken Tahliye Mümkün
 UI_General/UI.HUD.Abandoning	Terk Ediliyor
@@ -30,7 +30,7 @@ UI_General/UI.HUD.ReinforcementsIncoming	Takviye Geliyor
 UI_General/UI.HUD.RespawnDisabled.AlertMessage	Yeniden Doğma Devre Dışı
 UI_General/UI.HUD.RespawnPending	Takım arkadaşların bir ana hedefi tamamladığında yeniden doğacaksın
 UI_General/UI.HUD.RespawnPending.Interval	Kısa bir gecikmenin ardından yeniden doğacaksın
-UI_General/UI.HUD.RespawnPending.NextRespawnTime	{Minutes}d {Seconds}sn içinde yeniden doğuyorsun
+UI_General/UI.HUD.RespawnPending.NextRespawnTime	{Minutes}dk {Seconds}sn içinde yeniden doğuyorsun
 UI_General/UI.InGameMenu.ConfirmRejoinGame	Oyuna Yeniden Katıl
 UI_General/UI.InGameMenu.Credits	Kredi
 UI_General/UI.InGameMenu.CreditsEarned	Kazanılan Kredi
@@ -104,7 +104,7 @@ UI_General/UI.LoadingScreenHints.09	Haplar enfeksiyonu bir süre geciktirebilir,
 UI_General/UI.LoadingScreenHints.10	Silahında her zaman tek bir mermi bulundur. Hızlı bir kaçış, onlardan biri olmaktan iyidir.
 UI_General/UI.LoadingScreenHints.11	Enfekte olduysan gen tedavisi hayatını kurtarabilir... Ya da bir başkasının hayatını.
 UI_General/UI.LoadingScreenHints.12	Dar bir geçitte yakın dövüş silahı ateşli silahtan daha iyi olabilir, yeter ki kendini yorma.
-UI_General/UI.LoadingScreenHints.13	Bir maça getirmek için eşyaları Teçhizat'a kuşan. Ölürsen onları kaybedersin.
+UI_General/UI.LoadingScreenHints.13	Maça götürmek için eşyaları Teçhizatına kuşan. Ölürsen onları kaybedersin.
 UI_General/UI.LoadingScreenHints.14	Teçhizatlar karaktere özeldir ve eşyalar müdahaleciler arasında paylaşılamaz.
 UI_General/UI.LoadingScreenHints.15	Toplanan malzemeler tüm oyuncular tahliye olduğunda hesaba katılır. Daha iyi ödüller için diğer müdahalecilere yardım et!
 UI_General/UI.LoadingScreenHints.16	Sivil Toparlanma Teşkilatı, Eylül 2027'de Sağlık ve İnsani Hizmetler Bakanlığı bünyesinde kuruldu.
@@ -116,18 +116,18 @@ UI_General/UI.LoadingScreenHints.21	NPV ilk olarak, çıktığı Neandertal cese
 UI_General/UI.LoadingScreenHints.22	Pandeminin kaynağı olan "Kulon" adlı Neandertal cesedi, "The Abisko Hunt" adlı gezici serginin bir parçasıydı. Sergide kusursuz durumda bir yünlü mamut cesedi de yer alıyordu.
 UI_General/UI.LoadingScreenHints.23	Virüsün "Lambda" varyantı insan vücuduna uyum sağladı. Sağlıklı bir yetişkini öldürüp cesedini dakikalar içinde canlandırabilir.
 UI_General/UI.LoadingScreenHints.24	NPV, beyinde hızlı iltihaplanmaya yol açan ve sinir sistemini harap eden acımasız bir virüstür. Halüsinasyona neden olduğu söylenir ama bu konu araştırılmamıştır.
-UI_General/UI.LoadingScreenHints.25	Victoria Pierce daha önce ABD Ordusu Yedek Kuvvetleri'nde 25B olarak görev yaptı. Aldığı eğitim onu soğuk gösterse de aynı anda birden fazla ekibi yönetme becerisi kazandırıyor.
+UI_General/UI.LoadingScreenHints.25	Victoria Pierce daha önce ABD Ordusu Yedek Kuvvetlerinde 25B olarak görev yaptı. Aldığı eğitim onu soğuk gösterse de ona aynı anda birden fazla ekibi yönetme becerisi kazandırıyor.
 UI_General/UI.LoadingScreenHints.26	Ölüler ayağa kalkmaya başlamadan önce dünya nihayet pandemiyi atlatmaya başlıyor gibiydi. Vakalar düşüyor, hayat yavaş yavaş normale dönüyordu.
 UI_General/UI.LoadingScreenHints.27	NIDC ve DSÖ pandemiyle mücadele için yoğun biçimde çalışıyordu. Antiviral haplardan yenilikçi gen tedavilerine kadar geniş bir tedavi yelpazesi üzerinde uğraşıyorlardı.
-UI_General/UI.LoadingScreenHints.28	NATO pandeminin küresel tehdidini erkenden fark etti. Katı karantinası ve göreli yalıtılmışlığı sayesinde ana operasyonlarını İzlanda'nın Keflavik kentine taşıdı.
+UI_General/UI.LoadingScreenHints.28	NATO pandeminin küresel tehdidini erkenden fark etti. İzlanda'nın sıkı karantinası ve görece yalıtılmış konumu sayesinde ana operasyonlarını Keflavik'e taşıdı.
 UI_General/UI.LoadingScreenHints.29	13 Eylül 2028: Dünyayı iki yıldır kasıp kavuran NPV pandemisi, bir gecede yaşanan küresel katliamla son biçimine ulaştı. Gün çarşambaydı.
-UI_General/UI.LoadingScreenHints.30	Koşucular, adrenalin dolu, yeni canlanmış cesetlerdir. Seni koşarak geçerler!
+UI_General/UI.LoadingScreenHints.30	Koşucular, adrenalin dolu, yeni canlanmış cesetlerdir. Senden hızlı koşarlar!
 UI_General/UI.LoadingScreenHints.31	Evet, düşersen canın yanar.
 UI_General/UI.LoadingScreenHints.32	Yürüyenler en yaygın zombi türüdür. Büyük gruplar hâlinde ortaya çıkarlar. Seni köşeye sıkıştırmalarına izin verme!
 UI_General/UI.LoadingScreenHints.33	Sendeleyenler yavaş hareket eder ama keskin çığlıkları daha çok ölüyü kendine çeker!
-UI_General/UI.LoadingScreenHints.34	Üstün Zombiler, yakın zamanda bir kurbanı yiyip bitirmiş ölülerdir. Ölümcüldürler ve Canları daha yüksektir.
+UI_General/UI.LoadingScreenHints.34	Üstün Zombiler, yakın zamanda bir kurbanı yiyip bitirmiş ölülerdir. Ölümcüldürler ve canları daha yüksektir.
 UI_General/UI.Loadout.CharacterWarning	Satın alınan ve kuşanılan Teçhizat eşyaları yalnızca mevcut Müdahaleci içindir ve Müdahaleci öldüğünde kaybolur.
-UI_General/UI.Loadout.Equipped	Kuşanılı
+UI_General/UI.Loadout.Equipped	Kuşanıldı
 UI_General/UI.Loadout.Owned	Sahip Olunan
 UI_General/UI.Loadout.PreRequitieData	Gereksinimler
 UI_General/UI.MainMenu.LastMatchResult.Defeat	Görev Başarısız!
@@ -135,7 +135,7 @@ UI_General/UI.MainMenu.LastMatchResult.Victory	Görev Başarılı!
 UI_General/UI.MainMenu.Marketing.Discord	Discord
 UI_General/UI.MainMenu.Marketing.Steam	Steam Topluluk Merkezi
 UI_General/UI.MainMenu.OpenTutorial	Atış Poligonu
-UI_General/UI.MainMenu.OpenTutorial.DisabledTooltip.InParty	Bir partideyken eğitim modları kullanılamaz.
+UI_General/UI.MainMenu.OpenTutorial.DisabledTooltip.InParty	Bir ekipteyken eğitim modları kullanılamaz.
 UI_General/UI.MainMenu.OpenTutorial.DisabledTooltip.Matchmaking	Eşleştirme sırasında eğitim modları kullanılamaz.
 UI_General/UI.MainMenu.OpenTutorial.DisabledTooltip.ShaderCompilation	İlk gölgelendirici derlemesi sürerken eğitim modları kullanılamaz.
 UI_General/UI.MainMenu.OpenTutorial.Guided	Öğretici

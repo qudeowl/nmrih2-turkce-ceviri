@@ -1,6 +1,6 @@
 UI_General/UI.SocialMenu.FriendList.Squad	Ekip
 UI_General/UI.SocialMenu.FriendsAndSquad	Arkadaşlar ve Ekip
-UI_General/UI.SocialMenu.InviteList.AddFriend	Arkadaşının kodunu buraya ekle ve İstek Gönder'e bas
+UI_General/UI.SocialMenu.InviteList.AddFriend	Arkadaşının kodunu buraya ekle ve İstek Gönder düğmesine bas
 UI_General/UI.SocialMenu.InviteList.Blocked	Engellenen Kullanıcılar
 UI_General/UI.SocialMenu.InviteList.Blocked.Empty	Engellenen Kullanıcı Yok
 UI_General/UI.SocialMenu.InviteList.Blocked.Label	Engellenen kullanıcılar sana arkadaşlık veya ekip daveti gönderemez
@@ -76,7 +76,7 @@ UI_General/UI.Visibility.Description.DynamicGroup	Grup üyeleri hakkında bilgi 
 UI_General/UI.Visibility.Description.ExtractionCountdown	Tahliye olayları ve uyarıları için bir sayaç gösterir.
 UI_General/UI.Visibility.Description.ExtractionMarker	Hedef dışı işaretlerin konumunu belirtir (Tahliye ve Malzeme Bırakma).
 UI_General/UI.Visibility.Description.FullUI	Uyarı veren tüm arayüz ögelerini her zaman gösterir.
-UI_General/UI.Visibility.Description.GrabWidget	Yakalanmadan kurtulmak için etkileşim uyarısı gösterir.
+UI_General/UI.Visibility.Description.GrabWidget	Bir zombi seni yakaladığında kurtulman için etkileşim uyarısı gösterir.
 UI_General/UI.Visibility.Description.Healthbar	Oyuncunun can durumunu gösterir.
 UI_General/UI.Visibility.Description.InputGuide	Kullanılabilir eylemleri ilgili tuş bilgisiyle birlikte gösterir.
 UI_General/UI.Visibility.Description.InputGuideConsole	Kullanılabilir eylemleri ilgili düğme bilgisiyle birlikte gösterir.
@@ -142,12 +142,12 @@ UI_General/UI.Visibility.Setting.AlwaysShow	Her Zaman Göster
 UI_General/UI.Visibility.Setting.HeaderTitle	Oyun Arayüzü Görünürlüğü
 UI_General/UI.Visibility.Setting.NeverShow	Asla Gösterme
 UI_General/UI.Visibility.Setting.Nightmare	Kâbus Modu
-UI_General/UI.Visibility.Setting.PresetDescription	Bir görünürlük hazır ayarı seç ya da özelleştirmek için Özel'i seç.
+UI_General/UI.Visibility.Setting.PresetDescription	Bir görünürlük hazır ayarı seç ya da özelleştirmek için Özel seçeneğini seç.
 UI_General/UI.Visibility.Setting.PresetTitle	Görünürlük Hazır Ayarı
 UI_General/UI.Visibility.Setting.ShowInCompass	Pusula Açıkken Göster
-UI_General/UI.Welcome.01	Erken Erişim'de oynayarak oyunun gelişimine destek verdiğin için teşekkürler!
-UI_General/UI.Welcome.02	1.0 sürümünü birlikte şekillendirme fırsatı bulurken, yakında çıkacak No More Room in Hell 2'ye bu erken bakıştan keyif almanı umuyoruz.
-UI_General/UI.Welcome.03	Erken Erişim'deki No More Room in Hell 2 hâlâ üzerinde çalışılan bir yapımdır. Birçok özellik, içerik ve genel iyileştirme aktif geliştirme aşamasındadır ve kimliğine dair bazı unsurlar henüz mevcut değildir. Geri bildirimlerinin desteğiyle oyunun bu yıl gerçekleşecek 1.0 çıkışına doğru hızla gelişip iyileşmesini dört gözle bekliyoruz.
+UI_General/UI.Welcome.01	Erken Erişimde oynayarak oyunun gelişimine destek verdiğin için teşekkürler!
+UI_General/UI.Welcome.02	1.0 sürümünü birlikte şekillendirme fırsatı bulurken, yakında çıkacak No More Room in Hell 2'nin bu erken sürümünden keyif almanı umuyoruz.
+UI_General/UI.Welcome.03	Erken Erişimdeki No More Room in Hell 2 hâlâ üzerinde çalışılan bir yapımdır. Birçok özellik, içerik ve genel iyileştirme aktif geliştirme aşamasındadır ve kimliğine dair bazı unsurlar henüz mevcut değildir. Geri bildirimlerinin desteğiyle oyunun bu yıl gerçekleşecek 1.0 çıkışına doğru hızla gelişip iyileşmesini dört gözle bekliyoruz.
 UI_General/UI.Welcome.04	Oyunun hikâyesi zamanla açılacak. Her harita, oyunun kapsayıcı hikâyesinde yeni bir bölümü temsil edecek. Güncellemeler hem içerik hem de anlatı bağlamı getirecek. Virüs ve insanlığın ölülere karşı verdiği mücadele hakkında daha fazlasını öğreneceksin.
 UI_General/UI.Welcome.05	Neyin iyileştirilmesini istediğini anlamamıza yardım et! Seninle birlikte destansı ve etkileşimli bir zombi sineması deneyimini inceden inceye şekillendirmeyi dört gözle bekliyoruz.
 UI_General/UI.Welcome.06	CRC'ye katıl ve direnişin parçası ol!

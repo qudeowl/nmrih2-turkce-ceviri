@@ -1,7 +1,7 @@
 Items_General/Item.Gear.Satchel.Name	Çanta
 Items_General/Item.Gear.Taclite.Description	Acil servislerin sevdiği sağlam ve dayanıklı alüminyum el feneri. Yedek pil almayı unutma!
 Items_General/Item.Gear.Taclite.Name	Taktik El Feneri
-Items_General/Item.Handgun.1911.Description	Harras Firearms bu efsanevi tek hareketli .45 ACP beygirini 100 yılı aşkın süredir üretiyor.
+Items_General/Item.Handgun.1911.Description	Harras Firearms bu efsanevi tek hareketli .45 ACP emektarını 100 yılı aşkın süredir üretiyor.
 Items_General/Item.Handgun.1911.Name	M1911A1
 Items_General/Item.Handgun.GeneTherapy.Description	DNA'na özel olarak sentezlenen deneysel bir tedavi. Yalnızca bir kez kullanılması yeterli. Olumsuz yan etkileri olabilir.
 Items_General/Item.Handgun.GeneTherapy.Name	Deneysel Gen Tedavisi
@@ -16,15 +16,15 @@ Items_General/Item.Medical.Adrenaline.Name	Adrenalin İğnesi
 Items_General/Item.Medical.Bandages.Description	Yaralar üzerinde sabit ve eşit basınç oluşturarak acıyı dindiren ve kanamayı durduran gazlı bez bandajlar.
 Items_General/Item.Medical.Bandages.Inventory	Canı orta düzeyde yenileyen sarf malzemesi.
 Items_General/Item.Medical.Bandages.Name	Bandaj
-Items_General/Item.Medical.Medkit.Description	Dikiş, bandaj ve ağrı kesici içeren temel acil ilk yardım çantası. Canın büyük bölümünü yeniler.
+Items_General/Item.Medical.Medkit.Description	Dikiş, bandaj ve ağrı kesici içeren temel acil ilk yardım çantası. Büyük miktarda can yeniler.
 Items_General/Item.Medical.Medkit.Inventory	Canı büyük ölçüde yenileyen sarf malzemesi.
 Items_General/Item.Medical.Medkit.Name	İlk Yardım Çantası
 Items_General/Item.Medical.Pills.Description	Enfeksiyonu geçici olarak geciktirebilen reçeteli bir ilaç. Etkisi kısa sürer. Yalnızca enfekteyken kullanılabilir.
 Items_General/Item.Medical.Pills.Inventory	Enfeksiyonu tedavi eden sarf malzemesi.
 Items_General/Item.Medical.Pills.Name	Phalanx Hapları
-Items_General/Item.Medical.ReviveSyringe.Description	ABD Ordusu için geliştirilmiş cephe ilacı. Yere düşmüşken kullanılarak otomatik olarak ayağa kalkılabilir.
+Items_General/Item.Medical.ReviveSyringe.Description	ABD Ordusu için geliştirilmiş cephe ilacı. Yere düştüğünde kullanırsan kendi kendine ayağa kalkarsın.
 Items_General/Item.Medical.ReviveSyringe.Name	Canlandırma Şırıngası
-Items_General/Item.Melee.BaseballBat.Wood.Description	Pennsylvania'da üretilmiş, inanılmaz dayanıklı ve sert vuran kırmızı akçaağaçtan yapılma, lig standardında bir sopa.
+Items_General/Item.Melee.BaseballBat.Wood.Description	Pennsylvania'da kırmızı akçaağaçtan üretilmiş, inanılmaz dayanıklı ve sert vuran, lig standardında bir sopa.
 Items_General/Item.Melee.BaseballBat.Wood.Name	Ahşap Beyzbol Sopası
 Items_General/Item.Melee.ClawHammer.Description	"Sanırım elinizdeki tek alet çekiçse, her şeye çiviymiş gibi davranmak cazip geliyor." - Abraham Maslow
 Items_General/Item.Melee.ClawHammer.Name	Tırnaklı Çekiç
@@ -32,11 +32,11 @@ Items_General/Item.Melee.Cleaver.Description	Doğramak ve ayırmak için bir kas
 Items_General/Item.Melee.Cleaver.Name	Satır
 Items_General/Item.Melee.Crowbar.Description	24 inçlik som çelik sökme demiri. Müteahhitlerin ve teorik fizikçilerin gözdesi.
 Items_General/Item.Melee.Crowbar.Name	Levye
-Items_General/Item.Melee.FireAxe.Description	Olağanüstü kaldıraç ve kesme gücü sunan, çift elli kazma başlı kurtarma baltası.
+Items_General/Item.Melee.FireAxe.Description	Olağanüstü kaldıraç ve kesme gücü sunan, iki elli kazma başlı kurtarma baltası.
 Items_General/Item.Melee.FireAxe.Name	Yangın Baltası
 Items_General/Item.Melee.HatchetWoodsman.Description	Dengeli ağırlığı ve keskin kesme ağzıyla bu tek elli el baltası, doğayla iç içe yaşayan sert mizaçlılar için birebir.
 Items_General/Item.Melee.HatchetWoodsman.Name	El Baltası
-Items_General/Item.Melee.HockeyStick.Description	Karbon fiberden üretilen bu hafif hokey sopası hem dayanıklılık hem menzil sunuyor.
+Items_General/Item.Melee.HockeyStick.Description	Karbon fiberden üretilen bu hafif hokey sopası hem sağlamlık hem menzil sunuyor.
 Items_General/Item.Melee.HockeyStick.Name	Hokey Sopası
 Items_General/Item.Melee.KitchenKnife.Description	Dilimlemek, doğramak, kıymak, parçalamak - bu paslanmaz çelik mutfak bıçağı hepsini yapar!
 Items_General/Item.Melee.KitchenKnife.Name	Mutfak Bıçağı
@@ -59,13 +59,13 @@ Items_General/Item.Melee.Rebar.Name	İnşaat Demiri
 Items_General/Item.Melee.Shovel.Description	Ev bahçelerinden büyük şantiyelere kadar her yerde kullanılan yaygın sivri uçlu kürek.
 Items_General/Item.Melee.Shovel.Name	Kürek
 Items_General/Item.Melee.Sledgehammer.Description	Garajların ve şantiyelerin vazgeçilmezi. 30 inçlik sapın ucundaki som çelik baş korkutucu bir kinetik güç üretiyor.
-Items_General/Item.Melee.Sledgehammer.Inventory	Künt hasar veren çift elli silah.
+Items_General/Item.Melee.Sledgehammer.Inventory	Künt hasar veren iki elli silah.
 Items_General/Item.Melee.Sledgehammer.Name	Balyoz
 Items_General/Item.Melee.TableLamp.Description	Boru
 Items_General/Item.Melee.TableLamp.Name	Masa Lambası
 Items_General/Item.Melee.TireIron.Description	Dövme çelikten yapılma bu bijon anahtarı hemen her yerde garajların ve atölyelerin vazgeçilmezi.
 Items_General/Item.Melee.TireIron.Name	Bijon Anahtarı
-Items_General/Item.Melee.TreeTrimmer.Description	Uzun erişimli ve keskin ağızlı, çift elli dal budama makası.
+Items_General/Item.Melee.TreeTrimmer.Description	Uzun erişimli ve keskin ağızlı, iki elli dal budama makası.
 Items_General/Item.Melee.TreeTrimmer.Name	Dal Budama Makası
 Items_General/Item.Melee.WreckingBar.Description	Bir şeyi tanınmayacak hâle getirmen gerektiğinde.
 Items_General/Item.Melee.WreckingBar.Name	Sökme Levyesi
@@ -73,7 +73,7 @@ Items_General/Item.Melee.WrenchLarge.Description	Som çelikten yapılmış ekstr
 Items_General/Item.Melee.WrenchLarge.Name	Büyük Somun Anahtarı
 Items_General/Item.Melee.WrenchSmall.Description	Yaygın, som çelik ayarlı anahtar. Hem bakımda hem nefsi müdafaada çok yönlü.
 Items_General/Item.Melee.WrenchSmall.Name	Ayarlı Anahtar
-Items_General/Item.Rifle.1873.Description	"Batı'yı fetheden silah"ın düzgün yapılmış modern bir kopyası, .357 Magnum kalibreli.
+Items_General/Item.Rifle.1873.Description	"Batı'yı fetheden silah"ın .357 Magnum kalibreli, düzgün yapılmış modern bir kopyası.
 Items_General/Item.Rifle.1873.Name	Rochester 1873
 Items_General/Item.Rifle.Gruber22.Description	Şimdiye kadar üretilmiş en popüler .22LR tüfeği. Hem ilk kez silah tutanlar hem koleksiyoncular kullanıyor.
 Items_General/Item.Rifle.Gruber22.Name	Gruber 922
@@ -81,23 +81,23 @@ Items_General/Item.Rifle.GruberRanch.Description	5.56mm NATO kalibreli, ucuz, ya
 Items_General/Item.Rifle.GruberRanch.Name	Gruber Ranch
 Items_General/Item.Rifle.Hunter85.Description	Zorlu doğa koşullarında performans için tasarlanmış Fin yapımı sürgülü av tüfeği.
 Items_General/Item.Rifle.Hunter85.Name	Hunter 85
-Items_General/Item.Rifle.M14.Description	Hem atıcıya hem hedefe korku ve saygı salan tam güçlü tüfekler çağının kuğu şarkısı.
+Items_General/Item.Rifle.M14.Description	Hem atıcıda hem hedefte korku ve saygı uyandıran tam güçlü tüfekler çağının kuğu şarkısı.
 Items_General/Item.Rifle.M14.Name	M14 Muharebe Tüfeği
-Items_General/Item.Rifle.M7.Description	M7A1, ABD Ordusu'nun kullandığı güçlü ve son teknoloji bir saldırı tüfeği.
+Items_General/Item.Rifle.M7.Description	M7A1, ABD Ordusunun kullandığı güçlü ve son teknoloji bir saldırı tüfeği.
 Items_General/Item.Rifle.M7.Name	M7A1
 Items_General/Item.Rifle.MC15.Description	Minuteman Karabinası, uygun fiyatlı ve popüler bir sivil yarı otomatik tüfek.
 Items_General/Item.Rifle.MC15.Name	MC-15
-Items_General/Item.Rifle.Precision.Description	Adını hak eden, 6.8x51mm kalibreli askerî sınıf sürgülü tüfek. Akıcı sürgüsü ve iğne ucu isabetli serbest yüzen namlusuyla övgü topluyor
+Items_General/Item.Rifle.Precision.Description	Adını hak eden, 6.8x51mm kalibreli askerî sınıf sürgülü tüfek. Akıcı sürgüsü ve nokta atışı isabet sağlayan serbest namlusuyla övgü topluyor.
 Items_General/Item.Rifle.Precision.Name	Bauer Precision
 Items_General/Item.Shotgun.590A1.Description	Sentetik gövdesi ve 8 fişeklik şarjörüyle ev savunması veya kolluk hizmeti için mükemmel bir pompalı.
 Items_General/Item.Shotgun.590A1.Name	590A1
 Items_General/Item.Shotgun.DT11.Description	Üst düzey, ısmarlama İtalyan yapımı süperpoze 12 kalibre av tüfeği. Ağırlıklı olarak sülün avı ve skeet atışında kullanılır.
 Items_General/Item.Shotgun.DT11.Name	Fierra DB12
-Items_General/Item.Shotgun.X12.Description	Rochester Arms'ın müsabaka atışları için tasarladığı göz alıcı yarı otomatik pompalı.
+Items_General/Item.Shotgun.X12.Description	Rochester Arms'ın müsabaka atışları için tasarladığı göz alıcı yarı otomatik av tüfeği.
 Items_General/Item.Shotgun.X12.Name	X12 Super
 Items_General/Item.SMG.MP5A4.Description	Şimdiye kadar üretilmiş en yaygın hafif makineli tabanca. Dünyanın dört bir yanındaki polis birimleri kullanıyor. Dengeli tasarımı, seri atışta kontrolü kolaylaştırıyor.
 Items_General/Item.SMG.MP5A4.Name	MP5A4
-Items_General/Item.Throwable.Grenade_M67.Description	Comp B patlayıcıyla doldurulmuş, çelik gövdeli beyzbol tipi el bombası. 3,5 saniyelik fitili var ve 5 metrelik yarıçapta ölümcül.
+Items_General/Item.Throwable.Grenade_M67.Description	Comp B patlayıcıyla doldurulmuş, çelik gövdeli beyzbol tipi el bombası. 3,5 saniyelik gecikmeli tapası var ve 5 metrelik yarıçapta ölümcül.
 Items_General/Item.Throwable.Grenade_M67.Name	M67 El Bombası
 Items_General/Item.Throwable.Molotov.Description	Harikulade basit bir yakıcı düzenek olan Molotof kokteylinin, proletaryanın sorunlarını çözme konusunda uzun bir geçmişi var.
 Items_General/Item.Throwable.Molotov.Name	Molotof Kokteyli

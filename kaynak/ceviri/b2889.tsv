@@ -2,25 +2,25 @@ UI_Progression/Difficulty.Default.Name	Varsayılan
 UI_Progression/Difficulty.Description.Easy	Yeni oyunculara önerilen, belirli aralıklarla yeniden doğmanın olduğu bir deneyim.
 UI_Progression/Difficulty.Description.Hard	Daha büyük tehdit, daha iyi ganimet, yeniden doğuş yok. Hatalar daha çok canını yakar.
 UI_Progression/Difficulty.Description.Nightmare	Ya şan ya mezar. En kötü kâbusunla yüzleş ya da denerken öl.
-UI_Progression/Difficulty.Description.Normal	Zorlu ama affedici, kontrol noktası tabanlı yeniden doğuşlarla.
+UI_Progression/Difficulty.Description.Normal	Zorlu ama affedici. Kontrol noktalarında yeniden doğarsın.
 UI_Progression/Difficulty.Level1.Name	Zorluk 1
 UI_Progression/Difficulty.Level2.Name	Zorluk 2
 UI_Progression/Difficulty.Level3.Name	Zorluk 3
 UI_Progression/Difficulty.Level4.Name	Zorluk 4
 UI_Progression/Difficulty.Level5.Name	Kâbus
 UI_Progression/Difficulty.Recommendation.Easy	Yeni oyunculara önerilen bir deneyim.
-UI_Progression/Difficulty.Recommendation.Hard	Önerilen: Müdahaleci Lv. 30+
-UI_Progression/Difficulty.Recommendation.Nightmare	Önerilen: Müdahaleci Lv. 40+
-UI_Progression/Difficulty.Recommendation.Normal	Önerilen: Müdahaleci Lv. 15+
+UI_Progression/Difficulty.Recommendation.Hard	Önerilen: Müdahaleci Sv. 30+
+UI_Progression/Difficulty.Recommendation.Nightmare	Önerilen: Müdahaleci Sv. 40+
+UI_Progression/Difficulty.Recommendation.Normal	Önerilen: Müdahaleci Sv. 15+
 UI_Progression/Difficulty.Title.Easy	Başlangıç
 UI_Progression/Difficulty.Title.Hard	Zor
 UI_Progression/Difficulty.Title.Normal	Normal
 UI_Progression/Progression.Background.AirForceVet	Hava Kuvvetleri Gazisi
-UI_Progression/Progression.Background.AirForceVet.Description	Hava Kuvvetleri'ndeki on iki yıllık hizmetin sana acil müdahale ve stratejik düşünme eğitimi kazandırdı. Bu da seni toparlanma çalışmalarında paha biçilmez bir değer yapıyor.
+UI_Progression/Progression.Background.AirForceVet.Description	Hava Kuvvetlerindeki on iki yıllık hizmetin sana acil müdahale ve stratejik düşünme eğitimi kazandırdı. Bu da seni toparlanma çalışmalarında paha biçilmez bir değer yapıyor.
 UI_Progression/Progression.Background.Anesthesiologist	Anestezi Uzmanı
 UI_Progression/Progression.Background.Anesthesiologist.Description	Farmakoloji ve anesteziyoloji uzmanlığın ile insan vücuduna dair derin bilgin, sahada başkalarının sağlığını korumak için hayati önemde.
 UI_Progression/Progression.Background.Architect	Mimar
-UI_Progression/Progression.Background.Architect.Description	Dayanıklı yapılar tasarlama uzmanlığın, CRC'nin sıklıkla ilgilenmekle görevlendirildiği çöken altyapı sorunları için vazgeçilmez.
+UI_Progression/Progression.Background.Architect.Description	Dayanıklı yapılar tasarlama uzmanlığın, CRC'nin sık sık uğraşmak zorunda kaldığı çöken altyapı sorunlarında vazgeçilmez.
 UI_Progression/Progression.Background.ArmyReservist	Ordu Yedek Askeri
 UI_Progression/Progression.Background.ArmyReservist.Description	Askerî eğitim disiplinini ve dayanıklılığını şekillendirdi. Çeşitli askerî operasyonlardaki geçmişin, seni her kriz durumunda çok yönlü bir güç hâline getiriyor.
 UI_Progression/Progression.Background.ArmyVeteran	Ordu Gazisi
@@ -38,11 +38,11 @@ UI_Progression/Progression.Background.BirdHunter.Description	Birinci sınıf iz 
 UI_Progression/Progression.Background.Carpenter	Marangoz
 UI_Progression/Progression.Background.Carpenter.Description	Uzun bir ahşap ustaları soyundan geliyorsun; ister derme çatma sığınak kur ister barikat güçlendir, yaptığın her şey sapasağlam durur.
 UI_Progression/Progression.Background.CivilEng	İnşaat Mühendisi
-UI_Progression/Progression.Background.CivilEng.Description	Uzmanlaşmış tasarımdaki yılların deneyimiyle, inşaat ve bayındırlık bilgin CRC'nin toparlanma operasyonlarını destekleme görevi için kritik önemde.
+UI_Progression/Progression.Background.CivilEng.Description	Uzmanlık gerektiren tasarım işlerinde geçen yılların kazandırdığı inşaat ve bayındırlık bilgin, CRC'nin toparlanma operasyonları için kritik önemde.
 UI_Progression/Progression.Background.CoastGuard	Sahil Güvenlik Gazisi
-UI_Progression/Progression.Background.CoastGuard.Description	"Semper Paratus" (Daima Hazır). Terhis oldun ama hâlâ hizmet duygusuyla hareket ediyor, Sahil Güvenlik'in sloganıyla yaşıyorsun.
+UI_Progression/Progression.Background.CoastGuard.Description	"Semper Paratus" (Daima Hazır). Terhis oldun ama hâlâ hizmet duygusuyla hareket ediyor, Sahil Güvenliğin sloganıyla yaşıyorsun.
 UI_Progression/Progression.Background.CommunityOrg	Toplum Örgütleyicisi
-UI_Progression/Progression.Background.CommunityOrg.Description	Pandeminin en yoğun döneminde insanları ve kaynakları harekete geçirme yeteneğin kritik önemdeydi. Toplulukları birleştirdin ve CRC'ye destek olma ilhamı verdin.
+UI_Progression/Progression.Background.CommunityOrg.Description	Pandeminin en yoğun döneminde insanları ve kaynakları harekete geçirme yeteneğin kritik önemdeydi. Toplulukları birleştirdin ve onlara CRC'ye destek olmaları için ilham verdin.
 UI_Progression/Progression.Background.ComputerTech	Bilgisayar Teknisyeni
 UI_Progression/Progression.Background.ComputerTech.Description	Pandemi boyunca CRC'de geçirdiğin sürede mantıklı düşüncenle kritik altyapının ayakta tutulmasına yardım ederek paha biçilmez olduğunu kanıtladın.
 UI_Progression/Progression.Background.ConstructionWorker	İnşaat İşçisi
@@ -68,7 +68,7 @@ UI_Progression/Progression.Background.Electrician.Description	Usta Elektrikçi o
 UI_Progression/Progression.Background.Engineer	Mühendis
 UI_Progression/Progression.Background.Engineer.Description	Makine tamirinden sığınak inşasına kadar çeşitli mühendislik alanlarındaki ustalığın, toparlanma çalışmaları için paha biçilmez oldu.
 UI_Progression/Progression.Background.FirearmsInstructor	Atış Eğitmeni
-UI_Progression/Progression.Background.FirearmsInstructor.Description	Yıllarca taktik silah kullanımı öğretmek bilgini bir cankurtarana dönüştürdü. CRC gönüllülerine kendilerini korumayı öğretiyorsun.
+UI_Progression/Progression.Background.FirearmsInstructor.Description	Yıllarca taktik silah kullanımı öğretmek bilgini hayat kurtaran bir beceriye dönüştürdü. CRC gönüllülerine kendilerini korumayı öğretiyorsun.
 UI_Progression/Progression.Background.Firefighter	İtfaiyeci
 UI_Progression/Progression.Background.Firefighter.Description	Her yerdeki itfaiyeciler özverili cesaretin gururlu mirasını sürdürür. Kurtarma ve acil müdahale konusundaki sıkı eğitimin, seni hayat kurtarmaya fazlasıyla hazırlıklı kılıyor.
 UI_Progression/Progression.Background.FootballMVP	Amerikan Futbolu Yıldızı
@@ -90,13 +90,13 @@ UI_Progression/Progression.Background.HockeyPlayer.Description	Yirmi yıllık ho
 UI_Progression/Progression.Background.HVACTech	İklimlendirme Teknisyeni
 UI_Progression/Progression.Background.HVACTech.Description	Isıtma, havalandırma ve iklimlendirme dünyası sana uygulamalı mühendislik deneyimi ve bilgisi kazandırdı. Bu da seni vazgeçilmez bir problem çözücü yapıyor.
 UI_Progression/Progression.Background.LineCook	Mutfak Aşçısı
-UI_Progression/Progression.Background.LineCook.Description	Dokuz yılını mutfak aşçısı olarak geçirdin. Takım çalışması, iletişim ve hasar kontrolündeki ustalığın Müdahaleci olmaya fazlasıyla iyi uyum sağladı.
+UI_Progression/Progression.Background.LineCook.Description	Dokuz yılını bir restoran mutfağında aşçı olarak geçirdin. Takım çalışması, iletişim ve hasar kontrolündeki ustalığın Müdahaleci olmaya fazlasıyla iyi uyum sağladı.
 UI_Progression/Progression.Background.Lumberjack	Oduncu
 UI_Progression/Progression.Background.Lumberjack.Description	Balta sallamak ve ağaç devirmek sana efsanevi bir güç ve dayanıklılık kazandırdı. Bu, soğukkanlılığınla birlikte seni ve arkadaşlarını hayatta tuttu.
 UI_Progression/Progression.Background.MachineryOperator	İş Makinesi Operatörü
 UI_Progression/Progression.Background.MachineryOperator.Description	Ağır iş makinelerini kullanma ve bakımını yapma eğitimin, kritik inşaat ve toparlanma çalışmalarının aksamadan yürümesini sağlıyor. Düzenin yeniden kurulmasına yardım ediyor.
 UI_Progression/Progression.Background.MarineVeteran	Deniz Piyadesi Gazisi
-UI_Progression/Progression.Background.MarineVeteran.Description	Deniz Piyade Seferi Kuvveti'nde geçen on bir yıl kondisyonunu, liderliğini ve disiplinini keskinleştirdi. Bu da seni CRC için kilit bir güç yapıyor.
+UI_Progression/Progression.Background.MarineVeteran.Description	Deniz Piyade Seferi Kuvvetinde geçen on bir yıl kondisyonunu, liderliğini ve disiplinini keskinleştirdi. Bu da seni CRC için kilit bir güç yapıyor.
 UI_Progression/Progression.Background.MartialArtsMaster	Dövüş Sanatları Ustası
 UI_Progression/Progression.Background.MartialArtsMaster.Description	Çocukluğundan beri çalışarak karatede dördüncü dan kazandın. Fiziksel ve zihinsel disiplinin her görevde mükemmelliği garantiliyor.
 UI_Progression/Progression.Background.Mason	Duvar Ustası
@@ -114,11 +114,11 @@ UI_Progression/Progression.Background.Painter.Description	Ayrıntıya olan göz�
 UI_Progression/Progression.Background.Paramedic	Paramedik
 UI_Progression/Progression.Background.Paramedic.Description	Trafik kazalarından kalp durmalarına kadar, hızlı düşüncen ve sarsılmaz ellerin kaotik sahneleri hayat kurtaran operasyonlara dönüştürüyor.
 UI_Progression/Progression.Background.Pharmacologist	Farmakolog
-UI_Progression/Progression.Background.Pharmacologist.Description	Kimya ve biyoloji alanındaki derin eğitiminle, ilaç geliştirme ve kimyasal etkileşimler konusundaki uzmanlığın sahada hayat kurtarabilir ve sorunları çözebilir.
+UI_Progression/Progression.Background.Pharmacologist.Description	Kimya ve biyolojideki derin eğitimin sayesinde ilaç geliştirme ve kimyasal etkileşimler konusundaki uzmanlığın sahada hayat kurtarabilir ve sorunları çözebilir.
 UI_Progression/Progression.Background.Pipefitter	Boru Tesisatçısı
-UI_Progression/Progression.Background.Pipefitter.Description	Kaynak, teknik çizim okuma ve sistem yerleşimi becerilerin altyapı için kilit önemde. Mühendislik anlayışın ise seni CRC için değerli kılıyor.
+UI_Progression/Progression.Background.Pipefitter.Description	Kaynakçılık, teknik çizim okuma ve sistem yerleşimi becerilerin altyapı için kilit önemde. Mühendislik anlayışın ise seni CRC için değerli kılıyor.
 UI_Progression/Progression.Background.Plumber	Tesisatçı
-UI_Progression/Progression.Background.Plumber.Description	Tesisatçı olarak on yıllık uygulamalı deneyimin pratik becerilerini cilaladı. Pisliğe yabancı değilsin. Hızlı düşüncen acil durumların üstesinden gelmenin anahtarı.
+UI_Progression/Progression.Background.Plumber.Description	Tesisatçı olarak on yıllık uygulamalı deneyimin pratik becerilerini geliştirdi. Pisliğe yabancı değilsin. Hızlı düşüncen acil durumların üstesinden gelmenin anahtarı.
 UI_Progression/Progression.Background.PoliceOfficer	Polis Memuru
 UI_Progression/Progression.Background.PoliceOfficer.Description	Kurallara her zaman uydun ve huzurun koruyucusu olmaya inandın. Şimdi kaosun ortasında düzeni sağlıyor, becerilerinle hayatta kalanları güvende tutmaya yardım ediyorsun.
 UI_Progression/Progression.Background.PoliceSniper	Polis Keskin Nişancısı
@@ -130,7 +130,7 @@ UI_Progression/Progression.Background.PropMaster.Description	Tasarım ve imalat 
 UI_Progression/Progression.Background.PSW	Bakım Görevlisi
 UI_Progression/Progression.Background.PSW.Description	Empatin ve sabrın, en kaotik durumlarda bile herkesin hayatta kalmak ve iyileşmek için ihtiyaç duyduğu bakım ve yardımı almasını sağlıyor.
 UI_Progression/Progression.Background.Quartermaster	Levazım Subayı
-UI_Progression/Progression.Background.Quartermaster.Description	Ordu İkmal Komutanlığı'nda geçirdiğin süre sana lojistikte eşsiz bir uzmanlık kazandırdı. Envanter ve teçhizat yönetimi seni güvenilir bir değer hâline getirdi.
+UI_Progression/Progression.Background.Quartermaster.Description	Ordu İkmal Komutanlığında geçirdiğin süre sana lojistikte eşsiz bir uzmanlık kazandırdı. Envanter ve teçhizat yönetimi seni güvenilir bir değer hâline getirdi.
 UI_Progression/Progression.Background.RescueSpecialist	Kurtarma Uzmanı
 UI_Progression/Progression.Background.RescueSpecialist.Description	Yüksek riskli kurtarmalarda uzman olarak CRC'de Müdahaleci olmak, neredeyse sana özel dikilmiş bir işti. Hızlı düşüncen ve cesaretin işin anahtarı.
 UI_Progression/Progression.Background.Roofer	Çatı Ustası
@@ -138,8 +138,8 @@ UI_Progression/Progression.Background.Roofer.Description	Çatı işçiliği mont
 UI_Progression/Progression.Background.RugbyMVP	Ragbi Oyuncusu
 UI_Progression/Progression.Background.RugbyMVP.Description	Ragbi sahasındaki deneyimin dayanıklılığını, takım çalışmanı ve direncini keskinleştirdi. Bu da seni kurtarma ve toparlanma çalışmalarında güçlü ve sağlam bir kuvvet yapıyor.
 UI_Progression/Progression.Background.SalesAssociate	Satış Danışmanı
-UI_Progression/Progression.Background.SalesAssociate.Description	Mağazada geçirdiğin zaman insan ilişkilerini ve hızlı uyum sağlama yeteneğini cilaladı. Bu da seni yüksek stresli durumlarda şaşırtıcı derecede etkili kılıyor.
+UI_Progression/Progression.Background.SalesAssociate.Description	Mağazada geçirdiğin zaman insan ilişkilerini ve hızlı uyum sağlama yeteneğini geliştirdi. Bu da seni yüksek stresli durumlarda şaşırtıcı derecede etkili kılıyor.
 UI_Progression/Progression.Background.Sculptor	Heykeltıraş
-UI_Progression/Progression.Background.Sculptor.Description	Yaratıcı zihnin ve becerikli ellerinle, alet ustalığın ve geniş bir malzeme yelpazesindeki engin deneyimin saha işine oldukça iyi uyum sağlıyor.
-UI_Progression/Progression.Background.SecurityContractor	Özel Güvenlik Görevlisi
+UI_Progression/Progression.Background.Sculptor.Description	Yaratıcı zihnin, becerikli ellerin, alet ustalığın ve geniş bir malzeme yelpazesindeki engin deneyimin saha işine oldukça iyi uyum sağlıyor.
+UI_Progression/Progression.Background.SecurityContractor	Özel Güvenlik Uzmanı
 UI_Progression/Progression.Background.SecurityContractor.Description	Güvenlik uzmanlığın, varlıkları ve personeli korumak, tehditleri değerlendirmek ve altyapıyı onaranların güvenliğini sağlamak için kritik önemde.

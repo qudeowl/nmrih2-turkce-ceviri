@@ -167,7 +167,7 @@ UI_Progression/UI.WeeklyAssignment.KillZombiesThrown.Name	Fırlatma silahlarıyl
 UI_Progression/UI.WeeklyAssignment.LastRefreshedMinutes	{Minutes} dk önce güncellendi
 UI_Progression/UI.WeeklyAssignment.LastRefreshedSeconds	{Seconds} sn önce güncellendi
 UI_Progression/UI.WeeklyAssignment.ObjectiveCompletions.Name	Hedefleri tamamla
-UI_Progression/UI.WeeklyAssignment.PlaceBarricades.Name	Herhangi bir kapı veya pencereyi barikatla
+UI_Progression/UI.WeeklyAssignment.PlaceBarricades.Name	Herhangi bir kapıya veya pencereye barikat kur
 UI_Progression/UI.WeeklyAssignment.PlaceDeployables.Name	Herhangi bir yerleştirilebilir eşya yerleştir
 UI_Progression/UI.WeeklyAssignment.ShoveZombies.Name	Farklı zombileri it
 UI_Progression/UI.WeeklyAssignment.TimeRemainingDays	{Days}g {Hours}s içinde sona erer

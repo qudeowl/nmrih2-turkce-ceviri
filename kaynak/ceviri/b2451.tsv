@@ -134,8 +134,8 @@ UI_General/UI.SelfRevive	Şırınga Kullan
 UI_General/UI.Shop.Error.PurchaseFailed	Satın alma sırasında bir hata oluştu, lütfen tekrar dene.
 UI_General/UI.Shop.PremiumCurrencyName	Liyakat
 UI_General/UI.Shop.Purchase	Satın Al
-UI_General/UI.Shop.Purchase.NotEnoughCurrency	Eşyayı satın almak için yeterli para birimin yok.
-UI_General/UI.Shop.Purchase.NotEnoughCurrency.Title	Yeterli para birimi yok.
+UI_General/UI.Shop.Purchase.NotEnoughCurrency	Eşyayı satın almak için yeterli paran yok.
+UI_General/UI.Shop.Purchase.NotEnoughCurrency.Title	Yeterli paran yok.
 UI_General/UI.Shop.PurchaseTitle	Satın Almayı Onayla
 UI_General/UI.Shop.PurchaseWithCredits	Krediyle Satın Al
 UI_General/UI.Shop.PurchaseWithMerits	Liyakatle Satın Al

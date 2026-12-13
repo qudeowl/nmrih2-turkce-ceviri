@@ -21,7 +21,7 @@ Voice_Callouts/VO.Ping.Item.BodyArmor	Çelik yelek!
 Voice_Callouts/VO.Ping.Item.Generic	Orada işe yarar bir eşya var.
 Voice_Callouts/VO.Ping.Item.Glowstick	Burada fosforlu çubuklar var.
 Voice_Callouts/VO.Ping.Item.Nailer	Çivi tabancası!
-Voice_Callouts/VO.Ping.Item.Radio	Yerleştirilebilir telsiz!
+Voice_Callouts/VO.Ping.Item.Radio	Yerleştirilebilir radyo!
 Voice_Callouts/VO.Ping.Item.RangerBoots	Ranger botları!
 Voice_Callouts/VO.Ping.Item.ReviveSyringe	Canlandırma şırıngası!
 Voice_Callouts/VO.Ping.LookHere	Şuna bak.
@@ -75,7 +75,7 @@ Voice_Callouts/VO.Ping.Throwable.Molotov	Burada Molotof kokteyli var.
 Voice_Callouts/VO.Ping.Throwable.PipeBomb	Orada boru bombası var.
 Voice_Callouts/VO.Ping.Throwable.TNT	Orada biraz TNT var.
 Voice_Callouts/VO.Ping.Zombie.Anomaly	Orada anomali var, dikkatli ol!
-Voice_Callouts/VO.Ping.Zombie.Crawler	Sürüngen! Ayağına dikkat et!
+Voice_Callouts/VO.Ping.Zombie.Crawler	Sürünen var! Ayağına dikkat et!
 Voice_Callouts/VO.Ping.Zombie.Generic	Zombi!
 Voice_Callouts/VO.Ping.Zombie.Runner	Koşucu görüldü!
 Voice_Callouts/VO.Ping.Zombie.RunnerArmored	Zırhlı koşucu!

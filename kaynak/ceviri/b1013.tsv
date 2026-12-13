@@ -99,16 +99,16 @@ Narrative_General/Objective.Map05.Hospital.Courtyard.Ventilation	Havalandırma S
 Narrative_General/Objective.Map05.Hospital.ER.Samples	Numune İçin Acil Servis Koğuşunu (1) Ara
 Narrative_General/Objective.Map05.Hospital.ICU.Samples	Numune İçin Yoğun Bakım Koğuşunu (2) Ara
 Narrative_General/Objective.Map05.Hospital.Imaging.Samples	Numune İçin Görüntüleme Koğuşunu (3) Ara
-Narrative_General/Objective.Map05.Hospital.Morgue.AutopsyBio	Otopsi Odası Biyo Tarayıcısını Başlat
+Narrative_General/Objective.Map05.Hospital.Morgue.AutopsyBio	Otopsi Odası Biyotarayıcısını Başlat
 Narrative_General/Objective.Map05.Hospital.Morgue.AutopsyClear	Otopsi Odasını Temiz Tut
 Narrative_General/Objective.Map05.Hospital.Morgue.AutopsyPickup	Otopsi Odası Numunesini Al
 Narrative_General/Objective.Map05.Hospital.Morgue.BeginSystem	Sentezleme Sürecini Başlat
-Narrative_General/Objective.Map05.Hospital.Morgue.ColdBio	Soğuk Oda Biyo Tarayıcısını Başlat
+Narrative_General/Objective.Map05.Hospital.Morgue.ColdBio	Soğuk Oda Biyotarayıcısını Başlat
 Narrative_General/Objective.Map05.Hospital.Morgue.ColdClear	Soğuk Odayı Temiz Tut
 Narrative_General/Objective.Map05.Hospital.Morgue.ColdPickup	Soğuk Oda Numunesini Al
 Narrative_General/Objective.Map05.Hospital.Morgue.Enter	Morgun Kilidini Aç
 Narrative_General/Objective.Map05.Hospital.Morgue.Extract	Morg Kanadının Çatısında Tahliye Ol
-Narrative_General/Objective.Map05.Hospital.Morgue.LabBio	Laboratuvar Biyo Tarayıcısını Başlat
+Narrative_General/Objective.Map05.Hospital.Morgue.LabBio	Laboratuvar Biyotarayıcısını Başlat
 Narrative_General/Objective.Map05.Hospital.Morgue.LabClear	Laboratuvarı Temiz Tut
 Narrative_General/Objective.Map05.Hospital.Morgue.LabPickup	Laboratuvar Numunesini Al
 Narrative_General/Objective.Map05.Hospital.Morgue.Search	İlerlemeyi Hızlandırmak İçin Cesetlerde Numune Ara

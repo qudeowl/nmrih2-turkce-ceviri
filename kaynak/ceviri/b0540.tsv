@@ -14,10 +14,10 @@ Items_General/ObjectiveItem.Broadway.BrokenValve	Bozuk Vana
 Items_General/ObjectiveItem.Broadway.C4	C4 Patlayıcı
 Items_General/ObjectiveItem.Broadway.Destructible	Yıkılabilir Duvar
 Items_General/ObjectiveItem.Broadway.Wooden Plank	Ağır Ahşap Tahta
-Items_General/ObjectiveItem.BrokenCondenser	Bozuk Kondansatör
+Items_General/ObjectiveItem.BrokenCondenser	Bozuk Kondenser
 Items_General/ObjectiveItem.BrokenElectricalParts	Bozuk Elektrik Paneli
 Items_General/ObjectiveItem.BrokenValve	Bozuk Su Pompası
-Items_General/ObjectiveItem.Condenser	Kondansatör
+Items_General/ObjectiveItem.Condenser	Kondenser
 Items_General/ObjectiveItem.Debris	Moloz
 Items_General/ObjectiveItem.ElectricalParts	Elektrik Parçaları
 Items_General/ObjectiveItem.Fuse_Pullout.Description	Elektrik panolarında ve ekipmanlarda kullanılan 100 amperlik buşonlu sigorta.
@@ -27,13 +27,13 @@ Items_General/ObjectiveItem.GasCan.Name	Yakıt Bidonu
 Items_General/ObjectiveItem.Hospital.AirFilter	Hava Filtresi
 Items_General/ObjectiveItem.Hospital.MissingFilter	Eksik Hava Filtresi
 Items_General/ObjectiveItem.Hospital.TruckDoor	Kamyon Bölmesi
-Items_General/ObjectiveItem.Key.Modern.Map01.Filtration.Description	Kömür Santraline Su Arıtma girişinin anahtarı.
+Items_General/ObjectiveItem.Key.Modern.Map01.Filtration.Description	Kömür Santraline açılan Su Arıtma girişinin anahtarı.
 Items_General/ObjectiveItem.Key.Modern.Map01.Filtration.Name	Arıtma Giriş Anahtarı
 Items_General/ObjectiveItem.Key.Modern.Map01.GasStation.Description	Benzin İstasyonu ofis kapısının anahtarı
 Items_General/ObjectiveItem.Key.Modern.Map01.GasStation.Name	Benzin İstasyonu Ofis Kapısı
-Items_General/ObjectiveItem.Key.Modern.Map01.Substation.Description	Kömür Santraline Elektrik Trafo Merkezi girişinin anahtarı.
+Items_General/ObjectiveItem.Key.Modern.Map01.Substation.Description	Kömür Santraline açılan Elektrik Trafo Merkezi girişinin anahtarı.
 Items_General/ObjectiveItem.Key.Modern.Map01.Substation.Name	Trafo Merkezi Giriş Anahtarı
-Items_General/ObjectiveItem.Key.Modern.Map01.Trainyard.Description	Kömür Santraline Tren Deposu girişinin anahtarı.
+Items_General/ObjectiveItem.Key.Modern.Map01.Trainyard.Description	Kömür Santraline açılan Tren Deposu girişinin anahtarı.
 Items_General/ObjectiveItem.Key.Modern.Map01.Trainyard.Name	Tren Deposu Giriş Anahtarı
 Items_General/ObjectiveItem.LockdownCode	Güvenlik Karantina Kodu
 Items_General/ObjectiveItem.MaintenanceLockdownKeycard	Bakım Kartı
@@ -46,7 +46,7 @@ Items_General/ObjectiveItem.Pottsville.RadioCallBook	CRC Çağrı Defteri
 Items_General/ObjectiveItem.Pottsville.Research	Araştırma Diski
 Items_General/ObjectiveItem.Pottsville.ScientistResearch	Bilim İnsanı Araştırma Diski
 Items_General/ObjectiveItem.Pottsville.WaterSample	Su Numune Alıcı
-Items_General/ObjectiveItem.PowerPlant.BioScanner	Biyo Tarayıcı
+Items_General/ObjectiveItem.PowerPlant.BioScanner	Biyotarayıcı
 Items_General/ObjectiveItem.Valve	Vana
 Items_General/ObjectiveItem.Waldo.AccessCode	Erişim Kodu
 Items_General/ObjectiveItem.Waldo.BoatWaterPump	Tekne Su Pompası

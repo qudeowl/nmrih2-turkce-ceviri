@@ -28,7 +28,7 @@ UI_General/UI.Gameplay.Camera.Header	Kamera
 UI_General/UI.Gameplay.Controller.ControllerAimSensitivity	Nişan Hassasiyeti
 UI_General/UI.Gameplay.Controller.ControllerSensitivity	Hassasiyet
 UI_General/UI.Gameplay.Controller.Header	Kumanda
-UI_General/UI.Gameplay.Description.AimAssist	Kumanda kullanırken Nişan Yardımı'nı etkinleştirir.\nNişan yardımı, düşmanların hayati bölgelerine nişan alırken hassasiyetini yavaşlatır.
+UI_General/UI.Gameplay.Description.AimAssist	Kumanda kullanırken Nişan Yardımını etkinleştirir.\nNişan yardımı, düşmanların hayati bölgelerine nişan alırken hassasiyeti düşürür.
 UI_General/UI.Gameplay.Description.AutoRefill	İstiflenebilir eşyalar kullanıldığında otomatik olarak yeniden doldurulur.
 UI_General/UI.Gameplay.Description.AutoSort	Envanterdeki eşyaları otomatik olarak sıralar.
 UI_General/UI.Gameplay.Description.ControllerSensitivity	Kumandanın genel hassasiyetini ayarlar.
@@ -136,5 +136,5 @@ UI_General/UI.HintPrompt.ToggleCompass	Hedefler ve İşaretler
 UI_General/UI.HintPrompt.ToggleFlashlight	El Feneri
 UI_General/UI.HintPrompt.ToggleMap	Haritayı Aç
 UI_General/UI.HintPrompt.Unload	Boşalt
-UI_General/UI.HomeScreen.ComingSoon.Description	Pennsylvania CRC, CRC Federal Müdürlüğü'nden gerekli talep yetkisine sahip değil.\n\nYetki talep edildi, yanıt bekleniyor...
+UI_General/UI.HomeScreen.ComingSoon.Description	Pennsylvania CRC, CRC Federal Müdürlüğünden gerekli talep yetkisine sahip değil.\n\nYetki talep edildi, yanıt bekleniyor...
 UI_General/UI.HomeScreen.ComingSoon.Title	Yetki Bekleniyor

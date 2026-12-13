@@ -16,8 +16,8 @@ UI_General/UI.CharacterScreen.RandomizeCustomization	Kıyafet stillerini ve renk
 UI_General/UI.CharacterScreen.RerollCharacters	Karakterleri Yeniden Çek
 UI_General/UI.CharacterScreen.Skills	Yetenekler
 UI_General/UI.CharacterScreen.WeaponAndTools	Silahlar + Aletler
-UI_General/UI.CharacterSelection.NewCharacterPopup.Description	Müdahaleci görevde hayatını kaybetti, sevkiyata hazır başka bir Müdahaleci var.
-UI_General/UI.CharacterSelection.NewCharacterPopup.RequestCharacter	Müdahaleci sevkiyata hazırlanıyor
+UI_General/UI.CharacterSelection.NewCharacterPopup.Description	Müdahaleci görevde hayatını kaybetti, göreve hazır başka bir Müdahaleci var.
+UI_General/UI.CharacterSelection.NewCharacterPopup.RequestCharacter	Müdahaleci göreve hazırlanıyor
 UI_General/UI.CharacterSelection.NewCharacterPopup.Title	Müdahaleci Seç
 UI_General/UI.Controls.Aim	Nişan Al
 UI_General/UI.Controls.AlreadyBound	Bu tuş zaten atanmış. Yine de atamak istiyor musun?
@@ -42,26 +42,26 @@ UI_General/UI.Controls.Description.Crouch	Eğil
 UI_General/UI.Controls.Description.DropCurrentItem	Seçili eşyayı bırakmak için tuşa bas. Fırlatmak için tuşu basılı tut.
 UI_General/UI.Controls.Description.DropCurrentItemConsole	Seçili eşyayı bırakmak için düğmeye bas. Fırlatmak için düğmeyi basılı tut.
 UI_General/UI.Controls.Description.FireMode	Kuşandığın silahın atış modunu değiştirir (varsa)
-UI_General/UI.Controls.Description.FireWeapon	Kuşanılı silahı ateşler.
+UI_General/UI.Controls.Description.FireWeapon	Kuşandığın silahı ateşler.
 UI_General/UI.Controls.Description.Flashlight	El fenerini aç/kapat
 UI_General/UI.Controls.Description.HealthStatusCheck	Karakterinin mevcut can ve enfeksiyon durumunu kontrol et
 UI_General/UI.Controls.Description.InventoryToggle	Envanteri aç/kapat.
 UI_General/UI.Controls.Description.Ironsight	Nişan alma modunu açar/kapatır.
 UI_General/UI.Controls.Description.Jump	Zıpla
 UI_General/UI.Controls.Description.Map	Haritayı aç/kapat
-UI_General/UI.Controls.Description.ModifyAttachments	Kuşanılı silahın aparatlarını değiştirmek için bas.
+UI_General/UI.Controls.Description.ModifyAttachments	Kuşandığın silahın aparatlarını değiştirmek için bas.
 UI_General/UI.Controls.Description.NextItem	Envanterdeki sonraki eşyaya geç.
 UI_General/UI.Controls.Description.Ping	Diğer oyunculara konum veya eşya işaretlemek için bas, ses çarkı için basılı tut.
 UI_General/UI.Controls.Description.PreviousItem	Envanterdeki önceki eşyaya geç.
 UI_General/UI.Controls.Description.PushToTalk	Sesli sohbet için basılı tut
-UI_General/UI.Controls.Description.ReloadWeapon	Kuşanılı silahı doldurmak için tuşa bas. Silahta kalan cephaneyi kontrol etmek için tuşu basılı tut.
-UI_General/UI.Controls.Description.ReloadWeaponConsole	Kuşanılı silahı doldurmak için düğmeye bas. Silahta kalan cephaneyi kontrol etmek için düğmeyi basılı tut.
+UI_General/UI.Controls.Description.ReloadWeapon	Kuşandığın silahı doldurmak için tuşa bas. Silahta kalan cephaneyi kontrol etmek için tuşu basılı tut.
+UI_General/UI.Controls.Description.ReloadWeaponConsole	Kuşandığın silahı doldurmak için düğmeye bas. Silahta kalan cephaneyi kontrol etmek için düğmeyi basılı tut.
 UI_General/UI.Controls.Description.Shove	Zombileri itmek için tuşa bas. Tekmelemek için tuşu basılı tut.
 UI_General/UI.Controls.Description.ShoveConsole	Zombileri itmek için düğmeye bas. Tekmelemek için düğmeyi basılı tut.
 UI_General/UI.Controls.Description.Sprint	Koş
 UI_General/UI.Controls.Description.StrafeLeft	Karakterini dönmeden sola hareket ettir
 UI_General/UI.Controls.Description.StrafeRight	Karakterini dönmeden sağa hareket ettir
-UI_General/UI.Controls.Description.UnloadWeapon	Silahı boşalt. Hem kuşanılı hem kuşanılı olmayan silahlarda çalışır.
+UI_General/UI.Controls.Description.UnloadWeapon	Silahı boşalt. Hem kuşanılmış hem kuşanılmamış silahlarda çalışır.
 UI_General/UI.Controls.Description.Use	Kullan/Etkileşim
 UI_General/UI.Controls.Description.WalkBackward	Karakterini geriye hareket ettir
 UI_General/UI.Controls.Description.WalkForward	Karakterini ileriye hareket ettir

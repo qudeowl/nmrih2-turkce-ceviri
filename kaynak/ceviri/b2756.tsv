@@ -52,7 +52,7 @@ UI_Interactions/Interaction.Widget.StatusMeter.RequestHelp	Yardım İste
 UI_Interactions/InteractionHint.AirFilter.Part	Hava Filtresi Gerekiyor
 UI_Interactions/InteractionHint.Boatpump.Part	Tekne Pompası Parçası Gerekiyor
 UI_Interactions/InteractionHint.C4.Part	C4 Patlayıcı Gerekiyor
-UI_Interactions/InteractionHint.Condendor	Kondansatör Gerekiyor
+UI_Interactions/InteractionHint.Condendor	Kondenser Gerekiyor
 UI_Interactions/InteractionHint.Door.Barricaded	Barikatlı
 UI_Interactions/InteractionHint.Door.ObjectiveLocked	Açmak için hedefleri tamamla
 UI_Interactions/InteractionHint.Door.RequiresPower	Kapı için elektrik gerekiyor
@@ -121,7 +121,7 @@ UI_Interactions/Minigame.Radio.Description	WASD kullanarak mavi ve sarı radyo d
 UI_Interactions/Minigame.Radio.Title	Telsiz
 UI_Interactions/Minigame.RangerStation.Logbook.Entry.Radio12	Telsiz 1 ve 2
 UI_Interactions/Minigame.RangerStation.Logbook.Entry.Radio24	Telsiz 3 ve 4
-UI_Interactions/Minigame.Wiring.Description	SADECE eşleşen kabloları bağla ve şalteri indir. Her kablonun eşi yoktur.
+UI_Interactions/Minigame.Wiring.Description	SADECE eşleşen kabloları bağla ve şalteri indir. Bazı kabloların eşi yoktur.
 UI_Interactions/Minigame.Wiring.Title	Kablo Kutusu
 UI_Interactions/Radio.ClueFrequency	[ÇAĞRI DEFTERİ FREKANSI]
 UI_Interactions/Radio.InteractP1	Radyo dalgasını ayarlamak için

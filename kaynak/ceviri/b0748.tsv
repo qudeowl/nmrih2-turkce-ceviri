@@ -1,5 +1,5 @@
 Narrative_General/MapSelect.PowerPlant	Felaket boyutunda bir arızayı önle ve çevredeki ilçelere elektriği geri getir.
-Narrative_General/MapSelect.RavenRock	DTRA Direktörü'nü bir devlet sığınağının derinliklerinden kurtar.
+Narrative_General/MapSelect.RavenRock	DTRA Direktörünü bir devlet sığınağının derinliklerinden kurtar.
 Narrative_General/MapSelect.RubyLake	Ulusal Muhafızların Camp Ruby Lake yakınlarında hayatta kalanları kurtarmasına yardım et.
 Narrative_General/Mission.Map01.Bar	Barı İncele
 Narrative_General/Mission.Map01.Checkpoint	Karantinayı Kaldır
@@ -68,10 +68,10 @@ Narrative_General/Mission.Tutorial.ObjectiveTypes	Hedef Türleri Odasını Tamam
 Narrative_General/Mission.Tutorial.Obstacles	Engel Parkuru Odasını Tamamla
 Narrative_General/Mission.Tutorial.ZombieTypes	Zombi Türleri Odasını Tamamla
 Narrative_General/Note.Map02.CommunityCentre.FuseNote	Jerry, sigorta yine attı, hırdavatçıdan biraz daha alacağım. Gelecek hafta ben şehir dışındayken yine olur diye birinci kattaki depo dolabına yedek bırakıyorum
-Narrative_General/Note.Map02.CommunityCentre.RadioNote	Keşiften döndüğümüzde diye telsizler kuruldu, unutma ana üssün kodu...
-Narrative_General/Note.Map03.Boathouse.Note	Dostum, izin günümde işe geldim, telefonum da öldü (yoksa bunu mesaj atardım) ve bir de bakıyorum tekne pompası parçalarını dışarıda bırakmışsın. Pazartesi ilk iş onları içeri taşıyorsun.
+Narrative_General/Note.Map02.CommunityCentre.RadioNote	Keşiften dönünce kullanmak için telsizler kuruldu, unutma ana üssün kodu...
+Narrative_General/Note.Map03.Boathouse.Note	Dostum, izin günümde işe geldim, telefonum da öldü (yoksa mesajla söylerdim) ve bir de bakıyorum tekne pompası parçalarını dışarıda bırakmışsın. Pazartesi ilk iş onları içeri taşıyorsun.
 Narrative_General/Note.Map03.Catacomb.Note	Davullar... Derinlerde davullar
-Narrative_General/Note.Map03.FoodStorage.Note	Kaçmam lazım, yemekler bozulmasın diye elektriği açık bıraktım ama buranın hâli berbat. Dondurucudan bir şey lazımsa kilitleri üst kattan geçersiz kılabilirsin. Bol şans
+Narrative_General/Note.Map03.FoodStorage.Note	Kaçmam lazım, yemekler bozulmasın diye elektriği açık bıraktım ama buranın hâli berbat. Dondurucudan bir şey lazımsa kilitleri üst kattan açabilirsin. Bol şans
 Narrative_General/Note.Map03.Library.Note	Telefonum öldü, RIP. Ben çıkıyorum. Şu harddiskleri üst kattaki toplantı odalarına dağıtabilir misin, o bilim inekleri istiyor. Görüşürüz
 Narrative_General/Note.Map04.Broadway.CRCSafeZone.Note	Acil durumlarda ana üssün kodunun eğitimde öğrenilen delta kodu olduğunu unutma.
 Narrative_General/Note.Tutorial.Radio.Note	Yemin ederim, siz salaklardan biri bu telsizi yine fazla kurcalayıp düğmesini koparırsa sizi Shelswell ve Wiley'le keşif görevine yollarım! Eğitim amaçlı kod...
@@ -110,7 +110,7 @@ Narrative_General/Objective.Generic.StashHoldout	Zula açılırken dayan
 Narrative_General/Objective.Generic.UnlockDoor	Kapının kilidini aç
 Narrative_General/Objective.Generic.WiringExterior	Dış mekân kablolarını onar
 Narrative_General/Objective.Generic.WiringInterior	İç mekân kablolarını onar
-Narrative_General/Objective.Map01.EndScenario3.Condensers	Kondansatörleri Onar
+Narrative_General/Objective.Map01.EndScenario3.Condensers	Kondenserleri Onar
 Narrative_General/Objective.Map01.EndScenario3.Ventilators	Havalandırmaları Onar
 Narrative_General/Objective.Map01.EndScenario3.WaterPumps	Su Pompalarını Onar
 Narrative_General/Objective.Map01.Forest.RadioStation.Antenna	Telsiz antenini etkinleştir

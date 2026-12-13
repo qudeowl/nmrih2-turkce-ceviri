@@ -11,7 +11,7 @@ UI_General/UI.Customization.Wardrobe.Category.Gloves	Eldiven
 UI_General/UI.Customization.Wardrobe.Category.Head	Kafa
 UI_General/UI.Customization.Wardrobe.Category.Legs	Bacaklar
 UI_General/UI.Customization.Wardrobe.Category.Torso	Gövde
-UI_General/UI.Customization.Wardrobe.Confirm.PresetEquip	Hazır ayarını kuşanmak mevcut değişiklikleri iptal eder.
+UI_General/UI.Customization.Wardrobe.Confirm.PresetEquip	Hazır ayarı uygulamak mevcut değişiklikleri iptal eder.
 UI_General/UI.Customization.Wardrobe.Confirm.PresetOverride	Mevcut hazır ayarının üzerine yazmak istediğine emin misin?
 UI_General/UI.Customization.Wardrobe.EquipPreset	Hazır Ayarı Kuşan
 UI_General/UI.Customization.Wardrobe.Preview.Color.Title	Renk
@@ -56,7 +56,7 @@ UI_General/UI.Display.Description.Gamma	Görüntünün parlaklık ve kontrastın
 UI_General/UI.Display.Description.LimitFrameRate	Güç tüketimini ve ısınmayı azaltmak için maksimum kare hızını sınırlar.
 UI_General/UI.Display.Description.MaxFrameRate	Oynanış sırasındaki kare hızı için belirli bir üst sınır belirler.
 UI_General/UI.Display.Description.MaxFrameRateInMenus	Menülerde gezinirken kare hızı için belirli bir üst sınır belirler.
-UI_General/UI.Display.Description.Reflex	Daha tepkisel bir oynanış için giriş gecikmesini en aza indirir.
+UI_General/UI.Display.Description.Reflex	Daha duyarlı bir oynanış için giriş gecikmesini en aza indirir.
 UI_General/UI.Display.Description.Resolution	Görüntü netliği için piksel sayısını belirler.
 UI_General/UI.Display.Description.Sharpening	Dokulardaki kontrast ve detayı artırarak görüntü netliğini iyileştirir.
 UI_General/UI.Display.Description.Technique	Karelerin render edilme yöntemini belirler.
@@ -95,14 +95,14 @@ UI_General/UI.Display.Sampling	Örnekleme
 UI_General/UI.Display.SuperSampling.DLSS.Mode	DLSS Modu
 UI_General/UI.Display.SuperSampling.DLSS.Mode.Auto	Otomatik
 UI_General/UI.Display.SuperSampling.DLSS.Mode.Balanced	Dengeli
-UI_General/UI.Display.SuperSampling.DLSS.Mode.DLAA	Yerleşik (DLAA)
+UI_General/UI.Display.SuperSampling.DLSS.Mode.DLAA	Yerel (DLAA)
 UI_General/UI.Display.SuperSampling.DLSS.Mode.Performance	Performans
 UI_General/UI.Display.SuperSampling.DLSS.Mode.Quality	Kalite
 UI_General/UI.Display.SuperSampling.DLSS.Mode.UltraPerformance	Ultra Performans
 UI_General/UI.Display.SuperSampling.DLSS.Mode.UltraQuality	Ultra Kalite
 UI_General/UI.Display.SuperSampling.FSR.Mode	FSR Modu
 UI_General/UI.Display.SuperSampling.FSR.Mode.Balanced	Dengeli
-UI_General/UI.Display.SuperSampling.FSR.Mode.NativeAntialiasing	Yerleşik Kenar Yumuşatma
+UI_General/UI.Display.SuperSampling.FSR.Mode.NativeAntialiasing	Yerel Kenar Yumuşatma
 UI_General/UI.Display.SuperSampling.FSR.Mode.Performance	Performans
 UI_General/UI.Display.SuperSampling.FSR.Mode.Quality	Kalite
 UI_General/UI.Display.SuperSampling.FSR.Mode.UltraPerformance	Ultra Performans
@@ -111,18 +111,18 @@ UI_General/UI.Display.SuperSampling.Technique	Teknik
 UI_General/UI.Display.SuperSampling.Technique.DLSS	NVIDIA DLSS
 UI_General/UI.Display.SuperSampling.Technique.FSR	AMD FSR Ölçek Büyütme
 UI_General/UI.Display.SuperSampling.Technique.TSR	TSR
-UI_General/UI.Display.SuperSampling.Technique.XESS	Intel Xess
+UI_General/UI.Display.SuperSampling.Technique.XESS	Intel XeSS
 UI_General/UI.Display.SuperSampling.TSR.Antialiasing	Kenar yumuşatma
 UI_General/UI.Display.SuperSampling.TSR.Mode	TSR Modu
 UI_General/UI.Display.SuperSampling.TSR.Mode.Balanced	Dengeli
-UI_General/UI.Display.SuperSampling.TSR.Mode.NativeResolution	Yerleşik Kenar Yumuşatma
+UI_General/UI.Display.SuperSampling.TSR.Mode.NativeResolution	Yerel Kenar Yumuşatma
 UI_General/UI.Display.SuperSampling.TSR.Mode.Performance	Performans
 UI_General/UI.Display.SuperSampling.TSR.Mode.Quality	Kalite
 UI_General/UI.Display.SuperSampling.TSR.Mode.UltraPerformance	Ultra Performans
 UI_General/UI.Display.SuperSampling.TSR.Mode.UltraQuality	Ultra Kalite
 UI_General/UI.Display.SuperSampling.XESS.Mode	XESS Modu
 UI_General/UI.Display.SuperSampling.XESS.Mode.Balanced	Dengeli
-UI_General/UI.Display.SuperSampling.XESS.Mode.NativeAntiAliasing	Yerleşik Kenar Yumuşatma
+UI_General/UI.Display.SuperSampling.XESS.Mode.NativeAntiAliasing	Yerel Kenar Yumuşatma
 UI_General/UI.Display.SuperSampling.XESS.Mode.Performance	Performans
 UI_General/UI.Display.SuperSampling.XESS.Mode.Quality	Kalite
 UI_General/UI.Display.SuperSampling.XESS.Mode.UltraPerformance	Ultra Performans
@@ -134,7 +134,7 @@ UI_General/UI.EarlyExtraction.Description	Maçı Terk Et
 UI_General/UI.EarlyExtraction.NoCreditsDescription	Erken tahliyede Kredi verilmez
 UI_General/UI.EarlyExtraction.ReducedCreditsEarned	Erken tahliyede daha az Kredi verilir
 UI_General/UI.EndGame.Lobby	Lobi
-UI_General/UI.EndGame.LobbyStartGameHint	Oyunu Lobi'den başlat
+UI_General/UI.EndGame.LobbyStartGameHint	Oyunu Lobiden başlat
 UI_General/UI.EndGame.Quit	Çık
 UI_General/UI.EndofMatch.AccountLevelXP	Kazanılan Toplam Hesap XP
 UI_General/UI.EndofMatch.CharacterXP	Kazanılan Toplam Karakter XP

@@ -27,7 +27,7 @@ UI_General/UI.NewHowToPlay.SubTitle	Son Derece Zorlu
 UI_General/UI.NewHowToPlay.SubTitle.01	Malzeme Topla
 UI_General/UI.NewHowToPlay.SubTitle.02	Diğerlerini Bul
 UI_General/UI.NewHowToPlay.SubTitle.03	Cehennemde Hayatta Kal
-UI_General/UI.NewHowToPlay.Text.01	Unutma: Ölürsen Müdahaleci'ni kaybedersin
+UI_General/UI.NewHowToPlay.Text.01	Unutma: Ölürsen Müdahalecini kaybedersin
 UI_General/UI.NewHowToPlay.Text.02	Saklan, idareli kullan ve bir gün daha yaşa!
 UI_General/UI.NewHowToPlay.Title	Uyarı!
 UI_General/UI.Notification.ItemBreak.Format	{0} x{1} kırıldı
@@ -76,7 +76,7 @@ UI_General/UI.Options.PrivateLobby.Map.Tooltip	Bu maçta oynanacak haritayı se�
 UI_General/UI.Options.PrivateLobby.UIMode	Arayüz Modu
 UI_General/UI.Options.PrivateLobby.UIMode.Normal	Normal
 UI_General/UI.Options.PrivateLobby.UIMode.Tooltip	Bu maçta kullanılacak arayüz ayarları.
-UI_General/UI.Options.QuickSlot.Description	O Hızlı Yuvaya atanmış envanter yuvasını kuşanır ya da envanter yuvasını o hızlı yuvaya atar.
+UI_General/UI.Options.QuickSlot.Description	Bu hızlı yuvaya atanmış envanter yuvasını kuşanır ya da seçili envanter yuvasını bu hızlı yuvaya atar.
 UI_General/UI.Options.QuickSlot1	Hızlı Yuva 1
 UI_General/UI.Options.QuickSlot2	Hızlı Yuva 2
 UI_General/UI.Options.QuickSlot3	Hızlı Yuva 3
@@ -97,7 +97,7 @@ UI_General/UI.Options.QuickSlotPreferenceType.Firearm	Ateşli Silah
 UI_General/UI.Options.QuickSlotPreferenceType.Medical	Tıbbi
 UI_General/UI.Options.QuickSlotPreferenceType.Melee	Yakın Dövüş
 UI_General/UI.Options.QuickSlotPreferenceType.Melee1H	Tek Elli Yakın Dövüş
-UI_General/UI.Options.QuickSlotPreferenceType.Melee2H	Çift Elli Yakın Dövüş
+UI_General/UI.Options.QuickSlotPreferenceType.Melee2H	İki Elli Yakın Dövüş
 UI_General/UI.Options.QuickSlotPreferenceType.None	Hiçbiri
 UI_General/UI.Options.QuickSlotPreferenceType.Throwable	Fırlatılabilir
 UI_General/UI.Options.QuickSlotPreferenceType.Utility	Yardımcı

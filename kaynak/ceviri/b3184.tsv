@@ -8,7 +8,7 @@ UI_Progression/Skill.DevilsPact.Description	Yüklü saldırılar çok daha fazla
 UI_Progression/Skill.DevilsPact.Lore	Yakın dövüşte kendini öyle bir güç ve şiddetle zorluyorsun ki bu sırada kendine de zarar veriyorsun.
 UI_Progression/Skill.DevilsPact.Name	Şeytanla Anlaşma
 UI_Progression/Skill.DevilsPactUltimate.Description	Yüklü saldırılar kayda değer ölçüde daha fazla hasar verir ama canının bir kısmını tüketir.
-UI_Progression/Skill.DevilsPactUltimate.Lore	Bedenin, bazılarının doğal saymadığı yoğun bir güç ve kuvvetin geçiş yolu.
+UI_Progression/Skill.DevilsPactUltimate.Lore	Bedenin, bazılarının doğal saymadığı yoğun bir gücün aktığı bir kanal.
 UI_Progression/Skill.DevilsPactUltimate.Name	Şeytanla Anlaşma - Uzman
 UI_Progression/Skill.Doorbreaker.Description	Tekmeler kapılara ve barikatlara daha çok hasar verir.
 UI_Progression/Skill.Doorbreaker.Lore	Spor salonuna sık gitmen bacaklarını zirve formda tuttu.
@@ -23,16 +23,16 @@ UI_Progression/Skill.EfficientHoldoutUltimate.Description	Yakalandığında çok
 UI_Progression/Skill.EfficientHoldoutUltimate.Lore	Yakalanmalardan kurtulmakta ustasın. Sıkı antrenman sayesinde hareketlerini sakin ve ustaca kontrol ederek kendini kurtarıyorsun.
 UI_Progression/Skill.EfficientHoldoutUltimate.Name	Verimli Direniş - Uzman
 UI_Progression/Skill.Electrician.Description	Kablo bulmacalarını anında çözmek için KULLAN tuşunu basılı tut.
-UI_Progression/Skill.Electrician.Lore	Elektrik tesisatı uzmanlığın, bağlantı kutularını hızlı ve bilgili bir dokunuşla atlamanı sağlıyor.
+UI_Progression/Skill.Electrician.Lore	Elektrik tesisatı uzmanlığın, bağlantı kutularını hızlı ve bilgili bir dokunuşla köprülemeni sağlıyor.
 UI_Progression/Skill.Electrician.Name	Kablo Sihirbazı
 UI_Progression/Skill.ElectricianUltimate.Description	Herhangi bir elektrik bulmacasını anında çözmek için KULLAN tuşunu basılı tut.
 UI_Progression/Skill.ElectricianUltimate.Lore	Usta bir elektrikçinin becerisiyle neredeyse her elektrik sorununu göz açıp kapayıncaya kadar çözebiliyorsun.
 UI_Progression/Skill.ElectricianUltimate.Name	Kablo Sihirbazı - Uzman
-UI_Progression/Skill.EndlessBarrage.Description	Çift elli yakın dövüş silahıyla öldürdükten sonra kısa süre dayanıklılık harcamazsın.
+UI_Progression/Skill.EndlessBarrage.Description	İki elli yakın dövüş silahıyla öldürdükten sonra kısa süre dayanıklılık harcamazsın.
 UI_Progression/Skill.EndlessBarrage.Lore	Ölüm kalım durumlarını atlatmaktaki yılmaz azmin, her öldürmenin ardından sana kısa bir nefes aldırıyor.
 UI_Progression/Skill.EndlessBarrage.Name	Bitmeyen Yaylım
-UI_Progression/Skill.EndlessBarrageUltimate.Description	Çift elli silahla öldürdükten sonra dayanıklılık harcamama süresi uzar.
-UI_Progression/Skill.EndlessBarrageUltimate.Lore	Çift elli bir silahla düşman devirdikten sonra yükselen adrenalin seni devam ettiriyor.
+UI_Progression/Skill.EndlessBarrageUltimate.Description	İki elli silahla öldürdükten sonra dayanıklılık harcamama süresi uzar.
+UI_Progression/Skill.EndlessBarrageUltimate.Lore	İki elli bir silahla düşman devirdikten sonra yükselen adrenalin seni devam ettiriyor.
 UI_Progression/Skill.EndlessBarrageUltimate.Name	Bitmeyen Yaylım - Uzman
 UI_Progression/Skill.FasterRevive.Description	Diğer Müdahalecileri daha hızlı ayağa kaldırırsın.
 UI_Progression/Skill.FasterRevive.Lore	İlk yardım eğitimin yoldaşlarını hızla stabil hâle getirip ayağa kaldırmanı ve çabucak savaşa döndürmeni sağlıyor.
@@ -115,13 +115,13 @@ UI_Progression/Skill.HeavyShovesUltimate.Name	Ağır İtiş - Uzman
 UI_Progression/Skill.Immunity.Description	Zombiler tarafından enfekte olma ihtimalin azalır.
 UI_Progression/Skill.Immunity.Lore	Çevredeki NPV-26'ya maruz kalman bedeninde aktif bir bağışıklık tepkisi tetikledi.
 UI_Progression/Skill.Immunity.Name	Kazanılmış Bağışıklık
-UI_Progression/Skill.ImmunityUltimate.Description	Zombiler tarafından enfekte olma ihtimalin çok daha azalır.
-UI_Progression/Skill.ImmunityUltimate.Lore	Aktif bağışıklık tepkin, dendritik hücrelerin aracılığıyla çok nadir görülen doğuştan bir bağışıklığı tetikledi.
+UI_Progression/Skill.ImmunityUltimate.Description	Zombilerden enfeksiyon kapma ihtimalin büyük ölçüde azalır.
+UI_Progression/Skill.ImmunityUltimate.Lore	Aktif bağışıklık tepkin, dendritik hücreler aracılığıyla çok nadir görülen doğuştan bir bağışıklığı tetikledi.
 UI_Progression/Skill.ImmunityUltimate.Name	Kazanılmış Bağışıklık - Uzman
 UI_Progression/Skill.Limbo.Description	Yere düştüğünde daha uzun süre hayatta kalırsın.
 UI_Progression/Skill.Limbo.Lore	Yere serildiğinde bile boyun eğmez ruhun seni hayata tutunmaya devam ettiriyor. Sıradan birini yutacak olasılıklara resmen meydan okuyorsun.
 UI_Progression/Skill.Limbo.Name	Araf
-UI_Progression/Skill.LimboUIltimate.Description	Yere düştüğünde dayanıklılığın artar.
+UI_Progression/Skill.LimboUIltimate.Description	Yere düştüğünde daha uzun süre dayanırsın.
 UI_Progression/Skill.LimboUIltimate.Lore	Salt irade gücün ve hayata tutunma inadın kalbini attırmaya devam ediyor. Hayat seni yüzüstü bıraktığında bile sana bir şans veriyor.
 UI_Progression/Skill.LimboUIltimate.Name	Araf - Uzman
 UI_Progression/Skill.LockedOn.Description	Hafif makineli tabancaların geri tepmesi azalır.
@@ -140,7 +140,7 @@ UI_Progression/Skill.LuckyPathogen.Description	Enfekteyken daha az hasar alırs�
 UI_Progression/Skill.LuckyPathogen.Lore	Enfeksiyona verdiğin bağışıklık tepkisi, hayatta kalma konusunda sana ufak bir avantaj sağlıyor gibi.
 UI_Progression/Skill.LuckyPathogen.Name	Şanslı Patojen
 UI_Progression/Skill.LuckyPathogenUltimate.Description	Enfekteyken çok daha az hasar alırsın.
-UI_Progression/Skill.LuckyPathogenUltimate.Lore	Enfeksiyon seni yavaşça ele geçirirken bedenin acıya uyuşuyor.
+UI_Progression/Skill.LuckyPathogenUltimate.Lore	Enfeksiyon seni yavaşça ele geçirirken bedenin acıya karşı uyuşuyor.
 UI_Progression/Skill.LuckyPathogenUltimate.Name	Şanslı Patojen - Uzman
 UI_Progression/Skill.MarathonRunner.Description	Koşmak daha az dayanıklılık tüketir.
 UI_Progression/Skill.MarathonRunner.Lore	Egzersiz dolu sağlıklı yaşam tarzın kıyamette sana avantaj sağladı.

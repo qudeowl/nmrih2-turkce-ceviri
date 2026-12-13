@@ -1,7 +1,7 @@
 Items_General/AmmoBox.45ACP.Name	.45 ACP
-Items_General/AmmoBox.556NATO.Description	Ordular ve avcılar tarafından benzer şekilde kullanılan NATO standardı 5.56x45mm fişek. Hafiftir ve boyutuna göre mükemmel balistik sunar.
+Items_General/AmmoBox.556NATO.Description	Hem ordularda hem avcılar arasında yaygın olan NATO standardı 5.56x45mm fişek. Hafiftir ve boyutuna göre mükemmel balistik sunar.
 Items_General/AmmoBox.556NATO.Name	5.56 NATO
-Items_General/AmmoBox.68mm.Description	ABD Ordusu'nun Ortak Fişeği hiç de sıradan değil. Bu yüksek teknolojili üç kademeli mermi, üstün durdurma gücünü mükemmel balistikle birleştiriyor.
+Items_General/AmmoBox.68mm.Description	ABD Ordusunun Ortak Fişeği hiç de sıradan değil. Bu yüksek teknolojili üç kademeli mermi, üstün durdurma gücünü mükemmel balistikle birleştiriyor.
 Items_General/AmmoBox.68mm.Name	6.8x51mm
 Items_General/AmmoBox.762x39.Description	Dünyanın en yaygın tüfek fişeklerinden biri olan 7.62x39mm güçlüdür ve iyi bir balistik performans sunar.
 Items_General/AmmoBox.762x39.Name	7.62 Sovyet
@@ -11,7 +11,7 @@ Items_General/AmmoBox.HeavyAmmo.Description	Ağır tüfek cephanesi. Büyük av 
 Items_General/AmmoBox.HeavyAmmo.Name	Ağır Tüfek Cephanesi
 Items_General/AmmoBox.MagnumRounds.Description	Magnum mermileri. Silahşorların bambaşka bir çağını hatırlatan güçlü, büyük kalibreli mermiler.
 Items_General/AmmoBox.MagnumRounds.Name	Magnum Mermileri
-Items_General/AmmoBox.PistolAmmo.Description	Tabanca kalibresinde cephane. Öyle popüler kalibreler ki neredeyse her evde bulunur.
+Items_General/AmmoBox.PistolAmmo.Description	Tabanca cephanesi. Bu kalibreler o kadar yaygın ki neredeyse her evde bulunur.
 Items_General/AmmoBox.PistolAmmo.Name	Tabanca Cephanesi
 Items_General/AmmoBox.RifleAmmo.Description	Hafif tüfekler ve karabinalar için merkez ateşlemeli cephane. Hem spor hem askerî tüfeklerde yaygın kalibreler.
 Items_General/AmmoBox.RifleAmmo.Name	Hafif Tüfek Cephanesi
@@ -20,10 +20,10 @@ Items_General/AmmoBox.ShotgunShells.Name	12 Kalibre Pompalı Fişeği
 Items_General/Attachment.ACOG.Description	Aydınlatmalı nişan çizgisine sahip askerî tip prizmatik optik.
 Items_General/Attachment.ACOG.Name	Muharebe Optik Nişangâhı
 Items_General/Attachment.ACOG.Pickup	Uzun namlulu silahlarda üstün nişan isabeti.
-Items_General/Attachment.Brake.Large.Description	Geri tepmeyi çarpıcı biçimde azaltan yüksek performanslı namlu freni, ancak ateş ederken çıkan sesi artırarak atıcının üzerine daha çok dikkat çeker.
+Items_General/Attachment.Brake.Large.Description	Geri tepmeyi çarpıcı biçimde azaltan yüksek performanslı namlu freni. Ancak atış sesini artırdığı için atıcıya daha çok dikkat çeker.
 Items_General/Attachment.Brake.Large.Name	Tüfek Namlu Freni
 Items_General/Attachment.Brake.Large.Pickup	Tüfeklerde çok daha az geri tepme.
-Items_General/Attachment.Brake.Small.Description	Hissedilen geri tepmeyi çarpıcı biçimde azaltan tabanca namlu freni, ancak silah sesini yükselterek atıcının üzerine daha çok dikkat çeker.
+Items_General/Attachment.Brake.Small.Description	Hissedilen geri tepmeyi çarpıcı biçimde azaltan tabanca namlu freni. Ancak silah sesini yükselttiği için atıcıya daha çok dikkat çeker.
 Items_General/Attachment.Brake.Small.Name	Küçük Namlu Freni
 Items_General/Attachment.Brake.Small.Pickup	Tabancalarda çok daha az geri tepme.
 Items_General/Attachment.BUIS.Description	Dahili nişangâhı olmayan tüfeklerde kullanılan yedek gez-arpacık.
@@ -38,9 +38,9 @@ Items_General/Attachment.Compensator.Small.Name	Tabanca Kompansatörü
 Items_General/Attachment.Compensator.Small.Pickup	Tabancalarda daha az geri tepme ve saçılma.
 Items_General/Attachment.DefaultSight.Description	Silahın varsayılan gez-arpacığı.
 Items_General/Attachment.DefaultSight.Name	Gez-arpacık
-Items_General/Attachment.ExtendedMag.Large.Description	Şarjör kapasitesini artırmak için tüfek şarjörlerine takılan satış sonrası taban uzatması.
+Items_General/Attachment.ExtendedMag.Large.Description	Şarjör kapasitesini artırmak için tüfek şarjörlerine sonradan takılan taban uzatması.
 Items_General/Attachment.ExtendedMag.Large.Name	Tüfek Şarjör Uzatması
-Items_General/Attachment.ExtendedMag.Small.Description	Şarjör kapasitesini artırmak için tabanca şarjörlerine takılan satış sonrası taban uzatması.
+Items_General/Attachment.ExtendedMag.Small.Description	Şarjör kapasitesini artırmak için tabanca şarjörlerine sonradan takılan taban uzatması.
 Items_General/Attachment.ExtendedMag.Small.Name	Tabanca Şarjör Uzatması
 Items_General/Attachment.GhostRing.Description	Daha hızlı hedef almaya yardımcı olan, düşük profilli arka delikli gez.
 Items_General/Attachment.GhostRing.Name	Halka Gez
@@ -113,11 +113,11 @@ Items_General/Item.Category.FirearmType.SemiAuto	Yarı Otomatik
 Items_General/Item.Category.Gear	Ekipman
 Items_General/Item.Category.LightSource	Işık Kaynağı
 Items_General/Item.Category.Medical	Tıbbi
-Items_General/Item.Category.Melee.CrowdControl	Çift Elli Kalabalık Kontrolü
+Items_General/Item.Category.Melee.CrowdControl	İki Elli Kalabalık Kontrolü
 Items_General/Item.Category.Melee.OneHandedBlade	Tek Elli Kesici
 Items_General/Item.Category.Melee.OneHandedBlunt	Tek Elli Künt
-Items_General/Item.Category.Melee.TwoHandedBlade	Çift Elli Kesici
-Items_General/Item.Category.Melee.TwoHandedBlunt	Çift Elli Künt
+Items_General/Item.Category.Melee.TwoHandedBlade	İki Elli Kesici
+Items_General/Item.Category.Melee.TwoHandedBlunt	İki Elli Künt
 Items_General/Item.Category.Placed.Explosive	Yerleştirilen Patlayıcı
 Items_General/Item.Category.PowerTool	Elektrikli Alet
 Items_General/Item.Category.Quest	Hedef Eşyası
@@ -129,9 +129,9 @@ Items_General/Item.Category.Tool	Alet
 Items_General/Item.Deployable.AmmoCrate.Description	Çeşitli silah cephanesi içeren büyük bir sandık, grupla paylaşmak için ideal.
 Items_General/Item.Deployable.AmmoCrate.Name	Cephane Sandığı
 Items_General/Item.Deployable.Barricade.Name	Barikat
-Items_General/Item.Deployable.BarricadeBoard.Description	Giriş noktalarını barikatlamak için kullanılan sağlam 2x6 ahşap tahta.
+Items_General/Item.Deployable.BarricadeBoard.Description	Giriş noktalarına barikat kurmak için kullanılan sağlam 2x6 ahşap tahta.
 Items_General/Item.Deployable.BarricadeBoard.Name	Barikat Tahtası
-Items_General/Item.Deployable.BarricadeStack.Description	Giriş noktalarını barikatlamak için kullanılabilecek ahşap tahta yığını.
+Items_General/Item.Deployable.BarricadeStack.Description	Giriş noktalarına barikat kurmak için kullanılabilecek ahşap tahta yığını.
 Items_General/Item.Deployable.BarricadeStack.Name	Barikat Tahtası Yığını
 Items_General/Item.Deployable.DirectionalMine.Description	Ordu artığı bir cephane kutusundan yapılmış, patlayıcı ve şarapnelle doldurulmuş el yapımı Claymore mayını.
 Items_General/Item.Deployable.DirectionalMine.Name	Yönlü Mayın
@@ -153,7 +153,7 @@ Items_General/Item.Gear.Lighter.Description	Bu çakmak iyi günde de kötü gün
 Items_General/Item.Gear.Lighter.Name	Çakmak
 Items_General/Item.Gear.RangerBoots.Description	Pasif Eşya: Her hava koşuluna uygun yüksek kaliteli yürüyüş botu. Hareket ederken çıkardığın sesi azaltır.
 Items_General/Item.Gear.RangerBoots.Name	Ranger Botları
-Items_General/Item.Gear.ReinforcedNails.Description	Pasif Eşya: İnşaatta çakma çivi sürmek için elektrikli çivi tabancası. Barikat kurma süresini kısaltır.
+Items_General/Item.Gear.ReinforcedNails.Description	Pasif Eşya: İnşaatta çivi çakmak için kullanılan elektrikli çivi tabancası. Barikat kurma süresini kısaltır.
 Items_General/Item.Gear.ReinforcedNails.Name	Çivi Tabancası
 Items_General/Item.Gear.RescueBeacon.Description	Pasif Eşya: Müdahaleci öldüğünde kurtarılır ama teçhizatı kaybolur.
 Items_General/Item.Gear.RescueBeacon.Name	Kurtarma Feneri
